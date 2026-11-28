@@ -1,6 +1,331 @@
 [
   {
     "article_date": "2026-11-28",
+    "title": "海南市で震度1（21:28）",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261128de83086",
+    "source": "NHKニュース",
+    "published_at": "2026-11-28 23:13",
+    "summary": "・海南市で震度1（21:28）。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | RCC NEWS | 広島ニュース | RCC中国放送",
+        "url": "https://newsdig.tbs.co.jp/list/rcc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:39"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 山形のニュース│TUYテレビユー山形",
+        "url": "https://newsdig.tbs.co.jp/list/tuy/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:39"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 沖縄のニュース｜RBC 琉球放送",
+        "url": "https://newsdig.tbs.co.jp/list/rbc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:37"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
+        "url": "https://newsdig.tbs.co.jp/list/kutv/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | IBC NEWS | IBC岩手放送",
+        "url": "https://newsdig.tbs.co.jp/list/ibc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細",
+        "url": "https://newsdig.tbs.co.jp/list/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 福島のニュース│TUF",
+        "url": "https://newsdig.tbs.co.jp/list/tuf/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 長崎のニュース | 天気 | NBC長崎放送",
+        "url": "https://newsdig.tbs.co.jp/list/nbc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 宮城のニュース│tbc NEWS│tbc東北放送",
+        "url": "https://newsdig.tbs.co.jp/list/tbc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | BSSニュース | BSS山陰放送",
+        "url": "https://newsdig.tbs.co.jp/list/bss/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 石川県のニュース｜MRO北陸放送",
+        "url": "https://newsdig.tbs.co.jp/list/mro/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 山口のニュース・天気・防災｜tys NEWS｜ｔｙｓテレビ山口",
+        "url": "https://newsdig.tbs.co.jp/list/tys/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 名古屋・愛知・岐阜・三重のニュース【CBC news】 | CBC web",
+        "url": "https://newsdig.tbs.co.jp/list/cbc/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 青森のニュース│ATV NEWS│青森テレビ",
+        "url": "https://newsdig.tbs.co.jp/list/atv/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 愛媛のニュース - Nスタえひめ｜あいテレビは6チャンネル",
+        "url": "https://newsdig.tbs.co.jp/list/itv/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:25"
+      }
+    ],
+    "importance_score": 230,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "和歌山県で最大震度1の地震 和歌山県・海南市（TBS NEWS DIG Powered by JNN）",
+    "url": "https://news.yahoo.co.jp/articles/466cc1f30db677232d25550f162ea80ba6b2bff8",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-28 21:32",
+    "summary": "・28日午後9時28分ごろ、和歌山県で最大震度1を観測する地震がありました。\n・最大震度1を観測したのは、和歌山県の海南市です。\n・【各地の震度詳細】■震度1□和歌山県海南市気象庁の発表に基づき、地域ごとに震度情報をお伝えしています。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市",
+        "url": "https://www.fnn.jp/articles/-/1161377",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-11-28 21:31"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3119497",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:31"
+      }
+    ],
+    "importance_score": 39,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "ふれあい人権フェスタ",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89100",
+    "source": "テレビ和歌山",
+    "published_at": "2026-11-28 18:40",
+    "summary": "・（１１月２８日）日常生活における様々な人権問題について理解を深めてもらおうという催し「ふれあい人権フェスタ」が今日、和歌山市で開かれました。\n・この催しは、県や県人権啓発センターなどが「人権を考える強調月間」に合わせ、毎年開いているものです。\n・会場には、およそ１５００人が訪れ、様々な催しを通じて人権についての理解を深めている様子でした。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "「走れないんですよ」80代の住民らが電動小型車両に試乗 避難が難しい高齢者をどう支えるか 「避難を諦めない」をテーマに防災フェア 和歌山・串本町（関西テレビ）",
+    "url": "https://news.yahoo.co.jp/articles/c0d970abce9ce8498869740ee01fd4919ce9ade9",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-28 18:05",
+    "summary": "・和歌山県串本町で、住民らが避難用の電動小型車両を試乗する防災フェアが開かれました。\n・南海トラフ地震で最短1分で1ｍの津波が到達するとされる串本町では、高齢者の高台への迅速な避難の難しさや、避難をあきらめてしまうケースなどが課題となっています。\n・そこで、町は新たな避難手段として「電動小型車両」の活用を検討していて、串本古座高校で開かれた防災フェアでは、住民らが使い方を確認しました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "大学生が「公務員の制服」でファッションショー！自衛隊・警察などになり切りランウェイ歩く 和歌山信愛大学",
+    "url": "https://newsdig.tbs.co.jp/articles/mbs/3119416",
+    "source": "TBS NEWS DIG",
+    "published_at": "2026-11-28 18:02",
+    "summary": "・学生たちが警察官や自衛隊員らの制服を着て公務員になり切るファッションショーが和歌山市の大学で開催されました。\n・警察官や自衛隊員など、様々な制服を着てランウェイを歩く学生たち。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "延焼防止消火器具を公開",
+    "url": "https://wakayama.keizai.biz/gpnews/1779426/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-11-28 16:18",
+    "summary": "・地震による火災が発生した想定で、延焼防止消火器具などが報道陣に公開された。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "お気に入りのラーメン探して　和歌山・那賀地域の観光ガイドブック発行",
+    "url": "https://news.infoseek.co.jp/article/sankein__life_travel_4R54SJTQDFJRPLA2ZWIMCBJXH4/",
+    "source": "Infoseek",
+    "published_at": "2026-11-28 15:30",
+    "summary": "・和歌山県の那賀地域のラーメン店を取り上げた観光ガイドブック。\n・那賀振興まちづくり連絡会議（事務局・那賀振興局地域づくり課）は、那賀地域（和歌山県岩出市、紀の川市）のラーメン店を取り上げた観光ガイドブック「わかやま麵旅BOOK　岩出市＆紀の川市」を発行した。\n・ラーメン店と周辺の観光スポットを紹介し、那賀地域を周遊する楽しみ方を提案している。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "「白いオタマおる」メダカの水槽で発見 アルビノのツチガエルに [写真特集1/4]",
+    "url": "https://mainichi.jp/graphs/20261128/mpj/00m/310/111000f",
+    "source": "毎日新聞",
+    "published_at": "2026-11-28 14:44",
+    "summary": "・【島根の田んぼでも・・・】発見された白いカエル。\n・青いカエル　突然変異？　８月以降、埼玉県内で発見相次ぐ。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 8,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "シャッター上げ お買い物 和歌山県田辺でエキストラ商店街",
+    "url": "https://www.agara.co.jp/article/718872",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-11-28 14:30",
+    "summary": "・まちなかに祭りばやし　和歌山県田辺、白浜で秋祭り。\n・【動画】新生ヤーヤーまつり盛況　３イベント連携で１２０店ずらり、和歌山県田辺。\n・和歌山県田辺市の湊本通り商店街で２８日、「エキストラ商店街」（実行委員会主催）が開かれた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "シャッター上げ お買い物 和歌山県田辺でエキストラ商店街",
+        "url": "https://www.47news.jp/15300231.html",
+        "source": "47NEWS",
+        "published_at": "2026-11-28 14:30"
+      }
+    ],
+    "importance_score": 32,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "親子体験や展示、発表など／２９日まで 田辺市生涯学習フェス",
+    "url": "https://www.agara.co.jp/article/718853?rct=society",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-11-28 14:30",
+    "summary": "・シャッター上げ お買い物　和歌山県田辺でエキストラ商店街。\n・９０代、初めての熊野古道／新しい体験生きがいに／田　辺。\n・ころん映画祭／田辺で１２月２～４日。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 26,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "南部、田辺西が活躍／近畿少林寺拳法",
+    "url": "https://www.agara.co.jp/article/718824",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-11-28 14:30",
+    "summary": "・ミツバチ講演、巣箱作り／１２月２０日、田辺。\n・シャッター上げ お買い物　和歌山県田辺でエキストラ商店街。\n・親子体験や展示、発表など／２９日まで　田辺市生涯学習フェス。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 17,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "９０代、初めての熊野古道／新しい体験生きがいに／田 辺",
+    "url": "https://www.agara.co.jp/article/718851",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-11-28 14:30",
+    "summary": "・親子体験や展示、発表など／２９日まで　田辺市生涯学習フェス。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 20,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "内藤剛志はレストラン列車に乗って三重県伊勢志摩で美食巡り！「ロコレコ」は和歌山県の白浜町でオススメ巡り！",
+    "url": "https://tver.jp/episodes/epkixj7l2n",
+    "source": "TVer",
+    "published_at": "2026-11-28 14:20",
+    "summary": "・内藤剛志はレストラン列車に乗って三重県伊勢志摩で美食巡り！「ロコレコ」は和歌山県の白浜町でオススメ巡り！",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "梅肉との相性抜群「太刀魚寿司」",
+    "url": "https://wakayamashimpo.co.jp/2026/11/20261128_140203.html",
+    "source": "わかやま新報",
+    "published_at": "2026-11-28 13:30",
+    "summary": "・前号では、紀の川流域で親しまれる、川魚の「オイカワ」を使った郷土料理「じゃこ寿司」を取り上げた。\n・今週はエリアを有田地方に移し、日本有数の漁獲高を誇る「太刀魚（たちうお）」を使った郷土料理を紹介したい。\n・「太刀魚寿司」はとくに箕島漁港周辺で親しまれている。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答 (毎日新聞)",
+    "url": "https://news.yahoo.co.jp/articles/c3f45334c467a39b1a1f24ba688d7a2f3c3083b3/images/000",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-28 11:35",
+    "summary": "・紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答 (毎日新聞)。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [
+      {
+        "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答（毎日新聞）",
+        "url": "https://news.yahoo.co.jp/articles/c3f45334c467a39b1a1f24ba688d7a2f3c3083b3",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-28 10:30"
+      },
+      {
+        "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答",
+        "url": "https://news.infoseek.co.jp/topics/mainichi_20261127k0000m310391000c/",
+        "source": "Infoseek",
+        "published_at": "2026-11-28 10:30"
+      },
+      {
+        "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答",
+        "url": "https://mainichi.jp/articles/20261127/k00/00m/310/391000c",
+        "source": "毎日新聞",
+        "published_at": "2026-11-28 10:30"
+      }
+    ],
+    "importance_score": 45,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-11-28",
     "title": "秋の乾通り一般公開始まる",
     "url": "https://wakayama.keizai.biz/gpnews/1779419/",
     "source": "和歌山経済新聞",
@@ -8,9 +333,9 @@
     "summary": "・皇居・乾通りの秋の一般公開が２８日、始まった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -21,29 +346,9 @@
     "summary": "・和歌山県橋本市は、市職員が配偶者の海外赴任などに伴って渡航する場合の休業制度を設ける。\n・同様の制度は、国家公務員の場合は「国家公務員の配偶者同行休業に関する法律」で定められている。\n・県内では和歌山県が14年、白浜町が16年、和歌山市が20年にそれぞれ同行休業に関する条例を施行している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-11-28",
-    "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答（毎日新聞）",
-    "url": "https://news.yahoo.co.jp/articles/c3f45334c467a39b1a1f24ba688d7a2f3c3083b3",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-11-28 10:30",
-    "summary": "・和歌山県御坊市内の2・7キロを走る「日本一短いローカル私鉄」の紀州鉄道の存続を巡り、三浦源吾市長は27日の記者会見で、同鉄道の運営会社社長が市の問い合わせに対し、先週の段階で「廃線を考えていない」と回答したことを明らかにした。\n・10月に運営会社が進めていた譲渡交渉が合意に至らなかったことが分かり、運営会社が更に存続を探るか、廃線を決めるかの判断が注目されている。\n・市によると、今月19日に運営会社の中川源行社長に状況を確認したところ「現状、廃線を考えておらず、鉄道の存続に向けた具体的な方法を慎重に検討している」との回答があったという。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "related_articles": [
-      {
-        "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答",
-        "url": "https://news.infoseek.co.jp/topics/mainichi_20261127k0000m310391000c/",
-        "source": "Infoseek",
-        "published_at": "2026-11-28 10:30"
-      }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -54,6 +359,8 @@
     "summary": "・和歌山市で12/6に「ルアナ ハンドメイド マルシェ」開催 ダイハツショップ紀三井寺店がマルシェ会場に",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山市で12/6に「ルアナ ハンドメイド マルシェ」開催 ダイハツショップ紀三井寺店がマルシェ会場に",
@@ -61,9 +368,7 @@
         "source": "アットプレス",
         "published_at": "2026-11-28 10:00"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -74,9 +379,9 @@
     "summary": "・和歌山県産のイノシシやシカの肉の消費拡大を目指す「わかやまジビエフェスタ2026－2027」が12月1日から開催される。\n・来年2月28日まで県内87店舗で、料理人が工夫を凝らした鍋やコース、ホットドッグなどのジビエ料理、ソーセージなどの加工食品が販売される。\n・県によると、令和7年度に県内で捕獲されたイノシシとシカは計約2300頭。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -87,6 +392,8 @@
     "summary": "・【TOMIX 2026年11月発表 新製品情報】紀州路223系0番台が登場！小山区115系・“くまモン”800系新幹線も",
     "summary_type": "auto",
     "category": "経済・産業",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【TOMIX 2026年11月発表 新製品情報】紀州路223系0番台が登場！小山区115系・“くまモン”800系新幹線も",
@@ -94,9 +401,7 @@
         "source": "レイルラボ",
         "published_at": "2026-11-28 08:34"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -107,9 +412,9 @@
     "summary": "・ガソリン価格やガソリンスタンドのサービス情報などを共有するクチコミサイト「gogo.gs」では、都道府県ごとのガソリン（レギュラー／ハイオク）や軽油・灯油などの平均価格を公開しています。\n・2026年11月26日時点の平均価格は160.8円で、先週比では-1円下落、全国平均比では-5.5円となりました。\n・なお、経済産業省資源エネルギー庁が週次でまとめている「石油製品価格調査」では、2026年11月24日の全国の平均価格は169.9円、和歌山県は167.4円です。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -120,9 +425,9 @@
     "summary": "・後藤田知事、和歌山航路の存続など所信を表明 要旨。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -133,9 +438,16 @@
     "summary": "・関西リーグ昇格目指す 社会人サッカー、南紀オレンジサンライズＦＣ、和歌山。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
-    "importance_score": 5,
-    "is_featured": false
+    "importance_score": 20,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "関西リーグ昇格目指す 社会人サッカー、南紀オレンジサンライズＦＣ、和歌山",
+        "url": "https://www.agara.co.jp/article/717743",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-11-28 04:23"
+      }
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -147,7 +459,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 20,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {

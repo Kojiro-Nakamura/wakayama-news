@@ -85,9 +85,16 @@
     "summary": "・串本の海に、ひと足早くクリスマスがやってきました。\n・白良浜に「防砂ネット」設置　冬の強風による砂の飛散防ぐ　和歌山・白浜町　和歌山県串本町沖で、毎年恒例となっているクリスマスツリーの海中設置作業。\n・ツリーは水深１７メートルの海底に固定され、色とりどりの電球でライトアップされました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "海の底にクリスマスツリー 色とりどりの電球でライトアップ 和歌山・串本町沖",
+        "url": "https://www.asahi.co.jp/webnews/pages/abc_63804.html",
+        "source": "朝日放送",
+        "published_at": "2026-11-26 22:00"
+      }
+    ]
   },
   {
     "article_date": "2026-11-26",
@@ -340,6 +347,19 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-11-26",
+    "title": "粗大ごみのリユース事業について",
+    "url": "https://www.city.kainan.lg.jp/kakubusho/kurashibu/kankyoka/cleancenter/oshirase/5189.html",
+    "source": "海南市",
+    "published_at": "2026-11-26 17:00",
+    "summary": "・クリーンセンターに持ち込まれた粗大ごみの中には、まだ使えるものがあります。\n・リユース事業では、ごみの減量化・資源化のための取組（4R）の一環として、再使用が可能な粗大ごみを市民の皆さまに提供します。\n・期限内に引き取りを行わない場合は、リユース品の提供の決定を取り消します。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-26",

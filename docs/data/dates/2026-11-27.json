@@ -136,9 +136,9 @@
     "summary": "・ニュージーランド航空は２７日、約１１年ぶりに復活する成田―クライストチャーチ路線の就航記念イベントを成田空港で開催。\n・キウイブラザーズが搭乗ゲートに登場し、就航に花を添えた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
@@ -195,6 +195,8 @@
     "summary": "・和歌山県白浜町のアドベンチャーワールドは27日、絶滅危惧種のキタイワトビペンギンの人工授精による繁殖に成功したと発表しました。\n・アドベンチャーワールドによりますと、キタイワトビペンギンの人工授精の成功は「世界初」だということです。\n・先月誕生したヒナのDNA鑑定を実施した結果、人工授精での受精が確認されました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 168,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "絶滅危惧種「キタイワトビペンギン」の人工授精に成功、世界初―和歌山・アドベンチャーワールド",
@@ -256,9 +258,7 @@
         "source": "信濃毎日新聞デジタル",
         "published_at": "2026-11-27 09:59"
       }
-    ],
-    "importance_score": 168,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-27",
@@ -505,9 +505,9 @@
     "summary": "・「熊野古道に世界各地から旅行者が訪れている。\n・がんばってます／寒川　穂風（そうがわ　ほのか）さん（２５歳）／田辺市消防本部田辺消防署。\n・がんばってます・松上　賢太（まつうえ　けんた）さん（３４歳）／田辺市中芳養　蒲田辰商店。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
@@ -531,9 +531,9 @@
     "summary": "・写真は情報提供を求めるビラを配る警視庁荒川署長＝２７日　【時事通信社】。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
@@ -583,7 +583,7 @@
     "summary": "・和歌山県が策定した「繊維分野における地域産業クラスター計画」で、丸編みニット生地の生産が盛んな和歌山市などが、核となる区域に位置づけられた。\n・市は、県や関係自治体と連携し、繊維関連業者への設備投資や人材育成、販路開拓を支え、食や観光とも組み合わせて地域活性化を図る。\n・【写真】丸編みニットの生地を作る機械=和歌山市提供　同計画は10月、地方の経済活性化をめざす国の「地域未来戦略」に基づき、作られた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 84,
+    "importance_score": 99,
     "is_featured": true,
     "related_articles": [
       {
@@ -614,6 +614,12 @@
         "title": "和歌山市、強みの繊維を「推し」に　関連業者支え、地域活性化目指す",
         "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVCV3T0PVCVPXLB00NM",
         "source": "ｄメニューニュース",
+        "published_at": "2026-11-27 10:45"
+      },
+      {
+        "title": "和歌山市、強みの繊維を「推し」に 関連業者支え、地域活性化目指す [和歌山県]",
+        "url": "https://www.asahi.com/sp/articles/photo/AS20261126004216.html?iref=sp_photo_gallery_prev_arrow",
+        "source": "朝日新聞",
         "published_at": "2026-11-27 10:45"
       }
     ]
@@ -1024,9 +1030,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)28日12:00発表。\n・2026年11月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
