@@ -313,9 +313,9 @@
     "summary": "・​平成18年4月1日、単独での市制施行を実現し、全国で802番目、近畿で110番目、和歌山県では9番目の市として、岩出市は誕生しました。\n・岩出市は、令和8年4月1日に“20周年”を迎えます。\n・この記念すべき節目の年を未来に向けて更なる飛躍の契機とするため、20周年を祝うための特別なイベントや、岩出市お馴染みのイベントが20周年仕様になって登場します。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-25",
@@ -901,13 +901,19 @@
     "summary": "・天然記念物「福定の大銀杏」の黄葉が見ごろ 和歌山・田辺市 [和歌山県]。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 23,
+    "importance_score": 38,
     "is_featured": false,
     "related_articles": [
       {
         "title": "天然記念物「福定の大銀杏」の黄葉が見ごろ 和歌山・田辺市（朝日新聞）",
         "url": "https://news.yahoo.co.jp/articles/e6855d4fa140df00336f03ef4f8ba464e2e3dbf8",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-11-25 10:45"
+      },
+      {
+        "title": "天然記念物「福定の大銀杏」の黄葉が見ごろ 和歌山・田辺市 [和歌山県]",
+        "url": "https://www.asahi.com/articles/ASVCS3SXPVCSPXLB005M.html",
+        "source": "朝日新聞",
         "published_at": "2026-11-25 10:45"
       }
     ]
@@ -1330,7 +1336,7 @@
     "summary": "・日本バスケット協会は24日、全国高校選手権（ウインターカップ、12月23～29日・東京体育館ほか）の組み合わせを発表した。\n・県勢は男子で県予選優勝の尽誠学園が高野山（和歌山）、同準優勝の高松商が岡山理大付とそれぞれ1回戦で顔を合わせる。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 33,
+    "importance_score": 48,
     "is_featured": false,
     "related_articles": [
       {
@@ -1338,6 +1344,12 @@
         "url": "http://www.shikoku-np.co.jp/sports/local/20261125000216",
         "source": "四国新聞",
         "published_at": "2026-11-25 04:00"
+      },
+      {
+        "title": "全国高校バスケ組み合わせ　尽誠初戦は高野山（和歌山）　高松商は岡山理大付と　女子・高松南は一関学院（岩手）｜四国新聞WEB朝刊",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EWjZPbWM5eUYwWU5IQTlQR3F5bFVKN1FwTmlkd2RpQTFNc3R5NENxa2V0ZEFCNGZUNE11c3dXbS1yT1JEUi1QRUZib3pwUkJzVFFWNmRXRTVQNnZOZzg1UGdlWUpFWE5RV0NzOVZOZktHSzlpcEUw0gF8QVVfeXFMTW82WUVHSm4yd1JXbjU3ZzFCd3BXeWw5WVE0Nkc0Yldnc2d2OHZybEt2aG45U21fSmpSMmg5eGVlcDMzSEd6U1lkZnZCcUIzbHNLcU1FejhRZTl4S0JxQlRUR2xZb2FXQ2p4azUwOEVhcjBhTHl3TUVhMmdteQ?oc=5",
+        "source": "四国新聞",
+        "published_at": "2026-11-25 04:02"
       }
     ]
   },

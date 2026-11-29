@@ -8,6 +8,8 @@
     "summary": "・海南市で震度1（21:28）。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 260,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "海南市で震度1（21:28）",
@@ -111,9 +113,7 @@
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-28 21:35"
       }
-    ],
-    "importance_score": 260,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -124,7 +124,7 @@
     "summary": "・28日午後9時28分ごろ、和歌山県で最大震度1を観測する地震がありました。\n・最大震度1を観測したのは、和歌山県の海南市です。\n・【各地の震度詳細】■震度1□和歌山県海南市気象庁の発表に基づき、地域ごとに震度情報をお伝えしています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 99,
+    "importance_score": 114,
     "is_featured": true,
     "related_articles": [
       {
@@ -162,6 +162,12 @@
         "url": "https://tenki.jp/news/fnn/16348a69-1c9f-4f14-9766-28ce4ef6caec.html",
         "source": "tenki.jp",
         "published_at": "2026-11-28 21:31"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震　和歌山県・海南市",
+        "url": "https://topics.smt.docomo.ne.jp/article/tbs/nation/tbs-3119497",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-11-28 21:31"
       }
     ]
   },
@@ -174,9 +180,9 @@
     "summary": "・和歌山地方気象台が11月28日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山15℃、潮岬14℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -200,6 +206,8 @@
     "summary": "・「走れないんですよ」80代の住民らが電動小型車両に試乗　避難が難しい高齢者をどう支えるか　「避難を諦めない」をテーマに防災フェア　和歌山・串本町関西テレビ11/28 18:1111/28(土) 18:11 配信出典元: 関西テレビ少年4人から一方的な暴行…15歳で命を奪われた長男　事件から31年　犯罪被害者月間にあわせた講演会で遺族が支援訴え　神戸市自転車事故が交通事故の約3割　ことし9月には死亡事故も　カンテレの柏原怜奈アナが松原警察署の一日署長に　飲酒運転の危険性やヘルメット着用の大切さ訴え　大阪・松原市大阪・関西万博のヨルダン館を再現　人気を集めた砂漠体験が復活　「めっちゃサラサラだった」　料理や衣装でもヨルダン文化に触れる世界遺産・熊野那智大社で迎春準備　来年の干支「羊」の色紙書き　穏やかな一年を願う　1500枚を用意「琉球の神」と呼ばれたプロバスケットボール・岸本隆一選手が新たな挑戦　選んだ新天地は京都　きっかけは「18歳の自分に誇れる人生か」　優勝経験ないチームで日本一目指す。\n・和歌山県串本町で、住民らが避難用の電動小型車両を試乗する防災フェアが開かれました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「走れないんですよ」80代の住民らが電動小型車両に試乗 避難が難しい高齢者をどう支えるか 「避難を諦めない」をテーマに防災フェア 和歌山・串本町（関西テレビ）",
@@ -207,9 +215,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-28 18:05"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -223,6 +229,26 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "和歌山県の雨雲レーダー(予報)",
+    "url": "https://tenki.jp/radar/6/33/rainmesh.html",
+    "source": "tenki.jp",
+    "published_at": "2026-11-28 16:36",
+    "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2026年11月の和歌山県の雨雲レーダーを見る。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "和歌山県の雨雲レーダー(過去)",
+        "url": "https://tenki.jp/radar/6/33/past.html",
+        "source": "tenki.jp",
+        "published_at": "2026-11-28 14:35"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-28",
@@ -357,9 +383,9 @@
     "summary": "・南海トラフ巨大地震想定訓練 災害時の医療連携を確認 和歌山。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -435,9 +461,9 @@
     "summary": "・長年にわたり和歌山県と徳島県を結んできた南海フェリーが岐路に立っている。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -468,9 +494,16 @@
     "summary": "・和歌山県産のイノシシやシカの肉の消費拡大を目指す「わかやまジビエフェスタ2026－2027」が12月1日から開催される。\n・来年2月28日まで県内87店舗で、料理人が工夫を凝らした鍋やコース、ホットドッグなどのジビエ料理、ソーセージなどの加工食品が販売される。\n・県によると、令和7年度に県内で捕獲されたイノシシとシカは計約2300頭。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "ジビエフェスタ ヰくシカない！ 工夫の一品 和歌山県内87店舗で 12月から開幕",
+        "url": "https://www.sankei.com/article/20261128-HKIDDLYFZ5M3ZF4NFC23VDD2NY/?outputType=asynd",
+        "source": "産経ニュース",
+        "published_at": "2026-11-28 10:00"
+      }
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -730,6 +763,19 @@
     "importance_score": 11,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "和歌山(和歌山県)の過去の天気(実況天気・2026年11月)",
+    "url": "https://tenki.jp/past/2026/11/weather/6/33/47777/",
+    "source": "tenki.jp",
+    "published_at": "2026-11-28 03:31",
+    "summary": "・今日の天気  29日20:00発表。\n・和歌山(和歌山県)の過去天気の実況天気では、実況天気(2026年11月)の過去の気象情報を確認できます。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-28",
