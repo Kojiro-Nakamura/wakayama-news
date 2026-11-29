@@ -2,13 +2,19 @@
   {
     "article_date": "2026-11-28",
     "title": "海南市で震度1（21:28）",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261128de83086",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261128de83083",
     "source": "NHKニュース",
-    "published_at": "2026-11-28 23:13",
+    "published_at": "2026-11-28 23:15",
     "summary": "・海南市で震度1（21:28）。",
     "summary_type": "auto",
     "category": "地域・一般",
     "related_articles": [
+      {
+        "title": "海南市で震度1（21:28）",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261128de83086",
+        "source": "NHKニュース",
+        "published_at": "2026-11-28 23:13"
+      },
       {
         "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | RCC NEWS | 広島ニュース | RCC中国放送",
         "url": "https://newsdig.tbs.co.jp/list/rcc/bousai/earthquake/detail?event=20261128212816",
@@ -98,9 +104,15 @@
         "url": "https://newsdig.tbs.co.jp/list/itv/bousai/earthquake/detail?event=20261128212816",
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-28 21:25"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年11月28日21:28ごろ 地震詳細 | 福岡のニュース｜RKB NEWS｜RKB毎日放送",
+        "url": "https://newsdig.tbs.co.jp/list/rkb/bousai/earthquake/detail?event=20261128212816",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-28 21:35"
       }
     ],
-    "importance_score": 230,
+    "importance_score": 260,
     "is_featured": true
   },
   {
@@ -112,6 +124,8 @@
     "summary": "・28日午後9時28分ごろ、和歌山県で最大震度1を観測する地震がありました。\n・最大震度1を観測したのは、和歌山県の海南市です。\n・【各地の震度詳細】■震度1□和歌山県海南市気象庁の発表に基づき、地域ごとに震度情報をお伝えしています。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 99,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山県で最大震度1の地震 和歌山県・海南市",
@@ -124,9 +138,44 @@
         "url": "https://newsdig.tbs.co.jp/articles/-/3119497",
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-28 21:31"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市 (TBS NEWS DIG Powered by JNN)",
+        "url": "https://news.yahoo.co.jp/articles/466cc1f30db677232d25550f162ea80ba6b2bff8/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-28 21:32"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市",
+        "url": "https://article.auone.jp/0b9f9876-f7e8-4c39-8fce-84c323d0f5a0",
+        "source": "au Webポータル",
+        "published_at": "2026-11-28 21:31"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市（FNNプライムオンライン（フジテレビ系））",
+        "url": "https://news.yahoo.co.jp/articles/2fd8e8a24068bf429446664eeb19d0fada19f4dd",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-28 21:31"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・海南市(放送局のニュース )",
+        "url": "https://tenki.jp/news/fnn/16348a69-1c9f-4f14-9766-28ce4ef6caec.html",
+        "source": "tenki.jp",
+        "published_at": "2026-11-28 21:31"
       }
-    ],
-    "importance_score": 39,
+    ]
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "【和歌山県】11/29の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1161222",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-11-28 19:30",
+    "summary": "・和歌山地方気象台が11月28日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山15℃、潮岬14℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -138,21 +187,28 @@
     "summary": "・（１１月２８日）日常生活における様々な人権問題について理解を深めてもらおうという催し「ふれあい人権フェスタ」が今日、和歌山市で開かれました。\n・この催しは、県や県人権啓発センターなどが「人権を考える強調月間」に合わせ、毎年開いているものです。\n・会場には、およそ１５００人が訪れ、様々な催しを通じて人権についての理解を深めている様子でした。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
-    "title": "「走れないんですよ」80代の住民らが電動小型車両に試乗 避難が難しい高齢者をどう支えるか 「避難を諦めない」をテーマに防災フェア 和歌山・串本町（関西テレビ）",
-    "url": "https://news.yahoo.co.jp/articles/c0d970abce9ce8498869740ee01fd4919ce9ade9",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-11-28 18:05",
-    "summary": "・和歌山県串本町で、住民らが避難用の電動小型車両を試乗する防災フェアが開かれました。\n・南海トラフ地震で最短1分で1ｍの津波が到達するとされる串本町では、高齢者の高台への迅速な避難の難しさや、避難をあきらめてしまうケースなどが課題となっています。\n・そこで、町は新たな避難手段として「電動小型車両」の活用を検討していて、串本古座高校で開かれた防災フェアでは、住民らが使い方を確認しました。",
+    "title": "「走れないんですよ」80代の住民らが電動小型車両に試乗 避難が難しい高齢者をどう支えるか 「避難を諦めない」をテーマに防災フェア 和歌山・串本町",
+    "url": "https://article.auone.jp/f64ac56e-5273-44bd-abc6-67194bfd03db",
+    "source": "au Webポータル",
+    "published_at": "2026-11-28 18:11",
+    "summary": "・「走れないんですよ」80代の住民らが電動小型車両に試乗　避難が難しい高齢者をどう支えるか　「避難を諦めない」をテーマに防災フェア　和歌山・串本町関西テレビ11/28 18:1111/28(土) 18:11 配信出典元: 関西テレビ少年4人から一方的な暴行…15歳で命を奪われた長男　事件から31年　犯罪被害者月間にあわせた講演会で遺族が支援訴え　神戸市自転車事故が交通事故の約3割　ことし9月には死亡事故も　カンテレの柏原怜奈アナが松原警察署の一日署長に　飲酒運転の危険性やヘルメット着用の大切さ訴え　大阪・松原市大阪・関西万博のヨルダン館を再現　人気を集めた砂漠体験が復活　「めっちゃサラサラだった」　料理や衣装でもヨルダン文化に触れる世界遺産・熊野那智大社で迎春準備　来年の干支「羊」の色紙書き　穏やかな一年を願う　1500枚を用意「琉球の神」と呼ばれたプロバスケットボール・岸本隆一選手が新たな挑戦　選んだ新天地は京都　きっかけは「18歳の自分に誇れる人生か」　優勝経験ないチームで日本一目指す。\n・和歌山県串本町で、住民らが避難用の電動小型車両を試乗する防災フェアが開かれました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 9,
+    "related_articles": [
+      {
+        "title": "「走れないんですよ」80代の住民らが電動小型車両に試乗 避難が難しい高齢者をどう支えるか 「避難を諦めない」をテーマに防災フェア 和歌山・串本町（関西テレビ）",
+        "url": "https://news.yahoo.co.jp/articles/c0d970abce9ce8498869740ee01fd4919ce9ade9",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-28 18:05"
+      }
+    ],
+    "importance_score": 33,
     "is_featured": false
   },
   {
@@ -164,9 +220,9 @@
     "summary": "・学生たちが警察官や自衛隊員らの制服を着て公務員になり切るファッションショーが和歌山市の大学で開催されました。\n・警察官や自衛隊員など、様々な制服を着てランウェイを歩く学生たち。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -177,9 +233,9 @@
     "summary": "・地震による火災が発生した想定で、延焼防止消火器具などが報道陣に公開された。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -190,9 +246,9 @@
     "summary": "・和歌山県の那賀地域のラーメン店を取り上げた観光ガイドブック。\n・那賀振興まちづくり連絡会議（事務局・那賀振興局地域づくり課）は、那賀地域（和歌山県岩出市、紀の川市）のラーメン店を取り上げた観光ガイドブック「わかやま麵旅BOOK　岩出市＆紀の川市」を発行した。\n・ラーメン店と周辺の観光スポットを紹介し、那賀地域を周遊する楽しみ方を提案している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -203,9 +259,9 @@
     "summary": "・【島根の田んぼでも・・・】発見された白いカエル。\n・青いカエル　突然変異？　８月以降、埼玉県内で発見相次ぐ。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -216,6 +272,8 @@
     "summary": "・まちなかに祭りばやし　和歌山県田辺、白浜で秋祭り。\n・【動画】新生ヤーヤーまつり盛況　３イベント連携で１２０店ずらり、和歌山県田辺。\n・和歌山県田辺市の湊本通り商店街で２８日、「エキストラ商店街」（実行委員会主催）が開かれた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 32,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "シャッター上げ お買い物 和歌山県田辺でエキストラ商店街",
@@ -223,9 +281,7 @@
         "source": "47NEWS",
         "published_at": "2026-11-28 14:30"
       }
-    ],
-    "importance_score": 32,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -236,9 +292,9 @@
     "summary": "・シャッター上げ お買い物　和歌山県田辺でエキストラ商店街。\n・９０代、初めての熊野古道／新しい体験生きがいに／田　辺。\n・ころん映画祭／田辺で１２月２～４日。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 26,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -249,9 +305,9 @@
     "summary": "・ミツバチ講演、巣箱作り／１２月２０日、田辺。\n・シャッター上げ お買い物　和歌山県田辺でエキストラ商店街。\n・親子体験や展示、発表など／２９日まで　田辺市生涯学習フェス。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -262,9 +318,9 @@
     "summary": "・親子体験や展示、発表など／２９日まで　田辺市生涯学習フェス。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -275,9 +331,9 @@
     "summary": "・内藤剛志はレストラン列車に乗って三重県伊勢志摩で美食巡り！「ロコレコ」は和歌山県の白浜町でオススメ巡り！",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -288,8 +344,21 @@
     "summary": "・前号では、紀の川流域で親しまれる、川魚の「オイカワ」を使った郷土料理「じゃこ寿司」を取り上げた。\n・今週はエリアを有田地方に移し、日本有数の漁獲高を誇る「太刀魚（たちうお）」を使った郷土料理を紹介したい。\n・「太刀魚寿司」はとくに箕島漁港周辺で親しまれている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "南海トラフ巨大地震想定訓練 災害時の医療連携を確認 和歌山",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261128de82882",
+    "source": "NHKニュース",
+    "published_at": "2026-11-28 12:21",
+    "summary": "・南海トラフ巨大地震想定訓練 災害時の医療連携を確認 和歌山。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
     "is_featured": false
   },
   {
@@ -301,6 +370,8 @@
     "summary": "・紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答 (毎日新聞)。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 45,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答（毎日新聞）",
@@ -320,9 +391,7 @@
         "source": "毎日新聞",
         "published_at": "2026-11-28 10:30"
       }
-    ],
-    "importance_score": 45,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-28",
@@ -346,9 +415,29 @@
     "summary": "・和歌山県橋本市は、市職員が配偶者の海外赴任などに伴って渡航する場合の休業制度を設ける。\n・同様の制度は、国家公務員の場合は「国家公務員の配偶者同行休業に関する法律」で定められている。\n・県内では和歌山県が14年、白浜町が16年、和歌山市が20年にそれぞれ同行休業に関する条例を施行している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "海外同行、橋本市も休業制度の条例案 配偶者赴任で3年まで 和歌山 [和歌山県]",
+        "url": "https://www.asahi.com/sp/articles/photo/AS20261127004929.html",
+        "source": "朝日新聞",
+        "published_at": "2026-11-28 10:45"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-11-28",
+    "title": "南海フェリー 撤退回避の壁高く",
+    "url": "https://news.yahoo.co.jp/pickup/6604277",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-11-28 10:42",
+    "summary": "・長年にわたり和歌山県と徳島県を結んできた南海フェリーが岐路に立っている。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-28",
