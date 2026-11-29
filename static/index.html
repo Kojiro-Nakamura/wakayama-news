@@ -12,12 +12,14 @@
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <!-- Lucide Icons (バージョン固定 + SRI改ざん検知ハッシュ) -->
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Outfit:wght@400;500;600;700;800&family=Shippori+Mincho:wght@600;700;800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Outfit:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col font-sans antialiased">
 
@@ -50,9 +52,30 @@
         </div>
       </a>
 
-      <!-- 右側バッジ -->
+      <!-- 右側ナビ: モード切替タブ（ニュース / 県政・首長・議員SNS） -->
       <div class="flex items-center gap-2 text-xs">
-        <span class="px-3 py-1.5 rounded-lg bg-orange-50 text-orange-800 border border-orange-200 font-medium flex items-center gap-1.5">
+        <div class="inline-flex rounded-xl bg-slate-100 p-1 border border-slate-200/80 shadow-2xs" id="mainModeTabs">
+          <button
+            type="button"
+            data-mode="news"
+            id="tabBtnNews"
+            class="mode-tab-btn active px-3 py-1.5 rounded-lg font-bold transition-all bg-white text-orange-700 shadow-sm flex items-center gap-1.5"
+          >
+            <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>
+            <span>ニュース一覧</span>
+          </button>
+          <button
+            type="button"
+            data-mode="sns"
+            id="tabBtnSns"
+            class="mode-tab-btn px-3 py-1.5 rounded-lg font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center gap-1.5"
+          >
+            <i data-lucide="radio" class="w-3.5 h-3.5 text-orange-600"></i>
+            <span>県政・首長・議員SNS</span>
+            <span id="snsAccountCountBadge" class="text-[10px] px-1.5 py-0.2 rounded-full bg-orange-100 text-orange-700 font-en font-extrabold">79</span>
+          </button>
+        </div>
+        <span class="hidden lg:flex px-3 py-1.5 rounded-lg bg-orange-50 text-orange-800 border border-orange-200 font-medium items-center gap-1.5">
           <i data-lucide="clock" class="w-3.5 h-3.5 text-orange-600"></i>
           <span>毎日自動巡回</span>
         </span>
@@ -62,13 +85,15 @@
     <!-- サブバー: 統計 & 情報 -->
     <div class="bg-slate-100/70 border-t border-slate-200/80 px-4 py-1.5 text-xs text-slate-600">
       <div class="max-w-6xl mx-auto flex items-center justify-between flex-wrap gap-2">
-        <div class="flex items-center gap-4">
+        <div class="flex items-center gap-3 sm:gap-4 flex-wrap">
           <span class="flex items-center gap-1.5">
             <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
             <span id="statArticles">蓄積記事: -- 件</span>
           </span>
           <span class="text-slate-300">|</span>
           <span id="statDays">アーカイブ: -- 日分</span>
+          <span class="text-slate-300 hidden sm:inline">|</span>
+          <span id="statSnsFeeds" class="hidden sm:inline text-orange-800 font-medium">公式SNS・議員発信: -- 件</span>
         </div>
         <div id="statUpdated" class="text-slate-500">
           自動更新: --
@@ -77,39 +102,96 @@
     </div>
   </header>
 
-  <!-- メインコンテンツ -->
-  <main class="max-w-6xl mx-auto px-4 py-6 flex-1 w-full flex flex-col md:flex-row gap-6">
+  <!-- メインコンテンツ: ニュース一覧ビュー -->
+  <main id="newsViewContainer" class="max-w-6xl mx-auto px-4 py-6 flex-1 w-full flex flex-col md:flex-row gap-6">
 
     <!-- 左サイドバー: 日付アーカイブナビゲーション -->
-    <aside class="w-full md:w-64 shrink-0 space-y-5">
-      <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
-        <div class="flex items-center justify-between mb-3">
-          <h2 class="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
-            <i data-lucide="calendar" class="w-3.5 h-3.5 text-orange-600"></i>
-            日付からさかのぼる
-          </h2>
-          <span class="text-[10px] text-slate-400">日別アーカイブ</span>
-        </div>
+    <aside class="w-full md:w-64 shrink-0 space-y-4">
+      <div class="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+        <!-- モバイル対応: 日付アーカイブ開閉トグルヘッダー -->
+        <button 
+          type="button" 
+          id="dateArchiveToggleBtn" 
+          class="w-full flex items-center justify-between text-left md:cursor-default group"
+        >
+          <div class="flex items-center gap-2">
+            <div class="w-7 h-7 rounded-lg bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
+              <i data-lucide="calendar" class="w-4 h-4"></i>
+            </div>
+            <div>
+              <h2 class="text-xs font-bold text-slate-800 tracking-wide flex items-center gap-1.5">
+                日付からさかのぼる
+              </h2>
+              <p class="text-[10px] text-slate-400 md:hidden">タップして過去アーカイブを開く</p>
+            </div>
+          </div>
+          <!-- モバイルでのみ表示する開閉バッジ -->
+          <span class="md:hidden flex items-center gap-1 text-[11px] font-semibold text-orange-800 bg-orange-50 group-hover:bg-orange-100 border border-orange-200/60 px-2 py-1 rounded-lg transition-colors">
+            <span id="dateArchiveToggleLabel">開く</span>
+            <i data-lucide="chevron-down" id="dateArchiveChevron" class="w-3.5 h-3.5 transition-transform duration-200"></i>
+          </span>
+        </button>
 
-        <!-- 日付ピッカー入力（任意の日付指定） -->
-        <div class="mb-3">
-          <label class="block text-[11px] font-medium text-slate-600 mb-1">特定の日付を指定</label>
-          <input type="date" id="datePickerInput" class="w-full px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500">
-        </div>
+        <!-- アーカイブコンテンツ（スマホでは初期非表示 hidden、PCでは常時表示 md:block） -->
+        <div id="dateArchiveContent" class="hidden md:block mt-3 pt-3 border-t border-slate-100 space-y-3">
+          <!-- 日付ピッカー入力（任意の日付指定） -->
+          <div>
+            <label class="block text-[11px] font-medium text-slate-600 mb-1">特定の日付を指定</label>
+            <input type="date" id="datePickerInput" class="w-full px-2.5 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500">
+          </div>
 
-        <!-- 日付リスト（直近の登録済み日付） -->
-        <div class="space-y-1 max-h-80 overflow-y-auto pr-1" id="dateList">
-          <div class="p-3 text-center text-xs text-slate-400">日付一覧を読み込み中...</div>
+          <!-- 日付リスト（直近の登録済み日付） -->
+          <div class="space-y-1 max-h-72 overflow-y-auto pr-1" id="dateList">
+            <div class="p-3 text-center text-xs text-slate-400">日付一覧を読み込み中...</div>
+          </div>
         </div>
       </div>
 
-      <!-- 和歌山地域メモ -->
-      <div class="bg-gradient-to-br from-amber-50 to-orange-50 p-4 rounded-2xl border border-orange-200/60 text-xs text-amber-900/80 leading-relaxed space-y-2">
-        <div class="font-bold flex items-center gap-1.5 text-orange-800">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-          完全無料で利用中
+      <!-- 県政・首長・県議SNS ショートカットバナー -->
+      <div class="bg-gradient-to-br from-orange-600 to-amber-600 p-4 rounded-2xl text-white shadow-sm space-y-2.5">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-xs">NEW 機能</span>
+          <i data-lucide="share-2" class="w-4 h-4 text-orange-100"></i>
         </div>
-        <p>Google News RSSから和歌山県関連ニュースを自動収集し、日ごとに蓄積しています。スマホのブラウザでもいつでも閲覧・過去検索が可能です。</p>
+        <div class="font-bold text-sm leading-snug">
+          和歌山県・市町村首長・県議会議員のSNSフィード
+        </div>
+        <p class="text-[11px] text-orange-50/90 leading-relaxed">
+          知事・全30市町村長・県議会議員（全42名）のX・Instagram・YouTube・公式ブログ新着を一括チェック！
+        </p>
+        <button
+          type="button"
+          onclick="switchMainMode('sns')"
+          class="w-full py-2 px-3 rounded-xl bg-white text-orange-700 hover:bg-orange-50 font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5"
+        >
+          <i data-lucide="radio" class="w-3.5 h-3.5"></i>
+          <span>公式SNSフィードを見る</span>
+        </button>
+      </div>
+
+      <!-- 和歌山地域メモ ＆ 収集メディア（PCで表示） -->
+      <div class="hidden md:block bg-gradient-to-br from-amber-50 to-orange-50 p-4 rounded-2xl border border-orange-200/60 text-xs text-amber-950 leading-relaxed space-y-2.5">
+        <div class="font-bold flex items-center gap-1.5 text-orange-800">
+          <i data-lucide="newspaper" class="w-3.5 h-3.5"></i>
+          主要な情報収集ソース
+        </div>
+        <ul class="text-[11px] space-y-1 text-amber-950 font-medium">
+          <li>・<a href="https://www.agara.co.jp/" target="_blank" rel="noopener noreferrer" class="hover:underline text-orange-800 font-semibold">紀伊民報 (AGARA)</a></li>
+          <li>・<a href="https://news.wbs.co.jp/" target="_blank" rel="noopener noreferrer" class="hover:underline text-orange-800 font-semibold">WBS和歌山放送ニュース</a></li>
+          <li>・<a href="https://www.wakayamashimpo.co.jp/" target="_blank" rel="noopener noreferrer" class="hover:underline text-orange-800 font-semibold">わかやま新報</a></li>
+          <li>・<a href="https://hidakashimpo.co.jp/" target="_blank" rel="noopener noreferrer" class="hover:underline text-orange-800 font-semibold">日高新報</a></li>
+          <li>・<a href="http://wave.pref.wakayama.lg.jp/news/kensei/" target="_blank" rel="noopener noreferrer" class="hover:underline text-orange-800 font-semibold">和歌山県庁 県政ニュース</a></li>
+          <li>・Google News (全国紙・各局)</li>
+        </ul>
+        <div class="text-[11px] space-y-1 pt-2 border-t border-orange-200/60 text-slate-700">
+          <div class="font-bold text-orange-800 flex items-center gap-1 mb-1">
+            <i data-lucide="map-pin" class="w-3 h-3"></i>
+            県内全30市町村・6郡を完全網羅
+          </div>
+          <div><span class="font-bold text-orange-950">紀北:</span> 和歌山市、海南市、橋本市、紀の川市、岩出市、紀美野町、かつらぎ町、九度山町、高野町</div>
+          <div><span class="font-bold text-orange-950">紀中:</span> 有田市、御坊市、湯浅町、広川町、有田川町、美浜町、日高町、由良町、印南町、みなべ町、日高川町</div>
+          <div><span class="font-bold text-orange-950">紀南:</span> 田辺市、新宮市、白浜町、上富田町、すさみ町、那智勝浦町、太地町、古座川町、北山村、串本町</div>
+        </div>
       </div>
     </aside>
 
@@ -124,12 +206,29 @@
           <input 
             type="text" 
             id="searchInput" 
-            placeholder="タイトルや要約からキーワード検索（例: 白浜, パンダ, 高野山, 知事...）" 
+            placeholder="市町村名やキーワードで検索（例: 白浜町, 田辺市, 和歌山市, 有田川町, パンダ...）" 
             class="w-full pl-10 pr-24 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500 transition-all"
           >
           <button id="searchClearBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-400 hover:text-slate-600 bg-slate-200/60 hover:bg-slate-200 rounded px-1.5 py-0.5">
             クリア
           </button>
+        </div>
+
+        <!-- 市町村・地域クイック絞り込みタグ -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[11px] no-scrollbar" id="regionTags">
+          <span class="text-slate-400 shrink-0 font-medium text-[10px] uppercase tracking-wider">市町村:</span>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="和歌山市">和歌山市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="白浜町">白浜町</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="田辺市">田辺市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="新宮市">新宮市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="串本町">串本町</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="海南市">海南市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="橋本市">橋本市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="有田市">有田市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="有田川町">有田川町</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="御坊市">御坊市</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="高野町">高野町</button>
+          <button type="button" class="region-tag px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-100 hover:text-orange-900 text-slate-600 transition-colors shrink-0 font-medium" data-region="那智勝浦町">那智勝浦町</button>
         </div>
 
         <!-- カテゴリフィルター -->
@@ -158,15 +257,49 @@
         </div>
       </div>
 
-      <!-- 現在表示中の日付ヘッダー -->
-      <div class="flex items-center justify-between px-1">
+      <!-- 現在表示中の日付ヘッダー ＆ 並び順・前日翌日ナビ -->
+      <div class="flex flex-wrap items-center justify-between gap-2 px-1">
         <div class="flex items-baseline gap-2">
-          <h2 id="currentDisplayDate" class="text-lg font-bold text-slate-900 font-serif">
+          <h2 id="currentDisplayDate" class="text-base sm:text-lg font-bold text-slate-900">
             ----年--月--日のニュース
           </h2>
           <span id="currentCountBadge" class="text-xs font-semibold px-2 py-0.5 bg-orange-100 text-orange-700 rounded-full">
             0 件
           </span>
+        </div>
+
+        <div class="flex items-center gap-2 flex-wrap">
+          <!-- 並び順切り替え（注目順 / 新着順） -->
+          <div class="inline-flex rounded-xl bg-slate-200/70 p-0.5 text-xs font-bold" id="sortModeToggle">
+            <button type="button" data-sort="featured" class="sort-btn active px-2.5 py-1 rounded-lg bg-white text-orange-700 shadow-sm transition-all flex items-center gap-1">
+              <span>🔥 注目順</span>
+            </button>
+            <button type="button" data-sort="time" class="sort-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900 transition-all flex items-center gap-1">
+              <span>🕒 新着順</span>
+            </button>
+          </div>
+
+          <!-- 前日・翌日ナビゲーションボタン -->
+          <div class="flex items-center gap-1.5" id="dateNavControls">
+            <button 
+              type="button" 
+              id="prevDateBtn" 
+              class="flex items-center gap-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-95 text-xs font-bold text-slate-700 shadow-sm transition-all disabled:opacity-30 disabled:pointer-events-none group"
+              title="前の日のニュースへ"
+            >
+              <i data-lucide="chevron-left" class="w-4 h-4 text-slate-400 group-hover:text-orange-600 transition-colors"></i>
+              <span>前日</span>
+            </button>
+            <button 
+              type="button" 
+              id="nextDateBtn" 
+              class="flex items-center gap-1 px-3 py-1.5 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-95 text-xs font-bold text-slate-700 shadow-sm transition-all disabled:opacity-30 disabled:pointer-events-none group"
+              title="次の日のニュースへ"
+            >
+              <span>翌日</span>
+              <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover:text-orange-600 transition-colors"></i>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -177,17 +310,220 @@
         </div>
       </div>
 
+      <!-- 最下部の前日・翌日ページネーションバー -->
+      <div id="bottomDateNav" class="pt-2 flex items-center justify-between border-t border-slate-200/80">
+        <button 
+          type="button" 
+          id="bottomPrevDateBtn" 
+          class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-95 text-xs font-bold text-slate-700 shadow-sm transition-all disabled:opacity-30 disabled:pointer-events-none group"
+        >
+          <i data-lucide="arrow-left" class="w-3.5 h-3.5 text-slate-400 group-hover:text-orange-600"></i>
+          <span id="bottomPrevDateLabel">前日のニュース</span>
+        </button>
+        <button 
+          type="button" 
+          id="bottomNextDateBtn" 
+          class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 active:scale-95 text-xs font-bold text-slate-700 shadow-sm transition-all disabled:opacity-30 disabled:pointer-events-none group"
+        >
+          <span id="bottomNextDateLabel">翌日のニュース</span>
+          <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-slate-400 group-hover:text-orange-600"></i>
+        </button>
+      </div>
+
     </section>
   </main>
+
+  <!-- 県政・首長・県議会議員SNSフィード 専用ビュー -->
+  <section id="snsViewContainer" class="hidden max-w-6xl mx-auto px-4 py-6 flex-1 w-full space-y-6">
+    
+    <!-- SNSハブ ヘッダーバナー & フィルター -->
+    <div class="bg-white rounded-2xl border border-slate-200/80 p-5 shadow-sm space-y-4">
+      <div class="flex flex-wrap items-start justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-0.5 rounded-full bg-orange-100 text-orange-800 text-[11px] font-bold flex items-center gap-1">
+              <i data-lucide="radio" class="w-3 h-3 text-orange-600"></i>
+              公式SNS・動画・活動ブログハブ
+            </span>
+            <span id="snsFeedLastUpdated" class="text-[11px] text-slate-400 font-en"></span>
+          </div>
+          <h2 class="text-lg sm:text-xl font-bold text-slate-900">
+            和歌山県・市町村首長・県議会議員 公式SNSフィード
+          </h2>
+          <p class="text-xs text-slate-500">
+            和歌山県知事・県庁公式、県内全30市町村（首長・自治体公式）、和歌山県議会議員（全42名）のX・Instagram・Facebook・YouTube・公式ブログ新着を網羅
+          </p>
+        </div>
+
+        <!-- 検索ボックス -->
+        <div class="relative w-full sm:w-72">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+          <input
+            type="text"
+            id="snsSearchInput"
+            placeholder="氏名・市町村・会派・キーワード検索..."
+            class="w-full pl-9 pr-8 py-2 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500/20 focus:border-orange-500"
+          >
+        </div>
+      </div>
+
+      <!-- 区分タブ ＆ 地域・プラットフォーム絞り込み -->
+      <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-100">
+        <!-- カテゴリ区分タブ -->
+        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs no-scrollbar" id="snsCategoryTabs">
+          <button type="button" data-sns-cat="all" class="sns-cat-btn active px-3 py-1.5 rounded-xl font-bold bg-slate-900 text-white transition-all">
+            すべて
+          </button>
+          <button type="button" data-sns-cat="pref" class="sns-cat-btn px-3 py-1.5 rounded-xl font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all flex items-center gap-1">
+            <span>🏛️ 和歌山県・知事</span>
+          </button>
+          <button type="button" data-sns-cat="mayor" class="sns-cat-btn px-3 py-1.5 rounded-xl font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all flex items-center gap-1">
+            <span>🏢 市町村首長・30市町村</span>
+          </button>
+          <button type="button" data-sns-cat="assembly" class="sns-cat-btn px-3 py-1.5 rounded-xl font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition-all flex items-center gap-1">
+            <span>🎙️ 和歌山県議会議員 (42名)</span>
+          </button>
+        </div>
+
+        <!-- 地域フィルター & プラットフォームフィルター -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <div class="inline-flex rounded-xl bg-slate-100 p-0.5 border border-slate-200/70" id="snsRegionFilter">
+            <button type="button" data-sns-region="all" class="sns-region-btn active px-2.5 py-1 rounded-lg bg-white text-slate-900 font-bold shadow-2xs">全域</button>
+            <button type="button" data-sns-region="紀北" class="sns-region-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900 font-medium">紀北</button>
+            <button type="button" data-sns-region="紀中" class="sns-region-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900 font-medium">紀中</button>
+            <button type="button" data-sns-region="紀南" class="sns-region-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900 font-medium">紀南</button>
+          </div>
+
+          <select id="snsPlatformFilter" class="px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-medium text-slate-700 focus:outline-none focus:border-orange-500">
+            <option value="all">全SNS・メディア</option>
+            <option value="x">𝕏 (旧Twitter)</option>
+            <option value="instagram">Instagram</option>
+            <option value="facebook">Facebook</option>
+            <option value="youtube">YouTube動画</option>
+            <option value="blog">公式ブログ・note</option>
+            <option value="web">自治体新着・HP</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2カラム構成: 左 = 新着SNS・動画・ブログタイムライン + X埋め込み / 右 = 公式アカウント名鑑ディレクトリ -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      
+      <!-- 左カラム (7/12): 自動収集SNSフィード・タイムライン -->
+      <div class="lg:col-span-7 space-y-4">
+        <div class="flex items-center justify-between px-1">
+          <div class="flex items-center gap-2">
+            <h3 class="text-base font-bold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="w-4 h-4 text-orange-600"></i>
+              <span>最新フィード・動画・活動報告</span>
+            </h3>
+            <span id="snsFeedCountBadge" class="text-xs font-semibold px-2 py-0.5 bg-orange-100 text-orange-700 rounded-full">0 件</span>
+          </div>
+          <button
+            type="button"
+            id="snsResetAccountFilterBtn"
+            class="hidden text-xs font-bold text-orange-700 bg-orange-50 hover:bg-orange-100 border border-orange-200 px-2.5 py-1 rounded-lg transition-colors"
+          >
+            特定アカウント絞り込みを解除 ✕
+          </button>
+        </div>
+
+        <div id="snsTimelineContainer" class="space-y-3">
+          <div class="p-10 text-center text-slate-400 text-xs bg-white rounded-2xl border border-slate-200">
+            SNSフィードを読み込んでいます...
+          </div>
+        </div>
+      </div>
+
+      <!-- 右カラム (5/12): Xライブタイムライン表示 & 公式アカウント一覧ディレクトリ -->
+      <div class="lg:col-span-5 space-y-5">
+        
+        <!-- X (旧Twitter) 公式タイムライン埋め込みウィジェット -->
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-6 h-6 rounded-lg bg-slate-900 text-white font-bold text-xs flex items-center justify-center">𝕏</span>
+              <div>
+                <h3 class="text-xs font-bold text-slate-900" id="xEmbedTitle">公式X ライブタイムライン</h3>
+                <p class="text-[10px] text-slate-400">アカウントを選択してX投稿を表示・外部閲覧</p>
+              </div>
+            </div>
+            <a
+              id="xEmbedDirectLink"
+              href="https://x.com/wakayamapref"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[11px] font-bold text-orange-700 hover:underline flex items-center gap-1"
+            >
+              <span>Xで開く</span>
+              <i data-lucide="external-link" class="w-3 h-3"></i>
+            </a>
+          </div>
+
+          <!-- Xアカウント切り替えセレクト -->
+          <div>
+            <select id="xTimelineAccountSelect" class="w-full px-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:border-orange-500">
+              <option value="wakayamapref">和歌山県庁 公式 (@wakayamapref)</option>
+              <option value="bousai_wakayama">防災わかやま 危機管理局 (@bousai_wakayama)</option>
+              <option value="wakapan_kouhou">和歌山県観光連盟 わかぱん (@wakapan_kouhou)</option>
+              <option value="wakayama_master">和歌山市役所 公式 (@wakayama_master)</option>
+              <option value="tanabecity">田辺市役所 公式 (@tanabecity)</option>
+              <option value="Shingu_City">新宮市役所 公式 (@Shingu_City)</option>
+              <option value="hashibou_kanko">橋本市 公式 (@hashibou_kanko)</option>
+              <option value="shokokanko">有田市 公式 (@shokokanko)</option>
+              <option value="KatsuragiTown">かつらぎ町 公式 (@KatsuragiTown)</option>
+              <option value="yuasa_town">湯浅町 公式 (@yuasa_town)</option>
+              <option value="join_hajimail">有田川町 公式 (@join_hajimail)</option>
+              <option value="mihama_wakayama">美浜町 公式 (@mihama_wakayama)</option>
+              <option value="hidaka_town">日高町 公式 (@hidaka_town)</option>
+              <option value="inamichou">印南町 公式 (@inamichou)</option>
+              <option value="Minabe_Town">みなべ町 公式 (@Minabe_Town)</option>
+              <option value="hidakagawa_town">日高川町 公式 (@hidakagawa_town)</option>
+              <option value="Nachikatsuura">那智勝浦町 公式 (@Nachikatsuura)</option>
+              <option value="yumih0087">林 佑美 県議会議員 (@yumih0087)</option>
+              <option value="GENSOAKIHITO">玄素 彰人 県議会議員 (@GENSOAKIHITO)</option>
+              <option value="navigarasu2">谷口 和樹 県議会議員 (@navigarasu2)</option>
+            </select>
+          </div>
+
+          <div id="xTimelineWidgetBox" class="rounded-xl border border-slate-100 bg-slate-50 overflow-hidden min-h-[280px] max-h-[420px] overflow-y-auto p-2">
+            <a class="twitter-timeline" data-lang="ja" data-height="380" data-theme="light" href="https://twitter.com/wakayamapref?ref_src=twsrc%5Etfw">
+              @wakayamapref のXタイムラインを読み込み中...
+            </a>
+          </div>
+        </div>
+
+        <!-- 公式アカウント名鑑ディレクトリ -->
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+              <i data-lucide="users" class="w-4 h-4 text-orange-600"></i>
+              <span>公式アカウント名鑑</span>
+            </h3>
+            <span id="snsDirectoryCountBadge" class="text-[11px] font-semibold px-2 py-0.5 bg-slate-100 text-slate-700 rounded-full">0 名/機関</span>
+          </div>
+          <p class="text-[11px] text-slate-400">
+            各カードからX・Instagram・Facebook・YouTube・公式ブログへ直接アクセス、またはフィードを絞り込めます。
+          </p>
+          <div id="snsAccountsDirectoryContainer" class="space-y-2.5 max-h-[720px] overflow-y-auto pr-1">
+            <div class="p-6 text-center text-xs text-slate-400">アカウント名鑑を読み込み中...</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
 
   <!-- フッター -->
   <footer class="bg-white border-t border-slate-200 py-6 mt-auto text-xs text-slate-500 text-center">
     <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
       <div>
-        <span>和歌山デイリーニュース 🗞️ 完全無料・毎日自動更新の地域ニュースアーカイブ</span>
+        <span>和歌山デイリーニュース 🍊 完全無料・毎日自動更新の地域ニュースアーカイブ</span>
       </div>
       <div>
-        <span>ホスティング: GitHub Pages | 収集元: Google News RSS</span>
+        <span>収集元: Google News / 紀伊民報 / WBS和歌山放送 / わかやま新報 / 日高新報 / 和歌山県政ニュース</span>
       </div>
     </div>
   </footer>

@@ -1,0 +1,1795 @@
+{
+  "accounts": [
+    {
+      "id": "pref-governor-miyazaki",
+      "category": "pref",
+      "name": "宮﨑 泉",
+      "reading": "みやざき いずみ",
+      "role": "和歌山県知事",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "無所属（公選第23代・1期）",
+      "description": "和歌山県知事（2025年6月就任）。知事定例記者会見や県政の最新動向、活動報告を発信。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/chiji/",
+        "personal_site": "https://miyazaki-izumi.com/",
+        "x": "https://x.com/wakayamapref",
+        "x_handle": "wakayamapref",
+        "instagram": "https://www.instagram.com/insta_wakayama/",
+        "facebook": "https://www.facebook.com/pref.wakayama/",
+        "youtube": "https://www.youtube.com/@PrefWakayama"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "和歌山県公式YouTube（知事会見・広報）",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPraGAXzxu-oNA1_U8HszlQ"
+        }
+      ]
+    },
+    {
+      "id": "pref-wakayama-official",
+      "category": "pref",
+      "name": "和歌山県庁（広報課）",
+      "reading": "わかやまけんちょう",
+      "role": "和歌山県公式アカウント",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "行政公式",
+      "description": "和歌山県の観光・イベント・県政施策・報道発表を発信する公式アカウント。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/",
+        "x": "https://x.com/wakayamapref",
+        "x_handle": "wakayamapref",
+        "instagram": "https://www.instagram.com/insta_wakayama/",
+        "facebook": "https://www.facebook.com/pref.wakayama/",
+        "youtube": "https://www.youtube.com/@PrefWakayama",
+        "line": "https://page.line.me/wakayama_pref"
+      },
+      "feeds": []
+    },
+    {
+      "id": "pref-wakayama-bousai",
+      "category": "pref",
+      "name": "防災わかやま（危機管理局）",
+      "reading": "ぼうさいわかやま",
+      "role": "和歌山県危機管理局 公式",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "行政公式",
+      "description": "気象警報・地震・津波・避難情報など、和歌山県内の災害・防災関連情報をリアルタイム発信。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/011400/bousai/",
+        "x": "https://x.com/bousai_wakayama",
+        "x_handle": "bousai_wakayama"
+      },
+      "feeds": []
+    },
+    {
+      "id": "pref-wakayama-gikai",
+      "category": "pref",
+      "name": "和歌山県議会（公式）",
+      "reading": "わかやまけんぎかい",
+      "role": "和歌山県議会事務局 公式",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "議会公式",
+      "description": "定例会・一般質問・委員会の活動状況や県議会広報番組・手話だよりを配信。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/www/index.html",
+        "instagram": "https://www.instagram.com/wakayamakengikai/",
+        "youtube": "https://www.youtube.com/@wakayamakengikai"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "和歌山県議会公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCTpinu0cR8Eum0Qr9Cyda8A"
+        }
+      ]
+    },
+    {
+      "id": "pref-wakayama-digital",
+      "category": "pref",
+      "name": "和歌山県デジタル社会推進課・水産局",
+      "reading": "わかやまけん 公式note",
+      "role": "和歌山県庁 公式note",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "行政公式",
+      "description": "和歌山県のDX推進・eスポーツ・地域デジタル化や和歌山県水産局の現場レポートをnoteで発信。",
+      "links": {
+        "website": "https://note.com/wakayama_digital",
+        "note": "https://note.com/wakayama_digital"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "note",
+          "label": "和歌山県デジタル社会推進課 公式note",
+          "url": "https://note.com/wakayama_digital/rss"
+        },
+        {
+          "type": "rss",
+          "platform": "note",
+          "label": "和歌山県水産局 公式note",
+          "url": "https://note.com/wakayama_suisan/rss"
+        }
+      ]
+    },
+    {
+      "id": "pref-wakayama-tourism",
+      "category": "pref",
+      "name": "和歌山県観光連盟（わかぱん）",
+      "reading": "わかやまけんかんこうれんめい",
+      "role": "和歌山県公式観光PR",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "観光公式",
+      "description": "和歌山観光PRシンボルキャラクター「わかぱん」や公式観光チャンネルによる旬の観光・イベント情報。",
+      "links": {
+        "website": "https://www.wakayama-kanko.or.jp/",
+        "x": "https://x.com/wakapan_kouhou",
+        "x_handle": "wakapan_kouhou",
+        "instagram": "https://www.instagram.com/nagomi_wakayama_tourism/",
+        "facebook": "https://www.facebook.com/wakayamakanko/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30000",
+      "category": "mayor",
+      "name": "宮﨑 泉（和歌山県知事）",
+      "person_name": "宮﨑 泉",
+      "reading": "みやざき いずみ",
+      "role": "和歌山県知事・和歌山県公式",
+      "area": "和歌山県",
+      "region_group": "県全域",
+      "party": "無所属（1期）",
+      "description": "和歌山県知事 宮﨑 泉（みやざき いずみ）および和歌山県役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/",
+        "personal_site": "https://miyazaki-izumi.com/",
+        "x": "https://x.com/wakayamapref",
+        "x_handle": "wakayamapref",
+        "instagram": "https://www.instagram.com/insta_wakayama/",
+        "facebook": "https://www.facebook.com/pref.wakayama/",
+        "youtube": "https://www.youtube.com/user/PrefWakayama",
+        "line": "https://page.line.me/wakayama_pref",
+        "kouhou": "https://www.pref.wakayama.lg.jp/prefg/000200/kenmin/kenmin.html"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "和歌山県公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPraGAXzxu-oNA1_U8HszlQ"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30201",
+      "category": "mayor",
+      "name": "尾崎 太郎（和歌山市市長）",
+      "person_name": "尾崎 太郎",
+      "reading": "おざき たろう",
+      "role": "和歌山市市長・和歌山市公式",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "無所属（1期）",
+      "description": "和歌山市市長 尾崎 太郎（おざき たろう）および和歌山市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.wakayama.wakayama.jp/",
+        "x": "https://x.com/wakayama_master",
+        "x_handle": "wakayama_master",
+        "facebook": "https://www.facebook.com/wakayamacity/",
+        "youtube": "https://www.youtube.com/user/wakayamacitychannel",
+        "line": "https://page.line.me/wakayama_city",
+        "kouhou": "https://www.city.wakayama.wakayama.jp/shisei/hasshin/1000027/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "和歌山市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCmsVapmQzzQDbryHVm8lSRA"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "和歌山市公式新着情報",
+          "url": "https://www.city.wakayama.wakayama.jp/news.rss"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30202",
+      "category": "mayor",
+      "name": "神出 政巳（海南市市長）",
+      "person_name": "神出 政巳",
+      "reading": "じんで まさみ",
+      "role": "海南市市長・海南市公式",
+      "area": "海南市",
+      "region_group": "紀北",
+      "party": "無所属（6期）",
+      "description": "海南市市長 神出 政巳（じんで まさみ）および海南市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.kainan.lg.jp/",
+        "instagram": "https://www.instagram.com/kainan_official/",
+        "facebook": "https://www.facebook.com/city.kainan/",
+        "line": "https://page.line.me/kainan_city",
+        "kouhou": "https://www.city.kainan.lg.jp/shiseijoho/citypromotion/kohokainan/"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "海南市公式新着情報",
+          "url": "https://www.city.kainan.lg.jp/cgi-bin/feed.php?siteNew=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30203",
+      "category": "mayor",
+      "name": "平木 哲朗（橋本市市長）",
+      "person_name": "平木 哲朗",
+      "reading": "ひらき てつろう",
+      "role": "橋本市市長・橋本市公式",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "party": "無所属（4期）",
+      "description": "橋本市市長 平木 哲朗（ひらき てつろう）および橋本市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.hashimoto.lg.jp/",
+        "personal_site": "http://hirakitetsuro.mond.jp/",
+        "x": "https://x.com/hashibou_kanko",
+        "x_handle": "hashibou_kanko",
+        "instagram": "https://www.instagram.com/hashimoto_city/",
+        "facebook": "https://www.facebook.com/hashimotocity/",
+        "youtube": "https://www.youtube.com/channel/UCAB1N4jDY7E6Z_NdT0UXh_w",
+        "line": "https://page.line.me/hashimoto_city",
+        "kouhou": "https://www.city.hashimoto.lg.jp/guide/sogoseisakubu/hisho_koho/kouhou_pdf/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "橋本市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAB1N4jDY7E6Z_NdT0UXh_w"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "橋本市公式新着情報",
+          "url": "https://www.city.hashimoto.lg.jp/cgi-bin/feed.php?siteNew=1&displayRange=90"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30204",
+      "category": "mayor",
+      "name": "玉木 久登（有田市市長）",
+      "person_name": "玉木 久登",
+      "reading": "たまき ひさと",
+      "role": "有田市市長・有田市公式",
+      "area": "有田市",
+      "region_group": "紀中",
+      "party": "無所属（1期）",
+      "description": "有田市市長 玉木 久登（たまき ひさと）および有田市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.arida.lg.jp/",
+        "x": "https://x.com/shokokanko",
+        "x_handle": "shokokanko",
+        "instagram": "https://www.instagram.com/arida_quality/",
+        "facebook": "https://www.facebook.com/hisato.tamaki/",
+        "youtube": "https://www.youtube.com/channel/UCBHHhajF8begL5CSXBLqQyA",
+        "line": "https://page.line.me/arida_city",
+        "kouhou": "https://www.city.arida.lg.jp/shisei/kohokocho/kohoarida/index.html"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "有田市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHHhajF8begL5CSXBLqQyA"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "有田市公式新着情報",
+          "url": "https://www.city.arida.lg.jp/news.rss"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30205",
+      "category": "mayor",
+      "name": "三浦 源吾（御坊市市長）",
+      "person_name": "三浦 源吾",
+      "reading": "みうら げんご",
+      "role": "御坊市市長・御坊市公式",
+      "area": "御坊市",
+      "region_group": "紀中",
+      "party": "無所属（2期）",
+      "description": "御坊市市長 三浦 源吾（みうら げんご）および御坊市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.gobo.lg.jp/",
+        "facebook": "https://www.facebook.com/city.gobo/",
+        "youtube": "https://www.youtube.com/@gobo_city",
+        "line": "https://page.line.me/gobo.city",
+        "kouhou": "https://www.city.gobo.lg.jp/sisei/kohokotyo/koho_gobo/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "御坊市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCgPBT34nzmbCLVId7c3Odnw"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "御坊市公式新着情報",
+          "url": "https://www.city.gobo.lg.jp/cgi-bin/feed.php?siteNew=1&displayCount=10&displayRange=30&includeShortcut=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30206",
+      "category": "mayor",
+      "name": "真砂 充敏（田辺市市長）",
+      "person_name": "真砂 充敏",
+      "reading": "まなご みつとし",
+      "role": "田辺市市長・田辺市公式",
+      "area": "田辺市",
+      "region_group": "紀南",
+      "party": "無所属（6期）",
+      "description": "田辺市市長 真砂 充敏（まなご みつとし）および田辺市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.tanabe.lg.jp/",
+        "x": "https://x.com/tanabecity",
+        "x_handle": "tanabecity",
+        "facebook": "https://www.facebook.com/tanabecity/",
+        "youtube": "https://www.youtube.com/@tanabecitychannel?si=2h4m-cPVPF0b_E_b",
+        "line": "https://page.line.me/tanabecity",
+        "kouhou": "https://www.city.tanabe.lg.jp/kouhou/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "田辺市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC1gp8TTMB_1U2lM8lAAec4g"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30207",
+      "category": "mayor",
+      "name": "上田 勝之（新宮市市長）",
+      "person_name": "上田 勝之",
+      "reading": "うえだ かつゆき",
+      "role": "新宮市市長・新宮市公式",
+      "area": "新宮市",
+      "region_group": "紀南",
+      "party": "無所属（1期）",
+      "description": "新宮市市長 上田 勝之（うえだ かつゆき）および新宮市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.shingu.lg.jp/",
+        "x": "https://x.com/Shingu_City",
+        "x_handle": "Shingu_City",
+        "facebook": "https://www.facebook.com/cityshingu/",
+        "youtube": "https://www.youtube.com/@%E5%B8%82%E5%BD%B9%E6%89%80%E6%96%B0%E5%AE%AE",
+        "line": "https://page.line.me/shingu_city",
+        "kouhou": "https://www.city.shingu.lg.jp/forms/info/info.aspx?info_id=19182"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "新宮市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbLdQYADw48CscKuIBziXYw"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "新宮市公式新着情報",
+          "url": "https://www.city.shingu.lg.jp/RSSFeed/whatsnew"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30208",
+      "category": "mayor",
+      "name": "岸本 健（紀の川市市長）",
+      "person_name": "岸本 健",
+      "reading": "きしもと たけし",
+      "role": "紀の川市市長・紀の川市公式",
+      "area": "紀の川市",
+      "region_group": "紀北",
+      "party": "無所属（2期）",
+      "description": "紀の川市市長 岸本 健（きしもと たけし）および紀の川市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.kinokawa.lg.jp/",
+        "instagram": "https://www.instagram.com/takeshikishimoto/",
+        "facebook": "https://www.facebook.com/kinokawacity/",
+        "youtube": "https://www.youtube.com/channel/UC16uC_BR_PIl_TIXRprh12g",
+        "line": "https://page.line.me/kinokawacity",
+        "kouhou": "https://www.city.kinokawa.lg.jp/cityinfo/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "紀の川市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC16uC_BR_PIl_TIXRprh12g"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30209",
+      "category": "mayor",
+      "name": "中芝 正幸（岩出市市長）",
+      "person_name": "中芝 正幸",
+      "reading": "なかしば まさゆき",
+      "role": "岩出市市長・岩出市公式",
+      "area": "岩出市",
+      "region_group": "紀北",
+      "party": "無所属（8期）",
+      "description": "岩出市市長 中芝 正幸（なかしば まさゆき）および岩出市役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.city.iwade.lg.jp/",
+        "instagram": "https://www.instagram.com/iwade.city",
+        "facebook": "https://www.facebook.com/iwadecity/",
+        "youtube": "https://www.youtube.com/channel/UCNnfw1MX7NlIMmw8yP8IPkA",
+        "line": "https://page.line.me/iwade.city",
+        "kouhou": "https://www.city.iwade.lg.jp/kouhou/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "岩出市公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNnfw1MX7NlIMmw8yP8IPkA"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30304",
+      "category": "mayor",
+      "name": "小川 裕康（紀美野町町長）",
+      "person_name": "小川 裕康",
+      "reading": "おがわ ひろやす",
+      "role": "紀美野町町長・紀美野町公式",
+      "area": "紀美野町",
+      "region_group": "紀北",
+      "party": "無所属（2期）",
+      "description": "紀美野町町長 小川 裕康（おがわ ひろやす）および紀美野町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.kimino.wakayama.jp/",
+        "instagram": "https://www.instagram.com/kimino_official_",
+        "youtube": "https://www.youtube.com/channel/UCNPwJZSbK1ql4QHm5j7V3ag",
+        "kouhou": "https://www.town.kimino.wakayama.jp/sagasu/somuka/koho/koho_kimino/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "紀美野町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNPwJZSbK1ql4QHm5j7V3ag"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "紀美野町公式新着情報",
+          "url": "https://www.town.kimino.wakayama.jp/cgi-bin/feed.php?siteNew=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30341",
+      "category": "mayor",
+      "name": "中阪 雅則（かつらぎ町町長）",
+      "person_name": "中阪 雅則",
+      "reading": "なかさか まさのり",
+      "role": "かつらぎ町町長・かつらぎ町公式",
+      "area": "かつらぎ町",
+      "region_group": "紀北",
+      "party": "無所属（2期）",
+      "description": "かつらぎ町町長 中阪 雅則（なかさか まさのり）およびかつらぎ町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.katsuragi.wakayama.jp/",
+        "x": "https://x.com/KatsuragiTown",
+        "x_handle": "KatsuragiTown",
+        "instagram": "https://www.instagram.com/katsuragi_town",
+        "youtube": "https://www.youtube.com/channel/UCaXX5mHzr7z8Gjc41Ju9Aog",
+        "line": "https://page.line.me/katsuragi-town",
+        "kouhou": "https://www.town.katsuragi.wakayama.jp/050/080/010/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "かつらぎ町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaXX5mHzr7z8Gjc41Ju9Aog"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30343",
+      "category": "mayor",
+      "name": "岡本 章（九度山町町長）",
+      "person_name": "岡本 章",
+      "reading": "おかもと あきら",
+      "role": "九度山町町長・九度山町公式",
+      "area": "九度山町",
+      "region_group": "紀北",
+      "party": "無所属（6期）",
+      "description": "九度山町町長 岡本 章（おかもと あきら）および九度山町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.kudoyama.lg.jp/",
+        "line": "https://page.line.me/kudoyama",
+        "kouhou": "https://www.town.kudoyama.wakayama.jp/kouhou/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30344",
+      "category": "mayor",
+      "name": "平野 嘉也（高野町町長）",
+      "person_name": "平野 嘉也",
+      "reading": "ひらの よしや",
+      "role": "高野町町長・高野町公式",
+      "area": "高野町",
+      "region_group": "紀北",
+      "party": "無所属（4期）",
+      "description": "高野町町長 平野 嘉也（ひらの よしや）および高野町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.koya.wakayama.jp/",
+        "instagram": "https://www.instagram.com/koya_wakayama/",
+        "facebook": "https://www.facebook.com/townkoya/",
+        "youtube": "https://www.youtube.com/@和歌山県高野町-n3j",
+        "line": "https://page.line.me/town.koya",
+        "kouhou": "https://www.town.koya.wakayama.jp/koho_koya"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "高野町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtjoCIS31JfpltaGOZgdFtw"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30361",
+      "category": "mayor",
+      "name": "横矢 政明（湯浅町町長）",
+      "person_name": "横矢 政明",
+      "reading": "よこや まさあき",
+      "role": "湯浅町町長・湯浅町公式",
+      "area": "湯浅町",
+      "region_group": "紀中",
+      "party": "無所属（1期）",
+      "description": "湯浅町町長 横矢 政明（よこや まさあき）および湯浅町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.yuasa.wakayama.jp/",
+        "x": "https://x.com/yuasa_town",
+        "x_handle": "yuasa_town",
+        "instagram": "https://www.instagram.com/syouyu_yuasa290428/",
+        "youtube": "https://www.youtube.com/channel/UCZcZItcZfthVGArPXL7mffQ?si=5VG0CK0pIs2mdc8x",
+        "line": "https://page.line.me/yuasa_town",
+        "kouhou": "https://www.town.yuasa.wakayama.jp/site/kohoyuasa/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "湯浅町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZcZItcZfthVGArPXL7mffQ"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30362",
+      "category": "mayor",
+      "name": "樫原 淳奈（広川町町長）",
+      "person_name": "樫原 淳奈",
+      "reading": "かしはら じゅんな",
+      "role": "広川町町長・広川町公式",
+      "area": "広川町",
+      "region_group": "紀中",
+      "party": "無所属（1期）",
+      "description": "広川町町長 樫原 淳奈（かしはら じゅんな）および広川町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.hirogawa.wakayama.jp/",
+        "instagram": "https://www.instagram.com/hirogawa_town_wakayama/",
+        "facebook": "https://www.facebook.com/hirogawa/",
+        "youtube": "https://www.youtube.com/channel/UCobMpNUSmD4k9j0Nmr9N_Yg",
+        "line": "https://page.line.me/hirogawa.town",
+        "kouhou": "https://www.town.hirogawa.wakayama.jp/kouhoushi/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "広川町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCobMpNUSmD4k9j0Nmr9N_Yg"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30366",
+      "category": "mayor",
+      "name": "坂頭 徳彦（有田川町町長）",
+      "person_name": "坂頭 徳彦",
+      "reading": "さかがしら のりひこ",
+      "role": "有田川町町長・有田川町公式",
+      "area": "有田川町",
+      "region_group": "紀中",
+      "party": "無所属（1期）",
+      "description": "有田川町町長 坂頭 徳彦（さかがしら のりひこ）および有田川町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.aridagawa.lg.jp/",
+        "x": "https://x.com/join_hajimail",
+        "x_handle": "join_hajimail",
+        "instagram": "https://www.instagram.com/aridagawa_official/",
+        "facebook": "https://www.facebook.com/AridagawaTown/",
+        "youtube": "https://www.youtube.com/channel/UCFIdI-Z0Tkg3BdAEH39yYUA",
+        "kouhou": "https://www.town.aridagawa.lg.jp/top/chosei/koho/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "有田川町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFIdI-Z0Tkg3BdAEH39yYUA"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "有田川町公式新着情報",
+          "url": "https://www.town.aridagawa.lg.jp/cgi-bin/feed.php?siteNew=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30381",
+      "category": "mayor",
+      "name": "籔内 美和子（美浜町町長）",
+      "person_name": "籔内 美和子",
+      "reading": "やぶうち みわこ",
+      "role": "美浜町町長・美浜町公式",
+      "area": "美浜町",
+      "region_group": "紀中",
+      "party": "無所属（2期）",
+      "description": "美浜町町長 籔内 美和子（やぶうち みわこ）および美浜町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "http://www.town.mihama.wakayama.jp/",
+        "x": "https://x.com/mihama_wakayama",
+        "x_handle": "mihama_wakayama",
+        "instagram": "https://www.instagram.com/mihama_wakayama/",
+        "youtube": "https://www.youtube.com/channel/UCkSEYUQH0m_YODjqIO4eB5w?si=z4mqgPW9_1EDZLNE",
+        "kouhou": "http://www.town.mihama.wakayama.jp/docs/2014012000185/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "美浜町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkSEYUQH0m_YODjqIO4eB5w"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30382",
+      "category": "mayor",
+      "name": "松本 秀司（日高町町長）",
+      "person_name": "松本 秀司",
+      "reading": "まつもと しゅうじ",
+      "role": "日高町町長・日高町公式",
+      "area": "日高町",
+      "region_group": "紀中",
+      "party": "無所属（4期）",
+      "description": "日高町町長 松本 秀司（まつもと しゅうじ）および日高町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "http://www.town.wakayama-hidaka.lg.jp/",
+        "x": "https://x.com/hidaka_town",
+        "x_handle": "hidaka_town",
+        "kouhou": "http://www.town.wakayama-hidaka.lg.jp/bunya/koho/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30383",
+      "category": "mayor",
+      "name": "山名 実（由良町町長）",
+      "person_name": "山名 実",
+      "reading": "やまな みのる",
+      "role": "由良町町長・由良町公式",
+      "area": "由良町",
+      "region_group": "紀中",
+      "party": "無所属（2期）",
+      "description": "由良町町長 山名 実（やまな みのる）および由良町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.yura.lg.jp/",
+        "youtube": "https://www.youtube.com/channel/UCn8O6eM8EmaStUarmyvceyg?si=zrHJtzF-CWY7SCvH",
+        "line": "https://page.line.me/yuracity",
+        "kouhou": "http://www.town.yura.wakayama.jp/bunya/koho/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "由良町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCn8O6eM8EmaStUarmyvceyg"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30390",
+      "category": "mayor",
+      "name": "日裏 勝己（印南町町長）",
+      "person_name": "日裏 勝己",
+      "reading": "ひうら かつみ",
+      "role": "印南町町長・印南町公式",
+      "area": "印南町",
+      "region_group": "紀中",
+      "party": "無所属（4期）",
+      "description": "印南町町長 日裏 勝己（ひうら かつみ）および印南町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.wakayama-inami.lg.jp/",
+        "x": "https://x.com/inamichou",
+        "x_handle": "inamichou",
+        "kouhou": "https://www.town.wakayama-inami.lg.jp/0000000306.html"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "印南町公式新着情報",
+          "url": "https://www.town.wakayama-inami.lg.jp/rss/rss.xml"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30391",
+      "category": "mayor",
+      "name": "山本 秀平（みなべ町町長）",
+      "person_name": "山本 秀平",
+      "reading": "やまもと しゅうへい",
+      "role": "みなべ町町長・みなべ町公式",
+      "area": "みなべ町",
+      "region_group": "紀中",
+      "party": "無所属（1期）",
+      "description": "みなべ町町長 山本 秀平（やまもと しゅうへい）およびみなべ町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.minabe.lg.jp/",
+        "x": "https://x.com/Minabe_Town",
+        "x_handle": "Minabe_Town",
+        "instagram": "https://www.instagram.com/minabe_town/",
+        "youtube": "https://www.youtube.com/channel/UCcTk_LhW2IXbYoh4DWSIWqQ",
+        "line": "https://page.line.me/minabe.town",
+        "kouhou": "https://www.town.minabe.lg.jp/docs/2013091800013/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "みなべ町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcTk_LhW2IXbYoh4DWSIWqQ"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30392",
+      "category": "mayor",
+      "name": "久留米 啓史（日高川町町長）",
+      "person_name": "久留米 啓史",
+      "reading": "くるめ ひろふみ",
+      "role": "日高川町町長・日高川町公式",
+      "area": "日高川町",
+      "region_group": "紀中",
+      "party": "無所属（3期）",
+      "description": "日高川町町長 久留米 啓史（くるめ ひろふみ）および日高川町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.hidakagawa.lg.jp/",
+        "x": "https://x.com/hidakagawa_town",
+        "x_handle": "hidakagawa_town",
+        "facebook": "https://www.facebook.com/hidakagawa/",
+        "kouhou": "https://www.town.hidakagawa.lg.jp/tyousei/kouhou/kouhoushi/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30401",
+      "category": "mayor",
+      "name": "大江 康弘（白浜町町長）",
+      "person_name": "大江 康弘",
+      "reading": "おおえ やすひろ",
+      "role": "白浜町町長・白浜町公式",
+      "area": "白浜町",
+      "region_group": "紀南",
+      "party": "無所属（1期）",
+      "description": "白浜町町長 大江 康弘（おおえ やすひろ）および白浜町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.shirahama.wakayama.jp/",
+        "instagram": "https://www.instagram.com/insta_shirahama/",
+        "facebook": "https://www.facebook.com/shirahamatown/",
+        "youtube": "https://www.youtube.com/@movieshirahama-town9912?si=Y75aEDmlyksaanLD",
+        "kouhou": "https://www.town.shirahama.wakayama.jp/gyousei/koho/koho/1455531709187.html"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "白浜町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZBtrisIssVz8n0NbeHvlPA"
+        },
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "白浜町公式新着情報",
+          "url": "https://www.town.shirahama.wakayama.jp/cgi-bin/feed.php?siteNew=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30404",
+      "category": "mayor",
+      "name": "奥田 誠（上富田町町長）",
+      "person_name": "奥田 誠",
+      "reading": "おくだ まこと",
+      "role": "上富田町町長・上富田町公式",
+      "area": "上富田町",
+      "region_group": "紀南",
+      "party": "無所属（3期）",
+      "description": "上富田町町長 奥田 誠（おくだ まこと）および上富田町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.kamitonda.lg.jp/",
+        "facebook": "https://www.facebook.com/kamitondatown/",
+        "line": "https://page.line.me/kamitonda_town",
+        "kouhou": "https://www.town.kamitonda.lg.jp/chosei/shoukai/2248.html"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "web",
+          "label": "上富田町公式新着情報",
+          "url": "https://www.town.kamitonda.lg.jp/cgi-bin/feed.php?siteNew=1"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30406",
+      "category": "mayor",
+      "name": "岩田 勉（すさみ町町長）",
+      "person_name": "岩田 勉",
+      "reading": "いわた つとむ",
+      "role": "すさみ町町長・すさみ町公式",
+      "area": "すさみ町",
+      "region_group": "紀南",
+      "party": "無所属（4期）",
+      "description": "すさみ町町長 岩田 勉（いわた つとむ）およびすさみ町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.susami.lg.jp/",
+        "instagram": "https://www.instagram.com/susami_town",
+        "youtube": "https://www.youtube.com/channel/UCc8w9_tp9_JixIuhdmCiZ0Q",
+        "kouhou": "https://www.town.susami.lg.jp/bunya/koho/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "すさみ町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc8w9_tp9_JixIuhdmCiZ0Q"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30421",
+      "category": "mayor",
+      "name": "堀 順一郎（那智勝浦町町長）",
+      "person_name": "堀 順一郎",
+      "reading": "ほり じゅんいちろう",
+      "role": "那智勝浦町町長・那智勝浦町公式",
+      "area": "那智勝浦町",
+      "region_group": "紀南",
+      "party": "無所属（3期）",
+      "description": "那智勝浦町町長 堀 順一郎（ほり じゅんいちろう）および那智勝浦町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.nachikatsuura.wakayama.jp/",
+        "x": "https://x.com/Nachikatsuura",
+        "x_handle": "Nachikatsuura",
+        "facebook": "https://www.facebook.com/Nachikatsuura/",
+        "youtube": "https://www.youtube.com/@nachikatsuuratown8468",
+        "kouhou": "https://www.town.nachikatsuura.wakayama.jp/menu/13/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "那智勝浦町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdVVsi6NAtmgXlWjb2GU5oA"
+        }
+      ]
+    },
+    {
+      "id": "mayor-30422",
+      "category": "mayor",
+      "name": "三軒 一高（太地町町長）",
+      "person_name": "三軒 一高",
+      "reading": "さんげん かずたか",
+      "role": "太地町町長・太地町公式",
+      "area": "太地町",
+      "region_group": "紀南",
+      "party": "無所属（6期）",
+      "description": "太地町町長 三軒 一高（さんげん かずたか）および太地町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.taiji.wakayama.jp/",
+        "kouhou": "https://www.town.taiji.wakayama.jp/tyousei/kouhou/index.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30424",
+      "category": "mayor",
+      "name": "大屋 一成（古座川町町長）",
+      "person_name": "大屋 一成",
+      "reading": "おおや かずしげ",
+      "role": "古座川町町長・古座川町公式",
+      "area": "古座川町",
+      "region_group": "紀南",
+      "party": "無所属（1期）",
+      "description": "古座川町町長 大屋 一成（おおや かずしげ）および古座川町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.kozagawa.lg.jp/",
+        "kouhou": "http://www.town.kozagawa.wakayama.jp/yakunitatu/sub004.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30427",
+      "category": "mayor",
+      "name": "泉 清久（北山村村長）",
+      "person_name": "泉 清久",
+      "reading": "いずみ きよひさ",
+      "role": "北山村村長・北山村公式",
+      "area": "北山村",
+      "region_group": "紀南",
+      "party": "無所属（1期）",
+      "description": "北山村村長 泉 清久（いずみ きよひさ）および北山村役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.vill.kitayama.wakayama.jp/",
+        "facebook": "https://www.facebook.com/kitayamamura/",
+        "line": "https://page.line.me/kwd8867y",
+        "kouhou": "https://www.vill.kitayama.wakayama.jp/about/koho/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "mayor-30428",
+      "category": "mayor",
+      "name": "田嶋 勝正（串本町町長）",
+      "person_name": "田嶋 勝正",
+      "reading": "たしま かつまさ",
+      "role": "串本町町長・串本町公式",
+      "area": "串本町",
+      "region_group": "紀南",
+      "party": "無所属（5期）",
+      "description": "串本町町長 田嶋 勝正（たしま かつまさ）および串本町役所の公式SNS・広報チャンネル。",
+      "links": {
+        "website": "https://www.town.kushimoto.wakayama.jp/",
+        "youtube": "https://www.youtube.com/@kushimoto5843",
+        "line": "https://page.line.me/kushimoto_town",
+        "kouhou": "https://www.town.kushimoto.wakayama.jp/gyosei/kouhou/"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "串本町公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyjnGob1SpL7I9lRv6qsMbA"
+        }
+      ]
+    },
+    {
+      "id": "assembly-01",
+      "category": "assembly",
+      "name": "秋月 史成",
+      "reading": "あきづき ふみなり",
+      "role": "和歌山県議会議員（西牟婁郡選挙区）",
+      "area": "西牟婁郡",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選3回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（西牟婁郡選挙区・自由民主党県議団・当選3回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154852.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-02",
+      "category": "assembly",
+      "name": "井出 益弘",
+      "reading": "いで ますひろ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選11回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・自由民主党県議団・当選11回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154823.html",
+        "personal_site": "http://xn--l8j0c8f.jp/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-03",
+      "category": "assembly",
+      "name": "岩井 弘次",
+      "reading": "いわい ひろつぐ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "公明党県議団（当選3回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・公明党県議団・当選3回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154867.html",
+        "personal_site": "https://www.komei.or.jp/km/wakayamacity-iwai-hirotsugu/",
+        "facebook": "https://www.facebook.com/hirotsugu.iwai"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-04",
+      "category": "assembly",
+      "name": "岩田 弘彦",
+      "reading": "いわた ひろひこ",
+      "role": "和歌山県議会議員（橋本市選挙区）",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選4回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（橋本市選挙区・自由民主党県議団・当選4回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154838.html",
+        "personal_site": "http://www.iwatahirohiko.jp"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-05",
+      "category": "assembly",
+      "name": "岩永 淳志",
+      "reading": "いわなが あつし",
+      "role": "和歌山県議会議員（日高郡選挙区）",
+      "area": "日高郡",
+      "region_group": "紀中",
+      "party": "みらいの会（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（日高郡選挙区・みらいの会・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00220253.html",
+        "personal_site": "https://www.atsushi-iwanaga.jp/",
+        "instagram": "https://www.instagram.com/iwanaghi_eva/",
+        "facebook": "https://www.facebook.com/iwanaghi/",
+        "youtube": "https://www.youtube.com/@atsushi.iwanaga.wakayama"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "岩永淳志県議 公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ9-EyUMJnb27pblUWHoVpw"
+        }
+      ]
+    },
+    {
+      "id": "assembly-06",
+      "category": "assembly",
+      "name": "上山 寿示",
+      "reading": "うえやま ひさし",
+      "role": "和歌山県議会議員（有田市選挙区）",
+      "area": "有田市",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（有田市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00218179.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-07",
+      "category": "assembly",
+      "name": "浦口 高典",
+      "reading": "うらぐち こうてん",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "改新クラブ（当選6回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・改新クラブ・当選6回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154862.html",
+        "personal_site": "http://www.kouten-u.jp/",
+        "facebook": "https://www.facebook.com/kouten.uraguchi/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-08",
+      "category": "assembly",
+      "name": "岡本 安弘",
+      "reading": "おかもと やすひろ",
+      "role": "和歌山県議会議員（橋本市選挙区）",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（橋本市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00221959.html",
+        "instagram": "https://www.instagram.com/yasu4.3/",
+        "facebook": "https://www.facebook.com/okamoto.yasuhiro4343"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-09",
+      "category": "assembly",
+      "name": "小川 浩樹",
+      "reading": "おがわ ひろき",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "公明党県議団（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・公明党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213146.html",
+        "personal_site": "https://www.komei.or.jp/member/detail/30051128"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-10",
+      "category": "assembly",
+      "name": "奥村 規子",
+      "reading": "おくむら のりこ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "日本共産党（当選5回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・日本共産党・当選5回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154869.html",
+        "facebook": "https://www.facebook.com/w.jcpken/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-11",
+      "category": "assembly",
+      "name": "尾崎 要二",
+      "reading": "おざき ようじ",
+      "role": "和歌山県議会議員（海南市・海草郡選挙区）",
+      "area": "海南市・海草郡",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選10回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（海南市・海草郡選挙区・自由民主党県議団・当選10回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154827.html",
+        "personal_site": "https://ozaki-youji.com/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-12",
+      "category": "assembly",
+      "name": "金澤 耀司",
+      "reading": "かなざわ ようじ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（和歌山市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00222984.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-13",
+      "category": "assembly",
+      "name": "川畑 哲哉",
+      "reading": "かわばた てつや",
+      "role": "和歌山県議会議員（岩出市選挙区）",
+      "area": "岩出市",
+      "region_group": "紀北",
+      "party": "無所属クラブ（当選3回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（岩出市選挙区・無所属クラブ・当選3回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154853.html",
+        "personal_site": "https://kawabata-tetsuya.jp/",
+        "instagram": "https://www.instagram.com/t2ykawabata/",
+        "facebook": "https://www.facebook.com/kawabata.t2y/",
+        "blog": "https://go2senkyo.com/seijika/156562"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "川畑哲哉県議 公式ブログ",
+          "url": "http://kawabatat2y.ikora.tv/index.rdf"
+        }
+      ]
+    },
+    {
+      "id": "assembly-14",
+      "category": "assembly",
+      "name": "北山 慎一",
+      "reading": "きたやま しんいち",
+      "role": "和歌山県議会議員（岩出市選挙区）",
+      "area": "岩出市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選2回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（岩出市選挙区・自由民主党県議団・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201686.html",
+        "personal_site": "http://www.skitayama.com",
+        "facebook": "https://www.facebook.com/shin1kitayama/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-15",
+      "category": "assembly",
+      "name": "玄素 彰人",
+      "reading": "げんそ あきひと",
+      "role": "和歌山県議会議員（日高郡選挙区）",
+      "area": "日高郡",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選2回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（日高郡選挙区・自由民主党県議団・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201690.html",
+        "personal_site": "https://genso-akihito.com/",
+        "x": "https://x.com/GENSOAKIHITO",
+        "x_handle": "GENSOAKIHITO",
+        "instagram": "https://www.instagram.com/akihito_genso/",
+        "facebook": "https://www.facebook.com/akihito.genso",
+        "youtube": "https://www.youtube.com/@%E7%8E%84%E7%B4%A0%E5%BD%B0%E4%BA%BA",
+        "blog": "http://blog.livedoor.jp/gensoakihito/"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "玄素彰人県議 公式ブログ",
+          "url": "http://blog.livedoor.jp/gensoakihito/index.rdf"
+        },
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "玄素彰人県議 公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCaZb-Nh8CaDr5C-NrVtKN5A"
+        }
+      ]
+    },
+    {
+      "id": "assembly-16",
+      "category": "assembly",
+      "name": "坂本 登",
+      "reading": "さかもと のぼる",
+      "role": "和歌山県議会議員（日高郡選挙区）",
+      "area": "日高郡",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選7回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（日高郡選挙区・自由民主党県議団・当選7回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154835.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-17",
+      "category": "assembly",
+      "name": "坂本 佳隆",
+      "reading": "さかもと よしたか",
+      "role": "和歌山県議会議員（紀の川市選挙区）",
+      "area": "紀の川市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（紀の川市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213192.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-18",
+      "category": "assembly",
+      "name": "佐藤 武治",
+      "reading": "さとう たけじ",
+      "role": "和歌山県議会議員（東牟婁郡選挙区）",
+      "area": "東牟婁郡",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選2回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（東牟婁郡選挙区・自由民主党県議団・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201687.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-19",
+      "category": "assembly",
+      "name": "鈴木 太雄",
+      "reading": "すずき たいゆう",
+      "role": "和歌山県議会議員（田辺市選挙区）",
+      "area": "田辺市",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選4回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（田辺市選挙区・自由民主党県議団・当選4回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154849.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-20",
+      "category": "assembly",
+      "name": "鈴木 德久",
+      "reading": "すずき とくひさ",
+      "role": "和歌山県議会議員（田辺市選挙区）",
+      "area": "田辺市",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選2回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（田辺市選挙区・自由民主党県議団・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201693.html",
+        "personal_site": "https://suzuki-tokuhisa.info"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "鈴木德久県議 公式サイト",
+          "url": "https://suzuki-tokuhisa.info/feed"
+        }
+      ]
+    },
+    {
+      "id": "assembly-21",
+      "category": "assembly",
+      "name": "高田 英亮",
+      "reading": "たかだ ひであき",
+      "role": "和歌山県議会議員（紀の川市選挙区）",
+      "area": "紀の川市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（紀の川市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213151.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-22",
+      "category": "assembly",
+      "name": "谷 洋一",
+      "reading": "たに よういち",
+      "role": "和歌山県議会議員（東牟婁郡選挙区）",
+      "area": "東牟婁郡",
+      "region_group": "紀南",
+      "party": "一の会（当選8回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（東牟婁郡選挙区・一の会・当選8回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154831.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-23",
+      "category": "assembly",
+      "name": "谷口 和樹",
+      "reading": "たにぐち かずき",
+      "role": "和歌山県議会議員（田辺市選挙区）",
+      "area": "田辺市",
+      "region_group": "紀南",
+      "party": "改新クラブ（当選4回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（田辺市選挙区・改新クラブ・当選4回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154863.html",
+        "personal_site": "https://taniguchikazuki.com/",
+        "x": "https://x.com/navigarasu2",
+        "x_handle": "navigarasu2",
+        "instagram": "https://www.instagram.com/navigarasu2/",
+        "facebook": "https://www.facebook.com/profile.php?id=100002592019810"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-24",
+      "category": "assembly",
+      "name": "旅田 卓宗",
+      "reading": "たびた たくそう",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "無所属（当選4回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（和歌山市選挙区・無所属・当選4回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00222985.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-25",
+      "category": "assembly",
+      "name": "土井 裕美子",
+      "reading": "どい ゆみこ",
+      "role": "和歌山県議会議員（橋本市選挙区）",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（橋本市選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00221958.html",
+        "instagram": "https://www.instagram.com/yumiasaga/",
+        "facebook": "https://www.facebook.com/yumints/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-26",
+      "category": "assembly",
+      "name": "中尾 友紀",
+      "reading": "なかお ともき",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "公明党県議団（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・公明党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213147.html",
+        "personal_site": "https://www.komei.or.jp/km/wakayamacity-nakao-tomoki/",
+        "blog": "https://www.komei.or.jp/km/wakayamacity-nakao-tomoki/"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "中尾友紀県議 活動ブログ",
+          "url": "https://www.komei.or.jp/km/wakayamacity-nakao-tomoki/feed/"
+        }
+      ]
+    },
+    {
+      "id": "assembly-27",
+      "category": "assembly",
+      "name": "長坂 隆司",
+      "reading": "ながさか たかし",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "改新クラブ（当選5回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・改新クラブ・当選5回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154859.html",
+        "personal_site": "http://www.nagasaka.gr.jp/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-28",
+      "category": "assembly",
+      "name": "中西 徹",
+      "reading": "なかにし とおる",
+      "role": "和歌山県議会議員（海南市・海草郡選挙区）",
+      "area": "海南市・海草郡",
+      "region_group": "紀北",
+      "party": "無所属の会（当選2回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（海南市・海草郡選挙区・無所属の会・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201694.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-29",
+      "category": "assembly",
+      "name": "中村 裕一",
+      "reading": "なかむら ゆういち",
+      "role": "和歌山県議会議員（御坊市選挙区）",
+      "area": "御坊市",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選9回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（御坊市選挙区・自由民主党県議団・当選9回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213150.html",
+        "facebook": "https://www.facebook.com/nakamura.yuichi58",
+        "youtube": "https://www.youtube.com/channel/UCfYGajlgUlX2T2DIz2ofSSg"
+      },
+      "feeds": [
+        {
+          "type": "youtube_rss",
+          "platform": "youtube",
+          "label": "中村裕一県議 公式YouTube",
+          "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfYGajlgUlX2T2DIz2ofSSg"
+        }
+      ]
+    },
+    {
+      "id": "assembly-30",
+      "category": "assembly",
+      "name": "新島 雄",
+      "reading": "にいじま たけし",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選8回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（和歌山市選挙区・自由民主党県議団・当選8回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154832.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-31",
+      "category": "assembly",
+      "name": "濱口 太史",
+      "reading": "はまぐち たいし",
+      "role": "和歌山県議会議員（新宮市選挙区）",
+      "area": "新宮市",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選4回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（新宮市選挙区・自由民主党県議団・当選4回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154848.html",
+        "instagram": "https://www.instagram.com/hamaguchi223/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-32",
+      "category": "assembly",
+      "name": "林 佑美",
+      "reading": "はやし ゆみ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "改新クラブ（当選1回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・改新クラブ・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00222983.html",
+        "personal_site": "https://new-kokumin.jp/member/hayashi-yumi",
+        "x": "https://x.com/yumih0087",
+        "x_handle": "yumih0087"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-33",
+      "category": "assembly",
+      "name": "林 隆一",
+      "reading": "はやし りゅういち",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "無所属の会（当選2回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・無所属の会・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201692.html",
+        "personal_site": "https://liberty1.co.jp/hayashi/",
+        "facebook": "https://www.facebook.com/ryuiti.hayashi"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "林隆一県議 県政報告通信",
+          "url": "https://liberty1.co.jp/hayashi/feed/"
+        }
+      ]
+    },
+    {
+      "id": "assembly-34",
+      "category": "assembly",
+      "name": "藤本 眞利子",
+      "reading": "ふじもと まりこ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "改新クラブ（当選6回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・改新クラブ・当選6回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154861.html",
+        "personal_site": "https://fujimoto-mariko.net/",
+        "instagram": "https://www.instagram.com/marico121/",
+        "facebook": "https://www.facebook.com/people/%E8%97%A4%E6%9C%AC%E7%9C%9E%E5%88%A9%E5%AD%90/100034362391553"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "藤本眞利子県議 活動ブログ",
+          "url": "https://fujimoto-mariko.net/feed/"
+        }
+      ]
+    },
+    {
+      "id": "assembly-35",
+      "category": "assembly",
+      "name": "藤山 将材",
+      "reading": "ふじやま まさき",
+      "role": "和歌山県議会議員（海南市・海草郡選挙区）",
+      "area": "海南市・海草郡",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選6回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（海南市・海草郡選挙区・自由民主党県議団・当選6回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154843.html",
+        "blog": "https://ameblo.jp/never-change8585/"
+      },
+      "feeds": [
+        {
+          "type": "rss",
+          "platform": "blog",
+          "label": "藤山将材県議 公式アメブロ",
+          "url": "http://rssblog.ameba.jp/never-change8585/rss20.xml"
+        }
+      ]
+    },
+    {
+      "id": "assembly-36",
+      "category": "assembly",
+      "name": "堀 龍雄",
+      "reading": "ほり たつお",
+      "role": "和歌山県議会議員（伊都郡選挙区）",
+      "area": "伊都郡",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選3回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（伊都郡選挙区・自由民主党県議団・当選3回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154850.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-37",
+      "category": "assembly",
+      "name": "三栖 拓也",
+      "reading": "みす たくや",
+      "role": "和歌山県議会議員（西牟婁郡選挙区）",
+      "area": "西牟婁郡",
+      "region_group": "紀南",
+      "party": "自由民主党県議団（当選1回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（西牟婁郡選挙区・自由民主党県議団・当選1回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213152.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-38",
+      "category": "assembly",
+      "name": "森 礼子",
+      "reading": "もり れいこ",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選5回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・自由民主党県議団・当選5回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154847.html",
+        "personal_site": "http://www.mori-reiko.jp/index.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-39",
+      "category": "assembly",
+      "name": "山家 敏宏",
+      "reading": "やまが としひろ",
+      "role": "和歌山県議会議員（有田郡選挙区）",
+      "area": "有田郡",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選2回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（有田郡選挙区・自由民主党県議団・当選2回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00201689.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-40",
+      "category": "assembly",
+      "name": "山下 直也",
+      "reading": "やました なおや",
+      "role": "和歌山県議会議員（和歌山市選挙区）",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選8回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（和歌山市選挙区・自由民主党県議団・当選8回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154833.html",
+        "personal_site": "http://www.yamashitanaoya.jp/"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-41",
+      "category": "assembly",
+      "name": "山田 正彦",
+      "reading": "やまだ まさひこ",
+      "role": "和歌山県議会議員（紀の川市選挙区）",
+      "area": "紀の川市",
+      "region_group": "紀北",
+      "party": "自由民主党県議団（当選7回）",
+      "has_sns": false,
+      "description": "和歌山県議会議員（紀の川市選挙区・自由民主党県議団・当選7回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154834.html"
+      },
+      "feeds": []
+    },
+    {
+      "id": "assembly-42",
+      "category": "assembly",
+      "name": "吉井 和視",
+      "reading": "よしい かずみ",
+      "role": "和歌山県議会議員（有田郡選挙区）",
+      "area": "有田郡",
+      "region_group": "紀中",
+      "party": "自由民主党県議団（当選9回）",
+      "has_sns": true,
+      "description": "和歌山県議会議員（有田郡選挙区・自由民主党県議団・当選9回）。",
+      "links": {
+        "website": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00154828.html",
+        "personal_site": "http://www.jgiin.com/yoshii21"
+      },
+      "feeds": []
+    }
+  ]
+}

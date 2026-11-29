@@ -1000,5 +1000,158 @@ def build_static_site():
 
     print(f"=== 構築完了: 全 {total_articles} 件、{len(date_list)} 日分のアーカイブを生成 ===")
 
+    # 県政・首長・県議会議員SNSフィードの収集・生成
+    build_sns_feeds()
+
+def fetch_single_sns_feed(acc: Dict[str, Any], fd: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """単一の公式SNS/YouTube/ブログ/自治体RSSフィードから最新投稿を取得"""
+    url = fd.get("url", "")
+    platform = fd.get("platform", "web")
+    label = fd.get("label", acc.get("name", ""))
+    items: List[Dict[str, Any]] = []
+    if not url:
+        return items
+    try:
+        headers = {
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
+        }
+        resp = requests.get(url, headers=headers, timeout=8)
+        if not resp.encoding or resp.encoding.lower() in ('iso-8859-1', 'latin1', 'us-ascii'):
+            resp.encoding = resp.apparent_encoding or 'utf-8'
+        parsed = feedparser.parse(resp.text)
+        now_jst = datetime.now(JST)
+
+        for e in parsed.entries[:6]:
+            link = (e.get("link") or "").strip()
+            title = re.sub(r"\s+", " ", (e.get("title") or "")).strip()
+            if not link or not title or not is_safe_http_url(link):
+                continue
+
+            dt_jst = None
+            for attr in ("published_parsed", "updated_parsed"):
+                val = getattr(e, attr, None)
+                if val:
+                    try:
+                        dt_utc = datetime(*val[:6], tzinfo=timezone.utc)
+                        dt_jst = dt_utc.astimezone(JST)
+                        break
+                    except Exception:
+                        pass
+            if not dt_jst:
+                dt_jst = now_jst
+            if dt_jst > now_jst + timedelta(days=2):
+                dt_jst = now_jst
+
+            pub_str = dt_jst.strftime("%Y-%m-%d %H:%M")
+            date_str = dt_jst.strftime("%Y-%m-%d")
+
+            raw_desc = ""
+            if hasattr(e, "summary") and e.summary:
+                raw_desc = e.summary
+            elif hasattr(e, "description") and e.description:
+                raw_desc = e.description
+            clean_desc = ""
+            if raw_desc:
+                sp = BeautifulSoup(raw_desc, "html.parser")
+                clean_desc = re.sub(r"\s+", " ", sp.get_text(" ", strip=True)).strip()
+                if is_garbled_text(clean_desc):
+                    clean_desc = ""
+                elif len(clean_desc) > 140:
+                    clean_desc = clean_desc[:140] + "…"
+
+            thumb = ""
+            m_yt = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", link)
+            if m_yt:
+                thumb = f"https://i.ytimg.com/vi/{m_yt.group(1)}/mqdefault.jpg"
+
+            items.append({
+                "account_id": acc.get("id", ""),
+                "account_name": acc.get("name", ""),
+                "account_role": acc.get("role", ""),
+                "category": acc.get("category", ""),
+                "area": acc.get("area", ""),
+                "region_group": acc.get("region_group", ""),
+                "platform": platform,
+                "feed_label": label,
+                "title": title,
+                "url": link,
+                "summary": clean_desc,
+                "thumbnail": thumb,
+                "published_at": pub_str,
+                "post_date": date_str
+            })
+    except Exception as ex:
+        print(f"SNS Feed warning ({label}): {ex}")
+    return items
+
+def build_sns_feeds():
+    """docs/data/sns_accounts.json をもとに各公式SNS・YouTube・ブログ・新着RSSを巡回し docs/data/sns_feeds.json を生成"""
+    accounts_path = os.path.join(DATA_DIR, "sns_accounts.json")
+    feeds_out_path = os.path.join(DATA_DIR, "sns_feeds.json")
+    if not os.path.exists(accounts_path):
+        print("sns_accounts.json が存在しないため、SNSフィード収集をスキップします。")
+        return
+
+    print("=== 和歌山県・市町村首長・県議会議員 公式SNSフィード収集開始 ===")
+    try:
+        with open(accounts_path, "r", encoding="utf-8") as f:
+            acc_data = json.load(f)
+    except Exception as e:
+        print(f"sns_accounts.json 読み込みエラー: {e}")
+        return
+
+    accounts = acc_data.get("accounts", [])
+    feed_tasks = []
+    for acc in accounts:
+        for fd in acc.get("feeds", []):
+            feed_tasks.append((acc, fd))
+
+    # 既存の sns_feeds.json があれば読み込み（一時的な通信エラー時のフォールバック・アーカイブ維持用）
+    existing_posts_by_url: Dict[str, Dict[str, Any]] = {}
+    if os.path.exists(feeds_out_path):
+        try:
+            with open(feeds_out_path, "r", encoding="utf-8") as f:
+                old_data = json.load(f)
+                for p in old_data.get("posts", []):
+                    u = p.get("url")
+                    if u and is_safe_http_url(u):
+                        existing_posts_by_url[u] = p
+        except Exception:
+            pass
+
+    fetched_posts: List[Dict[str, Any]] = []
+    with ThreadPoolExecutor(max_workers=10) as executor:
+        futures = [executor.submit(fetch_single_sns_feed, acc, fd) for acc, fd in feed_tasks]
+        for fut in as_completed(futures):
+            try:
+                res = fut.result()
+                if res:
+                    fetched_posts.extend(res)
+            except Exception as ex:
+                print(f"SNS feed task error: {ex}")
+
+    for p in fetched_posts:
+        u = p.get("url")
+        if u:
+            existing_posts_by_url[u] = p
+
+    merged_posts = list(existing_posts_by_url.values())
+    merged_posts.sort(key=lambda x: x.get("published_at", ""), reverse=True)
+    # 最新200件を保持
+    merged_posts = merged_posts[:200]
+
+    out_payload = {
+        "updated_at": datetime.now(JST).isoformat(),
+        "total_accounts": len(accounts),
+        "total_feeds": len(feed_tasks),
+        "total_posts": len(merged_posts),
+        "posts": merged_posts
+    }
+    with open(feeds_out_path, "w", encoding="utf-8") as f:
+        json.dump(out_payload, f, ensure_ascii=False, indent=2)
+
+    print(f"=== SNSフィード構築完了: アカウント {len(accounts)} 件 / フィード投稿 {len(merged_posts)} 件 ===")
+
 if __name__ == "__main__":
     build_static_site()
+
