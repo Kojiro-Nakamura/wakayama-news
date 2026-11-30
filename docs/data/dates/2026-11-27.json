@@ -8,9 +8,9 @@
     "summary": "・和歌山市福島！融資相談受付中！中国語＆EngOK！",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
@@ -272,6 +272,32 @@
         "published_at": "2026-11-27 09:59"
       }
     ]
+  },
+  {
+    "article_date": "2026-11-27",
+    "title": "和歌山県の最低賃金は1,101円（2026年10月3日〜）｜65歳以上も同じ、月給チェック・年収の目安、近隣県との比較",
+    "url": "https://taxlabor.com/wakayama-minimum-wage/",
+    "source": "寺田税理士・社会保険労務士事務所",
+    "published_at": "2026-11-27 17:00",
+    "summary": "・2026年度（令和8年度）の和歌山県の最低賃金は、時間額1,101円です。\n・和歌山県の最低賃金を満たしているか、30秒で確認できます。\n・月給での確認方法、週15〜40時間の月収・年収の目安、大阪・奈良など近隣県との比較、助成金、FAQを社労士が解説。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-27",
+    "title": "看護師兼業でコーヒー農園、「特産品に」 和歌山県日高川町で開業",
+    "url": "https://www.sanyonews.jp/article/1885656",
+    "source": "山陽新聞",
+    "published_at": "2026-11-27 17:00",
+    "summary": "・コーヒーの実を摘むミドファームの道仙信也さん＝和歌山県日高川町。\n・人口約８７００人の和歌山県日高川町で、１人の移住者がコーヒー農園を開き、１月、初収穫を迎えた。\n・３２歳会社員、未経験のブドウ農家に　動画で学び兼業でも１トン収穫、甲府。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-27",
@@ -537,6 +563,19 @@
   },
   {
     "article_date": "2026-11-27",
+    "title": "武道館に光の装飾／田辺市扇ケ浜／高校生が設置協力",
+    "url": "https://www.agara.co.jp/article/718438",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-11-27 14:30",
+    "summary": "・田辺市扇ケ浜の市立武道館に１２月１日～来年１月初旬の午後６時～１０時、イルミネーションが点灯する。\n・ミツバチ講演、巣箱作り／１２月２０日、田辺。\n・親子体験や展示、発表など／２９日まで　田辺市生涯学習フェス。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 20,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-27",
     "title": "（和歌山）日高川町中津川でクマ出没　１１月２７日",
     "url": "https://topics.smt.docomo.ne.jp/amp/article/fushinsha_joho/region/fushinsha_joho-1498906176233194375",
     "source": "ｄメニューニュース",
@@ -712,13 +751,19 @@
     "summary": "・紀州梅専門店・五代庵の「ブランデー梅酒 庄屋善八」、全国梅酒品評会2026で2年連続金賞を受賞！",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
     "related_articles": [
       {
         "title": "紀州梅専門店・五代庵の「ブランデー梅酒 庄屋善八」、全国梅酒品評会2026で2年連続金賞を受賞！",
         "url": "http://www.excite.co.jp/news/article/Atpress_652857/",
         "source": "Excite エキサイト",
+        "published_at": "2026-11-27 09:30"
+      },
+      {
+        "title": "紀州梅専門店・五代庵の「ブランデー梅酒 庄屋善八」、 全国梅酒品評会2026で2年連続金賞を受賞！",
+        "url": "https://newscast.jp/smart/news/1885419",
+        "source": "Newscast.jp",
         "published_at": "2026-11-27 09:30"
       }
     ]

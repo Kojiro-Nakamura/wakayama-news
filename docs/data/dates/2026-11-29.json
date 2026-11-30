@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-11-29",
+    "title": "寺地拳四朗、ＫＯで防衛 ボクシング",
+    "url": "https://wakayama.keizai.biz/gpnews/1779463/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-11-29 21:08",
+    "summary": "・プロボクシングのトリプル世界戦は２９日、東京・両国国技館で行われ、世界ボクシング機構（ＷＢＯ）スーパーフライ級王者の寺地拳四朗（写真）がハシエル・アマドルを５回２分２９秒ＫＯで下し、初防衛に成功した。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-29",
     "title": "カイロス４号機に、防衛省衛星搭載／東京・和歌山",
     "url": "https://news.wbs.co.jp/222102",
     "source": "WBS和歌山放送ニュース",
@@ -8,9 +21,9 @@
     "summary": "・串本町の民間ロケット発射場から、来年（２０２７年）１月に打ち上げられるスペースワンの小型ロケットに、防衛省の衛星が搭載されることがわかりました。\n・防衛省によりますと、搭載されるのは、衛星の運用状況などを把握する能力を向上させるため、低軌道から高軌道までの他の衛星の動きを観測する「実証衛星」１機で、カイロス４号機で軌道投入を目指します。\n・カイロス４号機は、来年１月２２日、午後３時から３時２０分に、串本町のスペースポート紀伊から打ち上げられます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -21,6 +34,8 @@
     "summary": "・きょう（２９日）午後６時１０分頃、紀伊水道で地震があり、御坊市や湯浅町で震度２を観測しました。\n・この地震による津波の心配はありません。\n・各地の震度は、震度２が、御坊市、湯浅町、震度１が、田辺市中辺路町、広川町、由良町、日高川町と、香川県のさぬき市となっています。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 89,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県で最大震度2の地震 和歌山県・御坊市、湯浅町（TBS NEWS DIG Powered by JNN）",
@@ -45,10 +60,14 @@
         "url": "https://topics.smt.docomo.ne.jp/amp/article/tbs/nation/tbs-3120016",
         "source": "ｄメニューニュース",
         "published_at": "2026-11-29 18:13"
+      },
+      {
+        "title": "和歌山県で最大震度2の地震 和歌山県・御坊市、湯浅町",
+        "url": "https://www.fnn.jp/articles/-/1161609",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-11-29 18:13"
       }
-    ],
-    "importance_score": 74,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-29",
@@ -59,6 +78,8 @@
     "summary": "・串本海中公園センターの水族館では、きょう（２９日）午前、地元の海に生息するサンゴや魚を飼育している深さおよそ３メートルの水槽に、赤と白のサンタの衣装に身を包んだサンタクロースが登場しました。\n・飼育員が扮するこの「水中サンタ」は、カラフルな魚たちが周囲を泳ぐ中、水槽のガラスを丁寧に磨きながら、外に向かって手を振り、訪れた人たちはガラス越しに記念撮影を楽しんでいました。\n・水中サンタのイベントは、来月（１２月）２０日までの毎週日曜日の午前１１時から、およそ３０分間にわたり行われます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 104,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「水中サンタ」と記念撮影 和歌山・串本海中公園センター水族館",
@@ -89,10 +110,14 @@
         "url": "https://www.nnn.co.jp/articles/-/837616",
         "source": "日本海新聞",
         "published_at": "2026-11-29 13:38"
+      },
+      {
+        "title": "水中サンタと記念撮影",
+        "url": "https://www.saitama-np.co.jp/articles/225437",
+        "source": "埼玉新聞",
+        "published_at": "2026-11-29 13:38"
       }
-    ],
-    "importance_score": 89,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-29",
@@ -103,9 +128,9 @@
     "summary": "・阪和自動車道の和歌山ジャンクションから泉佐野(いずみさの)ジャンクションまでの上り線と、泉南(せんなん)インターチェンジから和歌山ジャンクションまでの下り線が、あす（３０日）とあさって（１日）、夜間通行止めとなります。\n・通行止めの時間は、いずれも午後８時から翌朝６時までで、迂回路は国道２６号などです。\n・ネクスコ西日本によりますと、阪和道リニューアル工事のための夜間通行止めで、現場では、規制看板や交通誘導員などの案内に従って通行するよう理解と協力を呼びかけています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -116,9 +141,9 @@
     "summary": "・大阪・泉佐野(いずみさの)漁港できのう（２８日）、事故船舶の引揚げ作業中に油が流出する事故がありました。\n・岸和田海上保安署が、きのう実施した確認作業では、日没後ということもあり、分かりませんでしたが、きょう（２９日）午前、上空から確認したところ、漁港内に、幅最大２メートル、長さ１８０メートルほどの薄い油膜がありました。\n・流出したのは、事故船舶の遊漁船の燃料の重油およそ１１００リットルとみられますが、流出直後に吸着マットなどでおよそ１００リットルが回収されたほか、風波などにより消滅しつつあるということです。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -129,8 +154,21 @@
     "summary": "・白浜町の阪田(さかた)地区にある白浜美術館が、今月（１１月）いっぱいで閉館します。\n・美術館には、蜜教の秘宝や夫婦円満にまつわるユニークな展示があり、敷地内にある歓喜(かんき)神社とともに、パワースポットとして知られていました。\n・美術館の閉館に伴い、歓喜神社についても、管理や安全面などを考慮して、当面、参拝や利用などが休止されます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-11-29",
+    "title": "「ママタルト」が交通安全呼びかけ",
+    "url": "https://wakayama.keizai.biz/gpnews/1779460/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-11-29 19:08",
+    "summary": "・警視庁は２９日、お笑いコンビ「ママタルト」を招き交通安全イベントを実施。\n・２人は交通安全に関するクイズに参加したり、チラシを来場者に手渡すなど、年末にかけて増加傾向にある事故の防止を訴えた＝東京都墨田区　【時事通信社】。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 3,
     "is_featured": false
   },
   {
@@ -142,6 +180,8 @@
     "summary": "・和歌山県で震度2（18：10）。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 290,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "震度2 紀伊水道 2026年11月29日18:10ごろ 地震詳細 | 新潟のニュース・天気｜BSN NEWS｜BSN新潟放送",
@@ -238,22 +278,45 @@
         "url": "https://newsdig.tbs.co.jp/list/mbs/bousai/earthquake/detail?event=20261129181054",
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-29 18:10"
+      },
+      {
+        "title": "震度2 紀伊水道 2026年11月29日18:10ごろ 地震詳細 | 山梨のニュース | ＵＴＹテレビ山梨",
+        "url": "https://newsdig.tbs.co.jp/list/uty/bousai/earthquake/detail?event=20261129181054",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-29 18:17"
+      },
+      {
+        "title": "震度2 紀伊水道 2026年11月29日18:10ごろ 地震詳細 | 愛媛のニュース - Nスタえひめ｜あいテレビは6チャンネル",
+        "url": "https://newsdig.tbs.co.jp/list/itv/bousai/earthquake/detail?event=20261129181054",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-29 18:17"
+      },
+      {
+        "title": "震度2 紀伊水道 2026年11月29日18:10ごろ 地震詳細 | 宮城のニュース│tbc NEWS│tbc東北放送",
+        "url": "https://newsdig.tbs.co.jp/list/tbc/bousai/earthquake/detail?event=20261129181054",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-29 18:17"
       }
-    ],
-    "importance_score": 245,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-29",
-    "title": "ソフトバンク・小久保裕紀監督が地元・和歌山で学童野球大会「小久保杯」観戦 準備の大切さを説く（スポニチアネックス）",
-    "url": "https://news.yahoo.co.jp/articles/5a4792a1f75f1ce7e8982f74573966e064a62793",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-11-29 18:37",
-    "summary": "・【広島】小園海斗、自由契約後初イベント「野球で恩返しができるように」ファンと触れ合い笑顔。\n・ソフトバンクの小久保裕紀監督が29日、地元・和歌山市の学童野球大会「小久保裕紀杯」を観戦した。\n・この日は準決勝、決勝が行われ、四箇郷少年野球クラブが優勝した。",
+    "title": "ソフトバンク・小久保裕紀監督が地元・和歌山で学童野球大会「小久保杯」観戦　準備の大切さを説く",
+    "url": "https://news.infoseek.co.jp/article/sponichin_20261129_0272/",
+    "source": "Infoseek",
+    "published_at": "2026-11-29 18:39",
+    "summary": "・自身の名前が冠された学童野球大会「小久保裕紀杯」でメダルをかける小久保監督。\n・この日は準決勝、決勝が行われ、四箇郷少年野球クラブが優勝した。",
     "summary_type": "auto",
-    "category": "政治・行政",
-    "related_articles": [],
-    "importance_score": 15,
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "ソフトバンク・小久保裕紀監督が地元・和歌山で学童野球大会「小久保杯」観戦 準備の大切さを説く（スポニチアネックス）",
+        "url": "https://news.yahoo.co.jp/articles/5a4792a1f75f1ce7e8982f74573966e064a62793",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-29 18:37"
+      }
+    ],
+    "importance_score": 21,
     "is_featured": false
   },
   {
@@ -265,9 +328,16 @@
     "summary": "・和歌山県の雨雲レーダー(実況)29日20:15発表。\n・2026年11月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "和歌山県の雨雲レーダー(予報)",
+        "url": "https://tenki.jp/radar/6/33/rainmesh.html",
+        "source": "tenki.jp",
+        "published_at": "2026-11-29 00:37"
+      }
+    ]
   },
   {
     "article_date": "2026-11-29",
@@ -278,9 +348,9 @@
     "summary": "・林業従事者の話や木工体験などを通じて、都会の人たちに林業の働き方や森林とともに生きる暮らしをＰＲするイベント「森の仕事パーク」が、きょう（２９日）までの２日間、大阪市浪速区の南海なんば駅前で開かれました。\n・これは、全国森林組合連合会が主催して、和歌山県や奈良県などの自治体の協力で開催されたものです。\n・会場の「なんば広場」には、特設ステージや森林体験ブースなどが設置され、林業従事者による「森林の仕事トークショー」や、ＶＲを使って木を切り倒す作業の擬似体験、丸太から生える枝を切り落とす「枝払い」の体験などが行われました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -291,9 +361,9 @@
     "summary": "・わかやま冬の交通安全運動が、来月（１２月）１日から１０日間にわたって展開され、街頭啓発や防災行政無線での呼びかけなどが実施されます。\n・また、和歌山市の和歌山西警察署では２日、和歌山城公園で、和歌山城のおもてなし忍者や地元の交通安全少年団とともに、交通安全を呼びかけます。\n・わかやま冬の交通安全運動は、春と秋の全国運動とは別に、交通事故が多発する年末を前に県が独自に実施しているもので、今回の運動の重点は、飲酒運転の根絶や、歩行者優先意識の徹底、自転車の安全利用とヘルメットの着用促進、高齢者の事故防止などとなっています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -304,9 +374,9 @@
     "summary": "・この相談会は、県や関係団体が平成１９年度から毎年、年に数回ずつ開いているもので、会場となった和歌山市の県ＪＡビルでは、県や受け入れを行っている市や町、それにＪＡの担当者らが、事前に申し込んでいた１４組１７人や当日の参加者から農業を始めるために必要な準備や支援体制などの相談を受けていました。\n・また、今日は、新規就農セミナーも開かれ、元警察官で新潟県から移住して就農支援センターの研修を受け、２年前から和歌山市でイチゴ栽培を行っている大久保淳輝さんが講師となり、自らの体験をもとに農業を始めるのにかかった費用など、具体的な数字をあげてアドバイスしていました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
@@ -317,9 +387,16 @@
     "summary": "・定年を機に田舎暮らしを始め、笑顔あふれるハーブカフェと駄菓子屋さんを始めた塩濱靖子さん(63歳)と母の美津子さん(91歳)が主人公です。\n・ハーブの栽培をしながら開店準備を進め、2026年3月にハーブカフェ＆駄菓子屋『まあとみい』をオープンさせました。\n・自家製のハーブで多くの人に笑顔を届けたいとカフェを開いた靖子さんと、地域の子どもたちの笑顔が見たいと駄菓子屋さんを始めた母・美津子さん。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
-    "importance_score": 11,
-    "is_featured": false
+    "importance_score": 26,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "高野山(和歌山県)の過去のアメダス(2026年11月28日)",
+        "url": "https://tenki.jp/past/2026/11/28/amedas/6/33/65061.html",
+        "source": "tenki.jp",
+        "published_at": "2026-11-29 00:30"
+      }
+    ]
   },
   {
     "article_date": "2026-11-29",
@@ -343,9 +420,9 @@
     "summary": "・今日の天気  29日20:00発表。\n・和歌山県の過去天気の実況天気では、実況天気(2026年11月)の過去の気象情報を確認できます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-29",
