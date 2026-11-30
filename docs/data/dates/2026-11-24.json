@@ -124,7 +124,7 @@
     "summary": "・日本で唯一の飛び地の村、和歌山県北山村では、村の特産品「じゃばら」の収穫が始まっています。\n・北山村特産のじゃばらは、酸味とほのかな苦みが特徴のかんきつで「邪を払う」が名前の由来とされ、お正月の縁起物としても知られています。\n・収穫されたじゃばらは、ポン酢やドレッシングに加工され、全国に出荷されます。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": false,
     "related_articles": [
       {
@@ -137,6 +137,12 @@
         "title": "和歌山・北山村の特産「じゃばら」収穫始まる　「邪（じゃ）を払う」が由来の柑橘　ポン酢やドレッシングに",
         "url": "https://news.infoseek.co.jp/amp/article/ytv_2026112404949517/",
         "source": "Infoseek",
+        "published_at": "2026-11-24 18:54"
+      },
+      {
+        "title": "和歌山・北山村の特産「じゃばら」収穫始まる 「邪（じゃ）を払う」が由来の柑橘 ポン酢やドレッシングに（読売テレビ）",
+        "url": "https://news.yahoo.co.jp/articles/90893fe97dc5a20a070954197d6d4a39c42915dc",
+        "source": "Yahoo!ニュース",
         "published_at": "2026-11-24 18:54"
       }
     ]
@@ -237,6 +243,19 @@
         "published_at": "2026-11-24 14:30"
       }
     ]
+  },
+  {
+    "article_date": "2026-11-24",
+    "title": "マイナンバーカードの受取予約について",
+    "url": "https://www.city.iwade.lg.jp/soshiki/6/2427.html",
+    "source": "岩出市",
+    "published_at": "2026-11-24 17:00",
+    "summary": "・窓口の混雑緩和や受け取りにかかる待ち時間の短縮を目的として、マイナンバーカードの受け取りについて事前予約を受け付けています。\n・マイナンバーカード受取・電子証明書更新予約システム＜外部リンク＞​から予約を行ってください。\n・※予約の際は、交付通知書（はがき）のあて名面の一番下に記載されている、0から始まる番号（6桁）が必要です。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-24",
