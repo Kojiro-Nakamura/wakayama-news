@@ -253,9 +253,9 @@
     "summary": "・窓口の混雑緩和や受け取りにかかる待ち時間の短縮を目的として、マイナンバーカードの受け取りについて事前予約を受け付けています。\n・マイナンバーカード受取・電子証明書更新予約システム＜外部リンク＞​から予約を行ってください。\n・※予約の際は、交付通知書（はがき）のあて名面の一番下に記載されている、0から始まる番号（6桁）が必要です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-24",

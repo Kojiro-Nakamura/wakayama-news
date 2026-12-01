@@ -232,9 +232,9 @@
     "summary": "・第105回全国高校サッカー選手権大会和歌山大会。\n・WTV - テレビ和歌山公式サイト。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-28",
@@ -460,12 +460,18 @@
     "summary": "・和歌山県橋本市は、市職員が配偶者の海外赴任などに伴って渡航する場合の休業制度を設ける。\n・同様の制度は、国家公務員の場合は「国家公務員の配偶者同行休業に関する法律」で定められている。\n・県内では和歌山県が14年、白浜町が16年、和歌山市が20年にそれぞれ同行休業に関する条例を施行している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 27,
+    "importance_score": 42,
     "is_featured": false,
     "related_articles": [
       {
         "title": "海外同行、橋本市も休業制度の条例案 配偶者赴任で3年まで 和歌山 [和歌山県]",
         "url": "https://www.asahi.com/sp/articles/photo/AS20261127004929.html",
+        "source": "朝日新聞",
+        "published_at": "2026-11-28 10:45"
+      },
+      {
+        "title": "海外同行、橋本市も休業制度の条例案 配偶者赴任で3年まで 和歌山 [和歌山県]",
+        "url": "https://www.asahi.com/articles/ASVCW42CKVCWPXLB001M.html",
         "source": "朝日新聞",
         "published_at": "2026-11-28 10:45"
       }

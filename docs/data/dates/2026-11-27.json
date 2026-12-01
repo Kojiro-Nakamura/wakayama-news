@@ -8,6 +8,8 @@
     "summary": "・イラストを描くデスクの前でカレンダーを手にアピールする高橋茉奈美さん（和歌山経済新聞）。\n・【訃報】女優・小説家の高橋洋子さん 「肺がん」とは？ 初期症状や原因を医師が解説。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 36,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "紀の川市・「ポルテク」の高橋茉奈美さんがイラストカレンダー販売",
@@ -21,9 +23,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-27 22:00"
       }
-    ],
-    "importance_score": 36,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-27",
@@ -557,9 +557,16 @@
     "summary": "・「熊野古道に世界各地から旅行者が訪れている。\n・がんばってます／寒川　穂風（そうがわ　ほのか）さん（２５歳）／田辺市消防本部田辺消防署。\n・がんばってます・松上　賢太（まつうえ　けんた）さん（３４歳）／田辺市中芳養　蒲田辰商店。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 20,
+    "importance_score": 35,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "がんばってます／小川 珠里亜〈おがわ じゅりあ〉さん 田辺市湊 田辺市熊野ツーリズムビューロー",
+        "url": "https://www.agara.co.jp/article/718192",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-11-27 14:30"
+      }
+    ]
   },
   {
     "article_date": "2026-11-27",
@@ -629,9 +636,9 @@
     "summary": "・株式会社SceneryScent（本社：大阪府大阪市、代表取締役：郡 香苗）は、11月8日（日）に白浜会館（和歌山県西牟婁郡白浜町）にて秋篠宮皇嗣同妃両殿下がご臨席のなか行われた「第49回全国育樹祭」の式典において、香り演出を実施いたしました。\n・全国育樹祭は、全国植樹祭でお手植えされた樹木を皇族殿下がお手入れされる国民的な緑の祭典です。\n・開催日：2026年11月8日（日）式典行事。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 21,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-27",
