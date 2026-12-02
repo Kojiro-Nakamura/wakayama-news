@@ -138,9 +138,16 @@
     "summary": "・白骨化した遺体が見つかったのは、橋本市矢倉脇（やぐらわき）の山中で今月２４日登山に来た人が山中の沢で白骨化した遺体の一部を見つけ警察に通報し、付近を捜索したところ頭蓋骨や大腿骨などが見つかりました。\n・警察によりますと遺体は、年齢２０歳から４０歳、身長１５０センチから１６０センチの男性で死後およそ５年が経過しているとみられ、着衣は不明ということです。\n・警察では、遺体の身元や事件、事故の可能性などについて調べています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 11,
+    "importance_score": 26,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "橋本市 白骨化した遺体の一部発見",
+        "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89111",
+        "source": "テレビ和歌山",
+        "published_at": "2026-11-30 18:45"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -204,9 +211,9 @@
     "summary": "・衆院政治改革特別委員会は３０日、自民党、日本維新の会、国民民主党が提出した衆院比例代表定数３１削減法案を採決し、３党の賛成多数で可決した。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -217,9 +224,9 @@
     "summary": "・嵯峨　みさ緒さん（さが・みさお、本名山河真理子＝やまかわ・まりこ＝元ＯＳＫ日本歌劇団トップスター）１１月２２日、致死性不整脈のため死去、７４歳。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -411,6 +418,32 @@
   },
   {
     "article_date": "2026-11-30",
+    "title": "こののほっとルーム（子育て支援センター）",
+    "url": "https://www.city.hashimoto.lg.jp/guide/kenko_fukushibu/kodomo/kosodate/kosodatesiencenter/kononohotroom.html",
+    "source": "橋本市",
+    "published_at": "2026-11-30 17:00",
+    "summary": "・また、子育てなどの相談も随時受け付けていますので、困ったことや子育てのちょっとした心配事など、何でも気軽に相談してください。\n・同居している方が罹患され、濃厚接触者の方の待機期間が過ぎましても罹患された方の自宅療養が解除するまでは、支援センターのご利用は控えていただきますようお願いします。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-30",
+    "title": "令和８年12月定例会",
+    "url": "https://www.city.hashimoto.lg.jp/shigikai/kaigiannai/gikainikki/23752.html",
+    "source": "橋本市",
+    "published_at": "2026-11-30 17:00",
+    "summary": "・令和8年度一般会計補正予算など議案19件について、市長から提案理由の説明がありました。\n・今定例会の会期は12月18日までの19日間で、一般質問は14人の議員が行います。\n・議会の運営等に関することについて協議、調整を行う議会運営委員会を開催し、12月定例会（11月30日開会）の議会運営について協議しました。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-11-30",
     "title": "新宮市消防署で消防士の仕事体験",
     "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89105",
     "source": "テレビ和歌山",
@@ -515,9 +548,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)01日18:40発表。\n・2026年11月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -724,9 +757,16 @@
     "summary": "・奈良県上北山村は2027年1月末から2月にかけて、上北山村内の宿泊施設利用者を対象に、「冬の大台ヶ原ツアー」を7回開催する。\n・奈良県と上北山村の維持管理協定に基づき、冬期通行止めとなる大台ヶ原ドライブウェイ(県道40号大台ヶ原公園川上線)を、ツアー実施に合わせて限定的に除雪。\n・参加申し込みは、上北山村公式サイト「1泊2日で行く！冬の大台ヶ原ツアー」に掲載されている各ガイドへ直接行う。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "雪景色の奈良県上北山村・大台ヶ原へ 登録ガイドと歩く1泊2日の冬山ツアー (オーヴォ)",
+        "url": "https://news.yahoo.co.jp/articles/12b56f2c70bad94f6b1a7d5c94700a9770b56eac/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-30 11:12"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -776,6 +816,8 @@
     "summary": "・海の中にクリスマスツリー 串本町のダイバーが設置 和歌山。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 23,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "海の中にクリスマスツリー 串本町のダイバーが設置 和歌山",
@@ -783,9 +825,7 @@
         "source": "NHKニュース",
         "published_at": "2026-11-30 06:40"
       }
-    ],
-    "importance_score": 23,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-30",
