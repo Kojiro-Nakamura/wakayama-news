@@ -276,7 +276,7 @@
     "summary": "・高野町商工会（和歌山県高野町）は30日、事務局責任者になりすまして送られたメールの指示に従って500万円をだまし取られる被害が発生したと発表した。\n・同商工会によると、11月4日午前、同商工会事務局に事務局責任者を名乗る人物からメールがあり、LINE（ライン）でやりとりをするよう指示された。\n・事務局員はライン上で指示されるまま、指定口座に500万円を送金したという。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 84,
+    "importance_score": 99,
     "is_featured": true,
     "related_articles": [
       {
@@ -308,6 +308,12 @@
         "url": "https://news.yahoo.co.jp/articles/b518357f6817202c4e9e8234d0508e2d43b8805e/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-30 19:10"
+      },
+      {
+        "title": "高野町商工会、500万円詐欺被害 事務局責任者なりすましメールやラインで指示され送金（写真・画像 1/1）",
+        "url": "https://www.sankei.com/article/20261130-NYLK4YHY4BJCHNHOLCLJU2NHVI/photo/HQDPXUWEJZCEPGTYOBLNVUENSI/",
+        "source": "産経ニュース",
+        "published_at": "2026-11-30 19:20"
       }
     ]
   },
@@ -425,9 +431,9 @@
     "summary": "・また、子育てなどの相談も随時受け付けていますので、困ったことや子育てのちょっとした心配事など、何でも気軽に相談してください。\n・同居している方が罹患され、濃厚接触者の方の待機期間が過ぎましても罹患された方の自宅療養が解除するまでは、支援センターのご利用は控えていただきますようお願いします。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -438,8 +444,21 @@
     "summary": "・令和8年度一般会計補正予算など議案19件について、市長から提案理由の説明がありました。\n・今定例会の会期は12月18日までの19日間で、一般質問は14人の議員が行います。\n・議会の運営等に関することについて協議、調整を行う議会運営委員会を開催し、12月定例会（11月30日開会）の議会運営について協議しました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-11-30",
+    "title": "海南市太陽光発電設備等設置事業補助金について",
+    "url": "https://www.city.kainan.lg.jp/kakubusho/kurashibu/kankyoka/hojokin/8046.html",
+    "source": "海南市",
+    "published_at": "2026-11-30 17:00",
+    "summary": "・自ら所有し居住する市内の戸建ての専用住宅に太陽光発電設備、蓄電池、コージェネレーションシステム（エネファーム）を設置する者に対し、補助金を交付します。\n・太陽光発電設備、蓄電池を同時に設置した場合のみ交付の対象となります。\n・※補助金の詳細については、「海南市太陽光発電設備等設置事業補助金交付要綱」及び「申請の手引き」をご参照ください。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {

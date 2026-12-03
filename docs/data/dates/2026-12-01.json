@@ -8,9 +8,9 @@
     "summary": "・和歌山県警によると、１２月１日午前６時２０分頃、和歌山市梅原地区の住宅で、不審な訪問が発生しました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -21,8 +21,21 @@
     "summary": "・和歌山県那智勝浦町は1日、勤務中に業務用パソコンを使いインターネットで卑猥（ひわい）な画像を閲覧していたなどとして、住民課副課長級の50代職員を減給10分の1（3カ月）の懲戒処分にしたと発表した。\n・同町によると、パソコンの記録を調べたところ、今年3月11日から4月30日までの約2カ月間に計36日の閲覧が確認された。\n・また、酒気帯び運転で摘発されたこども未来課の50代の会計年度任用職員を減給10分の1（4カ月）とする懲戒処分も発表した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-01",
+    "title": "和歌山県警が年頭視閲式廃止 代替で本部長訓示と装備点検実施",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261201de84238",
+    "source": "NHKニュース",
+    "published_at": "2026-12-01 19:04",
+    "summary": "・和歌山県警が年頭視閲式廃止 代替で本部長訓示と装備点検実施。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 5,
     "is_featured": false
   },
   {
@@ -34,9 +47,9 @@
     "summary": "・和歌山県田辺市の熊野本宮大社では、大しめ縄が取り替えられました。\n・きょう（1日）は神職らが10人がかりで、真新しいしめ縄を神門に掛け、来年（2027年）の干支（えと）「未（ひつじ）」の大絵馬も取り付けて、迎春の準備が整いました。\n・来年（2027年）の干支「未（ひつじ）」をかたどった、高さ4.5メートル、重さ2トンの稲わらの置物を、地元の子どもたちが綱で引いて運びました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -393,6 +406,8 @@
     "summary": "・全国小学生選抜ソフトテニス大会（東日本小学生ソフトテニス連盟、西日本小学生ソフトテニス連盟主催）が１１月２１～２３日、茨城県神栖市の市海浜運動公園テニスコートであり、男子個人戦で前陽人（田辺ＳＴＣ、和歌山県田辺市新庄第二小６年）・芝幸音（新宮ＳＴＣ、新宮市三輪崎小６年）組が優勝した。\n・【小学生ソフトテニスで全国へ　田辺・西牟婁の２選手、和歌山の記事】　男子個人は各都道府県予選を勝ち抜いた１３２組が出場し、予選リーグとトーナメントで優勝を争った。\n・■西日本大会は準優勝　前・芝組は１０月に島根県出雲市であった第２０回西日本小学生ソフトテニス選手権大会（西日本ソフトテニス連盟、西日本小学生ソフトテニス連盟主催）の個人戦男子の部で準優勝した。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "前（田辺）・芝（新宮）組が優勝 全国小学生ソフトテニス、和歌山",
@@ -400,9 +415,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-01 14:30"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -498,9 +511,9 @@
     "summary": "・海南市では、平成25年海南市議会9月定例会において、議員提案による「海南市地酒で乾杯を推進する条例」が成立しました。\n・第1条 この条例は、親しまれている本市産の酒類（以下「地酒」という。\n・）による乾杯の習慣を広めることにより、酒造業その他関連産業の発展及び郷土愛の醸成を図り、もって地酒の普及を通した日本文化への理解の促進に寄与することを目的とする。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -596,9 +609,16 @@
     "summary": "・健康チェックしよう／２日、田辺市。\n・田辺美術協会（桐原將臣代表）は５～７日、田辺市上秋津の上秋津農村環境改善センター大会議室で第７１回小品展を開く。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 11,
+    "importance_score": 26,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "第７１回 田辺美術協会小品展／５～７日、田辺市上秋津／作品販売、収益の一部寄付／出品作品の一部紹介",
+        "url": "https://www.agara.co.jp/article/719837",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-01 14:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -648,9 +668,9 @@
     "summary": "・海南市では、平成26年1月20日に施行された「産業競争力強化法」に基づき、地域の創業を促進させるため、平成27年5月に創業支援事業計画の認定を受け、創業支援の体制を整備し、取り組みを強化しています。\n・創業支援事業は、海南市と海南商工会議所・下津町商工会、株式会社日本政策金融公庫和歌山支店、和歌山県信用保証協会、(公財)わかやま産業振興財団(よろず支援拠点)、和歌山県工業技術センター、地域金融機関が連携し、それぞれの機関が持つ専門性を活用し、創業者の支援を行う事業です。\n・創業を希望される方、また、創業されて間もない方を対象に、それぞれの支援機関が連携して創業支援事業を実施することにより、相談やサポートなどをスムーズに行います。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -713,9 +733,9 @@
     "summary": "・平成29年4月2日、第1回かいなんお菓子まつりにて「海南の町がお菓子のはぢまりの地」であることをたくさんの人に知ってもらうために誕生。\n・まちづくり部 産業振興課 商工観光班郵便番号：642-8501海南市南赤坂11番地電話：073-483-8461ファックス：073-483-8466メール送信：sangyosinko@city.kainan.lg.jp。\n・海ニャン（かいにゃん）を“うみにゃん”と呼ぶとふくれてしまう。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-01",
@@ -726,12 +746,18 @@
     "summary": "・和歌山有田市といえば、ブランドみかんの「有田みかん」が有名です。\n・東京・八重洲にあるレストラン『ASTERISCO（アステリスコ）』で12月1日から10日まで提供され、「有田みかん」はもちろん、そのほかの食材もふんだんに使ったメニューが登場します。\n・11月19日には、東京・八重洲のレストラン『ASTERISCO（アステリスコ）』で、メディア向けの特別試食会が開催されました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
         "title": "ずっと「ありた」と読んでた…！和歌山・有田市の恵みが八重洲で口福のイタリアンに (おとなの週末)",
         "url": "https://news.yahoo.co.jp/articles/b5bcc2b8accc93c072ea684b2b7f22bcb1f2ee33/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-01 12:00"
+      },
+      {
+        "title": "ずっと「ありた」と読んでた…！和歌山・有田市の恵みが八重洲で口福のイタリアンに (おとなの週末)",
+        "url": "https://news.yahoo.co.jp/articles/b5bcc2b8accc93c072ea684b2b7f22bcb1f2ee33/images/005",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-01 12:00"
       }
@@ -759,14 +785,20 @@
     "summary": "・和歌山県・日高広域観光振興協議会は、熊野古道紀伊路を複数日に分けて踏破するロングトレイル需要の高まりを受け、市町の行政区域にとらわれず、日高地方を広域的に案内できる「語り部」の養成に取り組んでいる。\n・語り部養成研修会を9、10月にかけて、「御坊・印南エリア」と「海からの熊野古道エリア」の2エリアで実施。\n・「御坊・印南エリア」は御坊市と印南町にまたがる約16キロ、「海からの熊野古道エリア」は日高町を中心に御坊市にかかる約14キロのルートを対象とし、それぞれ座学、視察、実地、実践の各研修を行った。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 27,
-    "is_featured": false,
+    "importance_score": 42,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "熊野古道紀伊路の魅力発信 広域周遊の語り部養成",
         "url": "https://www.chiba-tv.com/plus/detail/2026122276382",
         "source": "千葉テレビ放送",
         "published_at": "2026-12-01 11:30"
+      },
+      {
+        "title": "熊野古道紀伊路の魅力発信 広域周遊の語り部養成",
+        "url": "https://www.ryoko-net.co.jp/?p=176417",
+        "source": "株式会社旅行新聞新社",
+        "published_at": "2026-12-01 10:21"
       }
     ]
   },
@@ -812,9 +844,16 @@
     "summary": "・和歌山・紀南の企業と若者をつなぐキャリアメディア「KINAN DAYS」が誕生！",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "和歌山・紀南の企業と若者をつなぐキャリアメディア「KINAN DAYS」が誕生！",
+        "url": "https://prtimes.jp/main/html/rd/p/000000009.000168109.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-01 09:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -930,13 +969,19 @@
     "summary": "・明治から大正にかけて日本政治をリードした政治家で東京専門学校（現・早稲田大）創設者の大隈重信（１８３８～１９２２年）をもてなした記録が、金剛峯寺（和歌山県高野町）の所蔵資料の中から見つかった。\n・資料整理を手掛ける高野山大の森本一彦教授（社会学）は「高野山が大隈を特別な扱いで迎えたことが分かる貴重な資料だ」と話している。\n・【写真】大隈重信記念館　生き様、建学の精神を形に　大隈が高野山を訪問した様子は、当時発行されていた地方紙の「紀伊毎日新聞」に掲載されている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": false,
     "related_articles": [
       {
         "title": "大隈重信、高野山訪問時の資料発見 もてなしで出たスイーツは… (毎日新聞)",
         "url": "https://news.yahoo.co.jp/articles/fd4da4e58ea5db42f20df3011c9ace412c2e505a/images/000",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-01 08:15"
+      },
+      {
+        "title": "大隈重信、高野山訪問時の資料発見 もてなしで出たスイーツは…",
+        "url": "https://mainichi.jp/articles/20261130/k00/00m/310/020000c",
+        "source": "毎日新聞",
         "published_at": "2026-12-01 08:15"
       }
     ]
@@ -990,7 +1035,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 39,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【約30kmを1泊2日で】熊野古道・中辺路の難所「雲取越」へ！ 那智大社から本宮までの歩き方",
