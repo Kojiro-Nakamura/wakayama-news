@@ -8,7 +8,7 @@
     "summary": "・2週間天気の後半に表示されている「A〜E」の記号は、降水有無の予報に対する信頼度です（毎日10時頃更新）。\n・Aの方が高い信頼度があり、予報が的中しやすく、予報が変わりにくいことを表しています。\n・【予報精度No.1】和歌山県紀の川市の天気予報を5分毎・1時間毎・今日明日・週間(10日間)で掲載中！今知りたい現地の天気は、ウェザーニュースアプリから届く空の写真で確認。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 246,
+    "importance_score": 276,
     "is_featured": true,
     "related_articles": [
       {
@@ -106,6 +106,18 @@
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aMk5OX2FaYWpkWGZoRTdmbnMzUVFBd3E4ZVpuazJHOXpYZTJLb19YSjAyX2xjTG1iVlFnV2JXdjAtcnhQTHRSeEhZZEVIdDk1Z3lrTzNoeTd0M0wyWFUxbg?oc=5",
         "source": "ウェザーニュース",
         "published_at": "2019-08-02 07:52"
+      },
+      {
+        "title": "和歌山県和歌山市の天気予報(1時間・今日明日・週間)",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIVXVvMVBzWGFMUkhKekZoX001S3F3ZEZIMkhUNl9vQVNicmpFbU9RQ21wbGprVmhZRXhYbUZLS1htTUhLX052Vkt2WU5LWWJuVUM5by1RUUlzTGVldHBfWA?oc=5",
+        "source": "ウェザーニュース",
+        "published_at": "2019-08-02 14:09"
+      },
+      {
+        "title": "和歌山県広川町の天気予報(1時間・今日明日・週間)",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LRnh6cDFlaXJTcWRGMFNaQ0xZYk5NYlNLXzdlTHZfd1MtLVpsQjVYWUlBRWFtN2NTYVdrdG80Tk1QSkJKck9LaE5IY1AtUVhlenVPNXpTTFc0a2lGSV94bw?oc=5",
+        "source": "ウェザーニュース",
+        "published_at": "2019-08-02 06:28"
       }
     ]
   }

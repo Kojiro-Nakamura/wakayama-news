@@ -34,8 +34,8 @@
     "summary": "・ゴジラに紀州てまり！？ 異色の共演。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 35,
-    "is_featured": false,
+    "importance_score": 50,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "ゴジラに紀州てまり！？ 異色の共演",
@@ -46,6 +46,12 @@
       {
         "title": "ゴジラに紀州てまり！？ 異色の共演（紀伊民報）",
         "url": "https://news.yahoo.co.jp/articles/0f3f5b77040b6437037e431c5ff0c22ad1c8a65f",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-30 16:25"
+      },
+      {
+        "title": "ゴジラに紀州てまり！？ 異色の共演（紀伊民報）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50ZW1qWDZOU1BnN2Q0RUQzc2wyNEN1YVBkbzlOeWNPX0pPM29LUnl1M2ZiN3NSRGd2eGJaSU9TLWNHTkM1bTgtdkFoYnBXbmkxWHBoWU5yU1NDdjQzVFJtSnpIVk1lSzVMSHdENXdYanJrQ1FPRERfMGNMSVo5d0U?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-30 16:25"
       }
@@ -138,12 +144,18 @@
     "summary": "・白骨化した遺体が見つかったのは、橋本市矢倉脇（やぐらわき）の山中で今月２４日登山に来た人が山中の沢で白骨化した遺体の一部を見つけ警察に通報し、付近を捜索したところ頭蓋骨や大腿骨などが見つかりました。\n・警察によりますと遺体は、年齢２０歳から４０歳、身長１５０センチから１６０センチの男性で死後およそ５年が経過しているとみられ、着衣は不明ということです。\n・警察では、遺体の身元や事件、事故の可能性などについて調べています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 26,
+    "importance_score": 41,
     "is_featured": false,
     "related_articles": [
       {
         "title": "橋本市 白骨化した遺体の一部発見",
         "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89111",
+        "source": "テレビ和歌山",
+        "published_at": "2026-11-30 18:45"
+      },
+      {
+        "title": "橋本市 白骨化した遺体の一部発見",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JeDJ5Z0JoT0I5VG5SY1MzZU9sUnNIekJNcWozaW5LTFpJTS1YQm0zVWRNeWE3TW5uaTA0c3pfRmZULWx5aHVJQlhqNFd6eVFXb2VHVVRlVGVRMktVc01KSk1GdzM?oc=5",
         "source": "テレビ和歌山",
         "published_at": "2026-11-30 18:45"
       }
@@ -237,9 +249,16 @@
     "summary": "・株式会社NTTSportict（本社：大阪府大阪市、代表取締役社長：西 一仁、以下 NTTSportict）は、2026年11月24日（火）に上富田スポーツセンター（和歌山県西牟婁郡上富田町）にて、元ラグビー日本代表主将の菊谷崇氏による「ラグビー遠隔指導」を実施いたしました。\n・本イベントは、スポーツDXによるまちづくり「マチスポ」の一環として実施したもので、上富田町におけるトップアスリートによる遠隔指導は、今年3月に実施したサッカー遠隔指導（講師：大津祐樹氏）に続く2回目となります。\n・この遠隔指導をきっかけに、今年12月には菊谷氏が実際に上富田町を訪れ、対面でのラグビークリニックを行う予定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【開催レポート】元ラグビー日本代表主将・菊谷崇氏による「ラグビー遠隔指導」を上富田町で実施",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0b291NkVHbVhhTlFja0drSmVreEVVYV9HV3I5U253aE1Jb25TWjRiTUFnUVF1TWIwMzNwQ0J5OTFxYnVlWkFlV1dpU2pITWVrVWhlSDU4ZnZKN0dZc2FLOWhZYVpwa09oZGZkY0llRkFvc1dmdmROWmpXVzk?oc=5",
+        "source": "自治体通信Online",
+        "published_at": "2026-11-30 21:17"
+      }
+    ]
   },
   {
     "article_date": "2026-11-30",
@@ -251,7 +270,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 36,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【いよいよ明日開催・参加無料】自治体・企業・団体など21団体が共創ピッチに登壇！「南紀未来共創フォーラム2026」を12月1日に白浜町で開催",
@@ -276,7 +295,7 @@
     "summary": "・高野町商工会（和歌山県高野町）は30日、事務局責任者になりすまして送られたメールの指示に従って500万円をだまし取られる被害が発生したと発表した。\n・同商工会によると、11月4日午前、同商工会事務局に事務局責任者を名乗る人物からメールがあり、LINE（ライン）でやりとりをするよう指示された。\n・事務局員はライン上で指示されるまま、指定口座に500万円を送金したという。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 99,
+    "importance_score": 129,
     "is_featured": true,
     "related_articles": [
       {
@@ -314,6 +333,18 @@
         "url": "https://www.sankei.com/article/20261130-NYLK4YHY4BJCHNHOLCLJU2NHVI/photo/HQDPXUWEJZCEPGTYOBLNVUENSI/",
         "source": "産経ニュース",
         "published_at": "2026-11-30 19:20"
+      },
+      {
+        "title": "高野町商工会、500万円詐欺被害 事務局責任者なりすましメールやラインで指示され送金",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OZV9jUGp5ZUU3d0poRjBoMnlMM0JrS0pvX0tISHZFQk02VlRUd2p4WUNTUm5uaF9hanZPVWxaMUNoWUh1TGZHWXRXQlVzR1ZmNFQ3SWE2NjY1UjV6UF9VNDJvZDdGejlCeExuZHdIamdSX28yUEE?oc=5",
+        "source": "産経ニュース",
+        "published_at": "2026-11-30 19:20"
+      },
+      {
+        "title": "高野町商工会 500万円詐欺被害 事務局責任者を騙る人物からメール 会計担当職員が指定された銀行口座へ送金 和歌山県",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10ZUtxQWNkbWVORlcwSERDZEd0MXVjLXR4QnFsU0dRZVRoNng1Qm1sQnVVREszUUdqalRuVnJscjNxbXRHQVJSMXVQTlZpZ3BxTHFrNWdiV19HX1NGQllJSWU2dTdYOWR4UVJRVk9tMG5FSXp3QmtQOURlLWhka2c?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-30 19:10"
       }
     ]
   },
@@ -457,9 +488,9 @@
     "summary": "・自ら所有し居住する市内の戸建ての専用住宅に太陽光発電設備、蓄電池、コージェネレーションシステム（エネファーム）を設置する者に対し、補助金を交付します。\n・太陽光発電設備、蓄電池を同時に設置した場合のみ交付の対象となります。\n・※補助金の詳細については、「海南市太陽光発電設備等設置事業補助金交付要綱」及び「申請の手引き」をご参照ください。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-30",
@@ -776,12 +807,18 @@
     "summary": "・奈良県上北山村は2027年1月末から2月にかけて、上北山村内の宿泊施設利用者を対象に、「冬の大台ヶ原ツアー」を7回開催する。\n・奈良県と上北山村の維持管理協定に基づき、冬期通行止めとなる大台ヶ原ドライブウェイ(県道40号大台ヶ原公園川上線)を、ツアー実施に合わせて限定的に除雪。\n・参加申し込みは、上北山村公式サイト「1泊2日で行く！冬の大台ヶ原ツアー」に掲載されている各ガイドへ直接行う。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
         "title": "雪景色の奈良県上北山村・大台ヶ原へ 登録ガイドと歩く1泊2日の冬山ツアー (オーヴォ)",
         "url": "https://news.yahoo.co.jp/articles/12b56f2c70bad94f6b1a7d5c94700a9770b56eac/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-30 11:12"
+      },
+      {
+        "title": "雪景色の奈良県上北山村・大台ヶ原へ 登録ガイドと歩く1泊2日の冬山ツアー（オーヴォ）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WeF9KM0xULUpxdEZKb0JGVkI4R2FlY2s5Y3A5TldjM19zQURXRFdxc2ZPdzJwX3dfSk03cnN1Sm5YWDdZXzhoOFhtcUY0elpGVTVILXU2bmV6Nkh4WnJ1cGJxWXpseWkwdDNRdUN6dEN2OWVuVFREeXZHZ0NvV3M?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-30 11:12"
       }

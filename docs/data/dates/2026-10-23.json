@@ -756,15 +756,22 @@
   {
     "article_date": "2026-10-23",
     "title": "「GRAN 天空」で九度山町PRイベントを実施！",
-    "url": "http://www.nankai.co.jp/news/261023.html",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pejNsYmFCVmFGR3pMMWNFZzRKLWh5ZS03ZzJKWk9vTDBFMkRKMlFDWVJtYkZQRlZrbzJSVUY4QzdTc2ZnY1c1MVZZN3pDSkZEYmc?oc=5",
     "source": "南海電気鉄道株式会社",
-    "published_at": "2026-10-23 15:27",
-    "summary": "・南海電気鉄道株式会社（社長：梶谷 知志）は、11月1日（日）と7日（土）に、観光列車 「GRAN 天空（グラン テンクウ）」の車内で九度山町（町長：岡本 章）と連携したPRイベントを実施します。\n・対象列車： GRAN 天空1号、2号、3号、4号。\n・GRAN 天空1号： 9時55分頃～10時30分頃。",
+    "published_at": "2026-10-23 16:00",
+    "summary": "・「GRAN 天空」で九度山町PRイベントを実施！",
     "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "「GRAN 天空」で九度山町PRイベントを実施！",
+        "url": "http://www.nankai.co.jp/news/261023.html",
+        "source": "南海電気鉄道株式会社",
+        "published_at": "2026-10-23 15:27"
+      }
+    ],
+    "importance_score": 15,
+    "is_featured": false
   },
   {
     "article_date": "2026-10-23",

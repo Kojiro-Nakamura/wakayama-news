@@ -34,7 +34,7 @@
     "summary": "・きょう（２９日）午後６時１０分頃、紀伊水道で地震があり、御坊市や湯浅町で震度２を観測しました。\n・この地震による津波の心配はありません。\n・各地の震度は、震度２が、御坊市、湯浅町、震度１が、田辺市中辺路町、広川町、由良町、日高川町と、香川県のさぬき市となっています。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 104,
+    "importance_score": 119,
     "is_featured": true,
     "related_articles": [
       {
@@ -72,6 +72,12 @@
         "url": "https://article.auone.jp/54e61c58-4a48-40c4-951e-46ed1bc06953",
         "source": "au Webポータル",
         "published_at": "2026-11-29 18:13"
+      },
+      {
+        "title": "和歌山県で最大震度2の地震 和歌山県・御坊市、湯浅町（FNNプライムオンライン（フジテレビ系））",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsbDhWc3B4ZUN6cHoxVFhlQkNaTldWdzB3UGs4ZDFyWGQyUUl1Qmt4NkZGSXFUdDc0WHVhT2RrVDdwXzJ4Zkd2UnZhYU1UTEhVUmgya1BnOVQtdUxhV3J1VDlqZmtxRm4xUmxETktRclJONWxMeU4xbWhkRnlKdWs?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-29 18:14"
       }
     ]
   },

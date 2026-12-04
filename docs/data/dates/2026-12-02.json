@@ -132,9 +132,16 @@
     "summary": "・石油元売り大手のエネオス（東京）が、和歌山製造所（和歌山県有田市）で計画する次世代航空燃料「ＳＡＦ」製造事業への投資を決めたと発表した。\n・年間４０万キロ・リットルを生産する国内最大規模のＳＡＦ製造拠点になるという。\n・エネオスによると、現在、和歌山製造所で進む一部施設の撤去後、建設に着手する方針。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 14,
+    "importance_score": 29,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "国内最大規模となる次世代航空燃料「ＳＡＦ」の製造拠点を和歌山に建設へ…エネオス、製造所の一部施設撤去後に着手",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41QzlvYTB3TVg5MTBQc051ZGdrNVJDVk54OFhEUXB1Q2ZkTEZoS2pkWGlnUndfLXlka3M0OFU1VGJDdElPQV90Z2wzdUk4c0x3Sy1BbzhFLUxob3hVR3JiUlgtZ3NFN25qRnlfN1NnRUVxUQ?oc=5",
+        "source": "読売新聞",
+        "published_at": "2026-12-02 17:49"
+      }
+    ]
   },
   {
     "article_date": "2026-12-02",
@@ -145,9 +152,9 @@
     "summary": "・田辺市本宮町の川湯温泉で、川底から湧き出す温泉を利用した冬限定の大露天風呂「仙人風呂」が、今日オープンしました。\n・昭和６０年に始まった仙人風呂は、大塔川の一部をせき止め、川底から湧くおよそ７０度の温泉と川の水で温度を調整する、幅およそ３０メートル、奥行きおよそ１２メートルの自然を生かした大露天風呂です。\n・去年はおよそ６万３０００人が訪れるなど、川湯温泉の冬の風物詩となっていて、オープン初日の今日も、訪れた人が４２度のお湯につかりながら大自然の開放感を楽しんでいるようでした。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-02",
@@ -158,9 +165,16 @@
     "summary": "・（１２／２）串本町の樫野埼灯台でこのほど、普段は入ることが出来ない灯台の内部が一般公開されました。\n・日本最古の石造りの灯台として知られる串本町紀伊大島の樫野埼灯台は、国内に建設された最初の８基の洋式灯台の一つで、明治３年に点灯が始まりました。\n・樫野埼灯台では年明けから光源の更新整備が行われる予定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "串本町 樫野埼灯台内部が一般公開",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZbkljdzNTN3JaYTdBVnR5Xy1Qc2RERktDM1ZWSlh0TkdwUnJSXzJieDd4MXZDV3lNZzMxODBJMElhMmYzTnByRklWQ3RQRFZkREdrSU5uRWp0dVRGWUFpZHBUY2c?oc=5",
+        "source": "テレビ和歌山",
+        "published_at": "2026-12-02 17:07"
+      }
+    ]
   },
   {
     "article_date": "2026-12-02",
@@ -211,7 +225,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 39,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県が対策本部設置へ　全庁挙げて取り組み、クビアカツヤカミキリ",
@@ -412,12 +426,18 @@
     "summary": "・和歌山県すさみ町の周参見小学校３年生（１３人）は１１月３０日、同町太間川の畑で、自分たちで苗を植えたレタスを収穫した。\n・和歌山県南部のニュースをお届けします。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
     "related_articles": [
       {
         "title": "特産レタス 児童が収穫 発祥地・和歌山県すさみ 学校給食の食材に､",
         "url": "https://www.agara.co.jp/article/720089",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-02 14:30"
+      },
+      {
+        "title": "特産レタス 児童が収穫 発祥地・和歌山県すさみ 学校給食の食材に､",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1WTGdlMXpoUTNQODU3dzdkZ2cyMzZDMVFMSkVod05qTjJZbng4bHBHQzZOMEtKZzF1NkI5SG1JYndDWFFLR00xNnUtZ3hZOTQ?oc=5",
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-02 14:30"
       }
@@ -627,13 +647,25 @@
     "summary": "・開湯した仙人風呂で入浴を楽しむ人たち=2026年12月1日午後0時31分、和歌山県田辺市本宮町川湯、菊地洋行撮影（朝日新聞）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 18,
-    "is_featured": false,
+    "importance_score": 48,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "田辺市本宮町の川湯温泉で仙人風呂開湯、川底からの温泉活用 [和歌山県]",
         "url": "https://www.asahi.com/articles/ASVD14418VD1PXLB00DM.html",
         "source": "朝日新聞",
+        "published_at": "2026-12-02 10:45"
+      },
+      {
+        "title": "田辺市本宮町の川湯温泉で仙人風呂開湯、川底からの温泉活用 [和歌山県]",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fNTl6ZU85MFNxYzhUaWZkMlJVOGVUWVBzUVJsQWpNWHZVX3pobmY5YXVkdEo5WENyZXk3TXVkLTJVc21zcmRhUFNfQ195elNHdHBseElvMUhPZTZrY0ZaN2l3cXVwbGc?oc=5",
+        "source": "朝日新聞",
+        "published_at": "2026-12-02 10:45"
+      },
+      {
+        "title": "田辺市本宮町の川湯温泉で仙人風呂開湯、川底からの温泉活用 (朝日新聞)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOamF5RG9zazBKbGVBWUN4X0pydHU0ZUZscWg3SDN3UXlOT1VnLXpYVDM0M2dIN0dnd2JmWDRXMlVENjhCUUVEZTJsWXJMaU52QjBWcW9NU3NZRHh0c1JLTHJwMUVycFBlb0hZOXo2SndWS0tJb1dDTklCdUwwSVpkVWRwQktXZXJuM0RsMTRR?oc=5",
+        "source": "Yahoo!ニュース",
         "published_at": "2026-12-02 10:45"
       }
     ]
@@ -712,8 +744,8 @@
     "summary": "・開所された現地警戒所から巡回に出発する和歌山県警のパトカー＝１８日午後、和歌山県太地町。\n・和歌山県警は１８日、イルカなど小型鯨類の追い込み漁が同県太地町で９月１日に始まるのを前に、反捕鯨団体などの違法な活動を監視する現地警戒所の開所式を開いた。\n・現地警戒所は漁が行われる町の畠尻湾近くの高台に２０２０年に建設された。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
