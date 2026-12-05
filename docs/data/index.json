@@ -1,20 +1,24 @@
 {
   "dates": [
     {
+      "article_date": "2026-12-05",
+      "count": 8
+    },
+    {
       "article_date": "2026-12-04",
-      "count": 69
+      "count": 78
     },
     {
       "article_date": "2026-12-03",
-      "count": 54
+      "count": 57
     },
     {
       "article_date": "2026-12-02",
-      "count": 49
+      "count": 51
     },
     {
       "article_date": "2026-12-01",
-      "count": 75
+      "count": 78
     },
     {
       "article_date": "2026-11-30",
@@ -38,7 +42,7 @@
     },
     {
       "article_date": "2026-11-25",
-      "count": 92
+      "count": 93
     },
     {
       "article_date": "2026-11-24",
@@ -938,8 +942,8 @@
     }
   ],
   "stats": {
-    "total_articles": 5344,
-    "total_days": 234,
-    "last_updated": "2026-12-04T19:31:34.289713+09:00"
+    "total_articles": 5395,
+    "total_days": 235,
+    "last_updated": "2026-12-05T11:46:48.617488+09:00"
   }
 }

@@ -444,6 +444,8 @@
     "summary": "・14､15日、すさみ町文化祭。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "14､15日、すさみ町文化祭",
@@ -451,9 +453,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-11-12 14:30"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-12",

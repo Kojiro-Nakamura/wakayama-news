@@ -1,6 +1,45 @@
 [
   {
     "article_date": "2026-12-04",
+    "title": "（和歌山）高野町細川でクマ出没　１２月３日［解決］",
+    "url": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1501592880828498893",
+    "source": "ｄメニューニュース",
+    "published_at": "2026-12-04 23:27",
+    "summary": "・高野町によると、１２月３日午後６時３０分頃、高野町細川で、クマが出没しました。\n・■現場付近の施設・南海高野線■その他・高野町は、このクマは捕獲されたと公表した。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "JR和歌山駅近くに「亜米麻辣湯」 50種の具材から好みの一杯を（みんなの経済新聞ネットワーク）",
+    "url": "https://news.yahoo.co.jp/articles/c4b7b3badd00d891fa13ee772e68e072c575d74e",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-04 23:00",
+    "summary": "・麻辣湯（マーラータン）専門店「亜米（ヤミー）麻辣湯」美園町店（和歌山市美園町5、TEL 073-499-7866）がJR和歌山駅近くにオープンして、11月28日で2カ月がたった。\n・経営は韓国で約100店舗を展開する亜米麻辣湯の日本法人「三国」（大阪市）。\n・（和歌山経済新聞）【写真】約50種から具材や麺を選ぶ「亜米麻辣湯」の麻辣湯　同社は2025年9月に鶴橋店（大阪市）をオープン。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "４日金曜日の和歌山市は１２月になっても最高気温は１１月下旬並み、最低気温は１１月上旬並みで１２月並みにまだならない？",
+    "url": "https://news.wa-net.net/?p=40942",
+    "source": "和ネットニュース",
+    "published_at": "2026-12-04 21:25",
+    "summary": "・最高気温は平年値より１.３度高い１５．７度と１１月下旬並みの最高気温だった。\n・４日の和歌山市は気温はまだ１２月の気温にならないが、JR和歌山駅も人通りが若干、少ない感じであった。\n・中央改札口周辺は外国人観光客が割と多いので、JR和歌山駅も高齢者の方は用心しているのかもしれない。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
     "title": "大学３年からチャレンジ／教員採用試験１次選考／県教委が導入",
     "url": "https://www.agara.co.jp/article/721952",
     "source": "紀伊民報",
@@ -8,9 +47,9 @@
     "summary": "・１年で教員免許取得可能に／教職未履修の社会人対象／文科省。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -21,9 +60,9 @@
     "summary": "・お歳暮にミカン／田辺　「紀菜柑」。\n・ユニークな形、仏手柑　収穫始まる、和歌山県田辺市。\n・香り高い仏手柑　迎春用、和歌山県田辺で収穫。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -34,9 +73,9 @@
     "summary": "・ＡＩ活用でまちづくり　中学生と住民が考える、和歌山・上富田商工青年部。\n・玄心学生書展で準大賞　和歌山県上富田中３年の横山さん。\n・和歌山県上富田町岩田の上富田中学校で６日、生徒と地域が協力したイベント「上中祭　カミチュウフェス」（実行委員会主催）が開かれる。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -47,6 +86,8 @@
     "summary": "・紀伊スポーツ／梅干しジュニア優勝／有田のラグビー大会。\n・タグラグビーを体験　筒香選手オーナー、和歌山県上富田で少年野球チーム。\n・西富田３位で近畿へ／県小学生タグラグビー。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 32,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ＮＴＳが全国大会へ 優勝は梅干しジュニア、和歌山県小学生タグラグビー",
@@ -54,9 +95,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-04 14:30"
       }
-    ],
-    "importance_score": 32,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -67,9 +106,9 @@
     "summary": "・クールジャパン機構廃止へ／累積赤字「経産省に責任」 （14:30）。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -80,9 +119,9 @@
     "summary": "・シャープの亀山工場買収へ／ルネサス、半導体拠点に （14:30）。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -93,9 +132,9 @@
     "summary": "・１０人以上の披露宴を開いてくれたら、結婚式の分は無償にします―。\n・社会人、１年で教員免許／小学校に「専科免許」導入。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -106,9 +145,9 @@
     "summary": "・はまゆう祭で釣りゲーム　田辺ライオンズが神島屋と、和歌山。\n・中上作品の世界再現　新宮市立図書館に白模型、和歌山。\n・絵本の世界に夢中　町図書館で「よみきかせ会」、和歌山県串本。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -119,9 +158,9 @@
     "summary": "・南鳥島開発に３千億円投資／政府 レアアース国産化へ加速 （14:30）。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -132,9 +171,9 @@
     "summary": "・谷地選手（新庄中）が準優勝／アーチェリー／全日本小中学生大会 （14:30）。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -145,9 +184,9 @@
     "summary": "・「平面から立体へ」／現代絵画コレクション展／開館３０周年記念／５日から田辺市立美術館。\n・自宅に放火した疑い／田辺署、男を逮捕。\n・谷地選手（新庄中）が準優勝／アーチェリー／全日本小中学生大会。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -158,9 +197,9 @@
     "summary": "・誰もが挙式しやすい社会に／結婚式の無償化開始、三重。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -171,9 +210,9 @@
     "summary": "・和歌山市のつつじが丘総合公園の施設管理運営システム「ＢＩＺ ＭＡＮＡＧＥＲ（ビズ・マネジャー）」に不正アクセスがあり、一部個人情報の漏洩が確認されたと、きょう（４日）和歌山市から発表されました。\n・和歌山市によりますと、「ＢＩＺ ＭＡＮＡＧＥＲ」はつつじが丘総合公園の管理運営グループの代表団体である美津濃株式会社が運用しているシステムで、先月（１１月）２５日に不正アクセスがあり、一部個人情報の漏洩が確認され、今月２日、市に連絡があったということです。\n・漏洩した可能性のある情報は、つつじが丘総合公園イベント申込者の氏名、住所、生年月日、電話番号、アドレスで、不正アクセスが判明したその日のうちにアクセス経路を遮断し、その後の不正アクセスは確認されていないということです。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -184,9 +223,9 @@
     "summary": "・南紀白浜の玄関口、白浜町のＪＲ白浜駅前で、地域住民や行政、地元事業者が一体となった町おこしの取り組みが進められています。\n・高速道路の延伸などに伴う鉄道利用客の減少で駅前のシャッター街化が進む中、駅前の賑わいを取り戻そうと今年（２０２６年）３月に住民と行政による「白浜駅前活性化協議会」が設立されました。\n・協議会では、年明け来年（２０２７年）１月９日にラジオ体操を行うほか、３月６日には今年度の集大成となる「拡大版の朝市」を開催する予定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -197,16 +236,22 @@
     "summary": "・遊歩道のウォーキングや健康測定体験などを通じて、自分の健康意識を高めようというイベント「もっと健康ウォーキング」が、今月（１２月）１０日・木曜日に和歌山市手平(てびら)の和歌山ビッグ愛と和歌山ビッグホエールで開かれます。\n・当日は午前９時からスタートし、和歌山ビッグホエールととなりの和歌山ビッグ愛を結ぶ、およそ１・１キロの遊歩道を自由に歩くウォーキングが行われます。\n・「もっと健康ウォーキング」は、１２月１０日・木曜日の午前９時から午後３時まで、和歌山市手平の和歌山ビッグホエールで開かれます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 44,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「もっと健康ウォーキング」12月10日に和歌山ビッグホエールで開催/和歌山市（WBS和歌山放送ニュース）",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VdTFFVnY1S0pmVjZ2NUsxSmJ5M2N3NDZ2Ul9LTWZJZHYxNDFvN2VWWlpxUzNObENhVmRCZ0xQZS1YS2VNdUxwNlFfUng3M0NVYXNzSW8zdXZqdG1RVk03X1lucmxxX28waXAtbHdsSURtNjRYeTZ2OHdEWVU2eXM?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-04 16:53"
+      },
+      {
+        "title": "「もっと健康ウォーキング」12月10日に和歌山ビッグホエールで開催/和歌山市（WBS和歌山放送ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/6d731b55179d5be945663c02ca9f75acb79af6e9",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:53"
       }
-    ],
-    "importance_score": 29,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -217,9 +262,9 @@
     "summary": "・みなべ町のみなべ観光協会（谷本広行会長）は４日、観光ＰＲ大使第２号に、埴田の鹿島神社（亀井隆行宮司）で住み込みの宮司見習いとして参拝者を出迎えている猫の幸（こう）ちゃんと大（だい）ちゃんを委嘱した。\n・毎年８月１日に行われる鹿島神社奉納花火大会のポスターにも“起用”されるようになり、ＰＲにも一役買っている。\n・福を授けてくれる守り神として、今は鹿島神社のマスコットですが、将来的にはみなべ町のマスコットになってＰＲしてくれることを期待しています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -230,9 +275,9 @@
     "summary": "・御坊市、オークワロマンシティ内のジストシネマ御坊でも４日から人気ドラマ「ＶＩＶＡＮＴ」の劇場版が上映スタート。\n・最終回の放映後に劇場版の公開が発表され、ファンを喜ばせていた。\n・有田川町から訪れた３０代、４０代の女性の２人連れは「私は特に、バルカの警察官チンギスが好きなんです」「最終回で劇場版公開が発表されてから、ずっと楽しみにしていました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -243,9 +288,9 @@
     "summary": "・県は３日、宮﨑泉知事を本部長とする全庁横断のクビアカツヤカミキリ対策本部を設置し、県庁で第１回会議を開いた。\n・県は、被害樹の伐採や成虫飛散防止ネットの設置、薬剤の樹幹注入といった事後対応に加え、薬剤の一斉散布や産卵防止ネットの設置などの予防対策にも乗り出し、２６年度の関連事業費は、国の予備費を活用した緊急対策を含めて約２億９８００万円に上っている。\n・対策本部会議では、被害状況や対策の現状、発見時の通報体制などの情報を各部局、振興局が共有した。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -256,9 +301,16 @@
     "summary": "・高野山への参詣道 かつらぎ町の神社の「大いちょう」見ごろ。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 8,
-    "is_featured": false
+    "importance_score": 23,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "高野山への参詣道で「大いちょう」見ごろ 和歌山 かつらぎ町",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261204de86332",
+        "source": "NHKニュース",
+        "published_at": "2026-12-04 19:21"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -269,8 +321,34 @@
     "summary": "・昨夜、和歌山市の路上で、男性の顔面を刃物で切りつけるなどした男が、和歌山北警察署に殺人未遂の疑いで逮捕されました。\n・逮捕されたのは、和歌山市園部のパート従業員、野上隼平容疑者３２歳です。\n・一方は、大量に出血している」と１１０番通報があり、駆け付けた警察官が、男性と野上容疑者の２人が路上で倒れているのを見つけ、警察が今朝、野上容疑者を殺人未遂の疑いで逮捕しました。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 42,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "路上で顔面を包丁で切りつける 殺人未遂容疑で逮捕 和歌山市園部 (テレビ和歌山)",
+        "url": "https://news.yahoo.co.jp/articles/fc69cb71c032b24524c1404eddf3aa7631144e15/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 18:59"
+      },
+      {
+        "title": "殺人未遂容疑で逮捕",
+        "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89136",
+        "source": "テレビ和歌山",
+        "published_at": "2026-12-04 17:46"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "和歌山 串本町で工芸作品の展示即売会",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261204de86398",
+    "source": "NHKニュース",
+    "published_at": "2026-12-04 18:57",
+    "summary": "・和歌山 串本町で工芸作品の展示即売会。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [],
-    "importance_score": 12,
+    "importance_score": 8,
     "is_featured": false
   },
   {
@@ -282,9 +360,22 @@
     "summary": "・高野山付近で列車と衝突したのは「クマ」です。\n・4日朝に南海電鉄の職員が撮影しました。\n・クマと衝突して一部の区間で運転が見合わせとなっていた南海電鉄の高野線。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 12,
-    "is_featured": false
+    "importance_score": 42,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "“クマの群れ”で17時間運休 高野山付近の南海電鉄",
+        "url": "https://news.tv-asahi.co.jp/news_society/articles/000552794.html",
+        "source": "テレ朝NEWS",
+        "published_at": "2026-12-04 18:29"
+      },
+      {
+        "title": "“クマの群れ”で17時間運休 高野山付近の南海電鉄",
+        "url": "https://www.khb-tv.co.jp/news/17107431",
+        "source": "khb東日本放送",
+        "published_at": "2026-12-04 18:29"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -295,6 +386,8 @@
     "summary": "・NewＡＩ時代のサイバーセキュリティ対策セミナー 和歌山市で開催／和歌山和歌山放送ニュース12/04 18:3212/4(金) 18:32 配信和歌山放送ニュース続きを読む（外部サイト）出典元: 和歌山放送ニュース。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ＡＩ時代のサイバーセキュリティ対策セミナー 和歌山市で開催／和歌山",
@@ -302,9 +395,7 @@
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-12-04 18:32"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -315,8 +406,21 @@
     "summary": "・埼玉県が開設したイノベーション創出拠点「渋沢MIX（ミックス）」（さいたま市大宮区吉敷町4）で11月24日、トークイベント「飯能の五十嵐酒造と、狭山の地酒『里平』に学ぶ、異業種共創と地域基点イノベーション」が開かれる。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "気象支援資料 ( 和歌山県 古座川町 )",
+    "url": "https://www.data.jma.go.jp/yoho/data/jishin/met/kishoushien_Wakayama_Kozagawa-cho.html?",
+    "source": "気象庁",
+    "published_at": "2026-12-04 18:28",
+    "summary": "・最新の気象警報・注意報の発表状況もご確認ください。\n・この資料は、１日３回（５時頃、１１時頃、１７時頃）作成しています。\n・災害の被災地に対し、市町村毎の気象予測資料を提供するページです。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 12,
     "is_featured": false
   },
   {
@@ -328,9 +432,9 @@
     "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2026年12月の和歌山県の雨雲レーダーを見る。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -341,6 +445,8 @@
     "summary": "・3日夕方、和歌山県の南海電鉄高野線で、電車がクマと衝突しました。\n・南海電鉄によると、3日午後6時半ごろ、高野町の高野線・紀伊細川駅と紀伊神谷駅の間で普通電車がクマと衝突しました。\n・南海電鉄は猟師などとともに点検を行ったため、一時運転を見合わせましたが安全が確認されたため、いまは運転を再開しています。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 114,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山・高野町で緊急銃猟　南海高野線の電車と衝突したツキノワグマ　県内2例目",
@@ -371,10 +477,20 @@
         "url": "https://www.asahi.com/articles/ASVD34WG6VD3PLZB00YM.html",
         "source": "朝日新聞",
         "published_at": "2026-12-04 00:05"
+      },
+      {
+        "title": "和歌山でクマと電車が衝突 乗客らにけがなし 周辺には複数の子グマの姿も 南海高野線は一時運転見合わせ",
+        "url": "https://www.ktv.jp/news/articles/?id=31438",
+        "source": "ktv.jp",
+        "published_at": "2026-12-04 17:44"
+      },
+      {
+        "title": "和歌山・高野町で緊急銃猟 南海高野線の電車と衝突したツキノワグマ 県内2例目 (産経新聞)",
+        "url": "https://news.yahoo.co.jp/articles/c564c2804254faea43cac06a0e5f4037d3c579ac/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:06"
       }
-    ],
-    "importance_score": 84,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -385,9 +501,16 @@
     "summary": "・和歌山県岩出市出身で、元体操女子日本代表の田中理恵さん（３９）が３日、岩出署の一日署長を委嘱され、市内で交通安全の啓発活動に取り組んだ。\n・【写真】 制服姿で買い物客に啓発グッズを手渡す田中理恵さん。\n・忘年会など飲酒の機会が増えることに触れ、田中さんは「お酒の場を楽しみながらも、みんなが安心・安全に過ごせるような環境づくりを意識してほしい」と呼びかけた。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 21,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "元体操女子日本代表の田中理恵さん、出身地の和歌山で一日署長…忘年会シーズンに「安心・安全に過ごせる環境づくりを」",
+        "url": "https://www.yomiuri.co.jp/local/kansai/news/20261204-GYO1T00113/",
+        "source": "読売新聞",
+        "published_at": "2026-12-04 17:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -398,8 +521,34 @@
     "summary": "・透明な巨人。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
+    "url": "https://www.sanyonews.jp/article/2010127?kw=%E3%83%AB",
+    "source": "山陽新聞",
+    "published_at": "2026-12-04 16:52",
+    "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "向精神薬4万錠を多重受診で入手か 営利所持容疑で和歌山の男ら逮捕 [大阪府]",
+    "url": "https://www.asahi.com/articles/ASVD42696VD4PTIL00MM.html",
+    "source": "朝日新聞",
+    "published_at": "2026-12-04 16:45",
+    "summary": "・向精神薬4万錠を多重受診で入手か 営利所持容疑で和歌山の男ら逮捕 [大阪府]。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 8,
     "is_featured": false
   },
   {
@@ -411,6 +560,8 @@
     "summary": "・富有柿の最高級ブランド「夢」、和歌山県九度山町で選果始まる…「甘く育っている」 (読売新聞オンライン)。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 60,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "富有柿の最高級ブランド「夢」、和歌山県九度山町で選果始まる…「甘く育っている」（読売新聞オンライン）",
@@ -423,10 +574,20 @@
         "url": "https://www.yomiuri.co.jp/local/kansai/news/20261203-GYO1T00151/",
         "source": "読売新聞",
         "published_at": "2026-12-04 05:00"
+      },
+      {
+        "title": "富有柿の最高級ブランド「夢」、和歌山県九度山町で選果始まる…「甘く育っている」 (読売新聞オンライン)",
+        "url": "https://news.yahoo.co.jp/articles/f3ba20f0e8925f981369a74fab168e1b89e2db67/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:13"
+      },
+      {
+        "title": "富有柿の最高級ブランド「夢」、和歌山県九度山町で選果始まる…「甘く育っている」（読売新聞オンライン）",
+        "url": "https://news.yahoo.co.jp/articles/f3ba20f0e8925f981369a74fab168e1b89e2db67",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 11:15"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -437,6 +598,8 @@
     "summary": "・白い砂浜と青い海が広がる和歌山県白浜町の白良浜。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "白浜の絶景と紀州の味覚を満喫 白良荘グランドホテルと湯浅醤油が生み出す特別会席",
@@ -444,9 +607,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-04 15:55"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -457,9 +618,9 @@
     "summary": "・「年末年始無災害運動」（１２月１日～来年１月１５日）に合わせ、和歌山労働局（中山始局長）は２日、局長はじめ職員が和歌山市冬野の紀北支援学校中校舎棟の建築工事現場を訪れ、安全対策の現状を視察する「安全パトロール」を実施した。\n・同局によると、県内の労働災害発生件数は減少傾向にあるものの死者は昨年が３人、ことしは２人で、うち１人は建設業で発生している。\n・中山局長は作業員らに「年末年始にかけて慌ただしくなり、非定常作業も増える。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -470,9 +631,9 @@
     "summary": "・生命保険文化センター（小原広之代表理事）主催の「第６４回中学生作文コンクール」で、和歌山県内から県立桐蔭中学校３年の川本真緒さん（１５）が都道府県別賞１等に入賞し、伝達表彰式が３日、同校の校長室で行われた。\n・同コンクールは文部科学省、金融庁などが後援し、「わたしたちのくらしと生命保険」をテーマに全国の中学生から作文を募集。\n・表彰式では、生命保険協会県協会の野田圭一事務局長が川本さんに賞状と記念品を手渡し、深野泰宏校長が同席した。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -483,9 +644,9 @@
     "summary": "・和歌山県議会定例会の会期中、玄関口の県庁北別館２階ロビーでは、県庁華道部（中松凜部長）による四季折々の生け花が議員や来庁者を出迎えている。\n・見る人の心を和ませる同部の活動は３１年を超え、県議会の堀龍雄議長は２日、同部に感謝状を贈った。\n・感謝状贈呈式は議長応接室で行われ、中松部長（３１）や西さんら活動の中心となっている部員４人が出席し、西川さんも同席。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -496,9 +657,9 @@
     "summary": "・地上からのレーザーによる観測で正確な海図の作成を支えてきた国内唯一の「下里水路観測所」（和歌山県那智勝浦町）が１２月末、業務を終了する。\n・ＧＰＳをはじめとする衛星測位システムの技術進歩に伴い、来年３月に閉所し、７３年の歴史に幕を下ろす。\n・同観測所は１９５４年、船舶の位置を知るための天体観測や磁気コンパスの誤差を把握するための地磁気観測を実施する目的で新設され、第５管区海上保安本部が所管する。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -509,9 +670,9 @@
     "summary": "・若手支援で好循環を　新庄第二小の教科担任制、和歌山県田辺市。\n・新庄第二小／現場の模索続く／「教科担任制」導入１年。\n・小学校で専科教員が教科ごとに授業を受け持つ「教科担任制」の導入が進んでいる。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -522,9 +683,9 @@
     "summary": "・スマホで本借りられます／田辺市立図書館／デジタル券導入。\n・空港や飛行機の魅力満喫　和歌山県白浜で「空の日フェス」。\n・和歌山県や市町村などでつくる熊野白浜リゾート空港地域振興委員会は３日、白浜町の南紀白浜空港で「飛行機乗り方教室」を開いた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 23,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -535,8 +696,34 @@
     "summary": "・潮岬灯台から夕日を／串本 観光客ら堪能。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 8,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "熊野古道 歩く前に寄って／田辺 エンプラスで企画展",
+    "url": "https://www.agara.co.jp/article/721953",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-04 14:30",
+    "summary": "・「平面から立体へ」／現代絵画コレクション展／開館３０周年記念／５日から田辺市立美術館。\n・自宅に放火した疑い／田辺署、男を逮捕。\n・広がる小学校教科担任制　進化に向け研修会、和歌山・田辺。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 23,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
+    "title": "智弁和歌山が5年ぶりの夏甲子園優勝！今年の和歌山は好投手ひしめく大激戦に【26年高校野球プレーバック】｜記事一覧",
+    "url": "https://www.hb-nippon.com/articles/19465",
+    "source": "高校野球ドットコム",
+    "published_at": "2026-12-04 12:01",
+    "summary": "・和歌山県代表の智弁和歌山が、5年ぶり4回目の夏甲子園優勝を果たした。\n・夏は2年ぶりに和歌山を制し、甲子園に挑むと、社（兵庫）、敦賀気比（福井）、仙台育英（宮城）、横浜（神奈川）を破り、健大高崎（群馬）との決勝では、接戦を制して4回目の優勝を果たした。\n・これは2017年以来、9年ぶりのことだった（2020年は開催中止も智弁和歌山が出場扱い）。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -548,9 +735,9 @@
     "summary": "・最も高い金沢市の1298円と最も安い和歌山市の583円では、715円の差があり、約2.2倍です（LIMO編集部の計算）。\n・2人で1皿ずつ頼むと、金沢市は2596円、東京都区部は1516円、和歌山市は1166円です。\n・金沢市と和歌山市では、2人分で1430円の差になります（LIMO編集部の計算）。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -561,9 +748,9 @@
     "summary": "・神奈川県伊勢原市の酒蔵「吉川醸造」で新酒の仕込みが始まった。\n・今年収穫した和歌山県産「南高梅」で仕込んだ梅酒「香る南高NOUVEAU（ヌーボー）」の販売が11月20日、全国の酒販店などで始まった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -574,9 +761,9 @@
     "summary": "・全国のラーメン店が和歌山・上富田に集結！「獅子林」創業50周年を記念した「マローネフェス2026」を12月5日・6日に開催。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -587,16 +774,22 @@
     "summary": "・和歌山県有田市のマスコットキャラクター「あり太くん」らキャラバン隊が2日、和歌山市の朝日新聞和歌山総局を訪れ、市の「認定みかん」をPRした。\n・職員は「そういった状況を乗り越えて認定されたミカンで、味が濃縮されている。\n・認定みかんは、産直市場「浜のうたせ」（有田市宮崎町）や農産物直売所「ありだっこ」（有田川町土生）などで購入できる。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 39,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「認定みかん」をPR、有田市のキャラバン隊が総局訪問 [和歌山県]",
         "url": "https://www.asahi.com/articles/ASVD33WBRVD3PXLB00LM.html",
         "source": "朝日新聞",
         "published_at": "2026-12-04 10:45"
+      },
+      {
+        "title": "「認定みかん」をPR、有田市のキャラバン隊が総局訪問 [和歌山県]",
+        "url": "https://www.asahi.com/articles/ASVD33WBRVD3PXLB00LM.html?iref=_area_area_list_n",
+        "source": "朝日新聞",
+        "published_at": "2026-12-04 10:45"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -607,29 +800,47 @@
     "summary": "・何か不思議なのですが、いま会社の存在意義や、これからのサステナビリティ（持続可能性）経営を考えている中で、ふと高野山のことが頭に浮かんだのです。\n・クリモトさんはサステナビリティをとても意識した取り組みをされていますが、今回、高野山のご住職と対談をされるとお聞きして、「1200年続く持続性とは何か」を教えていただきたく、菊本社長に無理をお願いしてお邪魔しました。\n・クリモトに入って30年ほど前から来るようになりましたが、高野山には個人的な縁もあります。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
     "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4WGZmVVdsdjB5b1BnaVVmYVBtYVZ6N3ZmYlhsWDZHdXgxM003ZXY1U1FKYlRVdXFrekFVTWxMSkl3VGlIZFVTWmdsUXhkeHhiT0dpdHRrUDZCV21PR1ZsYzNzcEhtYk96UmlRUTVhV1dFWGIxdG13?oc=5",
-    "source": "Excite エキサイト",
-    "published_at": "2026-12-04 10:15",
-    "summary": "・「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
+    "url": "https://www.agrinews.co.jp/news/prtimes/423297",
+    "source": "日本農業新聞",
+    "published_at": "2026-12-04 10:42",
+    "summary": "・審査の結果、「第6回全国みかん選手権」の最高金賞には和歌山県有田郡有田川町の大ちゃんの畑農園が出品した『夕焼け田口みかん』が輝きました。\n・d110263-191-8eb7f4cc32af895d7f3e915fbdd0cf88.pdf夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。\n・≪最高金賞≫　夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。",
     "summary_type": "auto",
     "category": "スポーツ",
     "related_articles": [
+      {
+        "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4WGZmVVdsdjB5b1BnaVVmYVBtYVZ6N3ZmYlhsWDZHdXgxM003ZXY1U1FKYlRVdXFrekFVTWxMSkl3VGlIZFVTWmdsUXhkeHhiT0dpdHRrUDZCV21PR1ZsYzNzcEhtYk96UmlRUTVhV1dFWGIxdG13?oc=5",
+        "source": "Excite エキサイト",
+        "published_at": "2026-12-04 10:15"
+      },
       {
         "title": "「第6回全国みかん選手権」最高金賞は和歌山県有田川町「夕焼け田口みかん」日本野菜ソムリエ協会",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95RWN4Q3lYQThPTmJqYTdfVTBMX2lFcXhBQzZoaDM2anAyM29wZk5qVnFfWG5lbjBxNTNHU0JmQkNwcnlXYlRaTFZjbmJqajlBS0ZEYmV1TkR3bC1Lazd6R0JFVTE?oc=5",
         "source": "JAcom 農業協同組合新聞",
         "published_at": "2026-12-04 00:00"
+      },
+      {
+        "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
+        "url": "https://www.excite.co.jp/news/article/Prtimes_2026-12-04-110263-191/",
+        "source": "Excite エキサイト",
+        "published_at": "2026-12-04 10:15"
+      },
+      {
+        "title": "「第6回全国みかん選手権」最高金賞は和歌山県有田川町「夕焼け田口みかん」日本野菜ソムリエ協会",
+        "url": "https://www.jacom.or.jp/articles/G4PuwdBAAVx-WLN131t2F",
+        "source": "JAcom 農業協同組合新聞",
+        "published_at": "2026-12-04 00:00"
       }
     ],
-    "importance_score": 18,
-    "is_featured": false
+    "importance_score": 69,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-04",
@@ -640,9 +851,9 @@
     "summary": "・このような幕末維新期に時代の先を読んだり考えたりする人物は紀州徳川家にも多数現れ、明治期になって政治や文化などの一線で活躍していく人物もいる。\n・今展では、これらの中から和歌山城に関わった人物にスポットをあて、偉業を紹介するとともに和歌山城での活躍について紹介する。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -653,9 +864,9 @@
     "summary": "・印南はまゆうＡ準優勝／日高郡秋季大会バレー。\n・印南はまゆう　県へ／小学生バレー日高予選。\n・第４７回和歌山県小学生バレーボール選手権大会が１１月２２日、上富田町などであり、男子の部で田辺市のキッズファイターズが優勝した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -666,9 +877,9 @@
     "summary": "・和歌山県が桜の木などを食い荒らす害虫に対し、対策本部を設置です。\n・2019年以降、被害は19の市と町に広がり、今年9月末時点で累計1万3000本を超える樹木が被害を受けていて、みなべ町では梅の木でも被害が確認されたということです。\n・和歌山県の宮﨑泉知事は、「和歌山の『肝』の農業のピンチであることをしっかり認識いただいて、県庁、みんなが対策していく」と述べました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -970,9 +1181,9 @@
     "summary": "・和歌山地方気象台が12月4日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山16℃、潮岬18℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -983,9 +1194,9 @@
     "summary": "・橋本市出身の作曲家、冷水乃栄流（ひやみずのえる）さん（29）＝埼玉県在住＝の曲を演奏する作品個展が11月、和歌山市西高松1の県立図書館メディア・アート・ホールで開かれた。\n・和歌山、橋本両市の出身や在住の楽器奏者らが8曲を演奏し、冷水さんは指揮やピアノ演奏をこなした。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -996,9 +1207,9 @@
     "summary": "・生命保険協会県協会（和歌山市）は2日、由良町社会福祉協議会に福祉巡回車1台を寄贈し、県こども食堂応援ネットワークへ8万円を寄付した。\n・福祉巡回車の寄贈は1992年以降45台目、こども食堂支援の寄付は4年目となる。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -1009,8 +1220,8 @@
     "summary": "・映画「静かな友人」のジャパンプレミアに登壇した主演のトニー・レオンさん＝３日、都内　【時事通信フォト】。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

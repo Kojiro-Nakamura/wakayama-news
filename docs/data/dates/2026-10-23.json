@@ -762,6 +762,8 @@
     "summary": "・「GRAN 天空」で九度山町PRイベントを実施！",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「GRAN 天空」で九度山町PRイベントを実施！",
@@ -769,9 +771,7 @@
         "source": "南海電気鉄道株式会社",
         "published_at": "2026-10-23 15:27"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-23",

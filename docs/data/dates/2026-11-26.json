@@ -383,6 +383,8 @@
     "summary": "・和歌山・湯浅町 フッチー、カワハギ攻略！ キモは「フグ対策」／関西フィッシング。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 30,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山・湯浅町　フッチー、カワハギ攻略！　キモは「フグ対策」／関西フィッシング",
@@ -396,9 +398,7 @@
         "source": "サンスポ",
         "published_at": "2026-11-26 12:00"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-26",

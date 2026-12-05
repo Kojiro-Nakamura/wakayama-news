@@ -198,7 +198,7 @@
     "summary": "・和歌山県で震度2（18：10）。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 290,
+    "importance_score": 305,
     "is_featured": true,
     "related_articles": [
       {
@@ -314,6 +314,12 @@
         "url": "https://newsdig.tbs.co.jp/list/tbc/bousai/earthquake/detail?event=20261129181054",
         "source": "TBS NEWS DIG",
         "published_at": "2026-11-29 18:17"
+      },
+      {
+        "title": "和歌山県の地震情報",
+        "url": "https://newsdig.tbs.co.jp/list/bousai/earthquake/wakayama",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-11-29 17:00"
       }
     ]
   },
