@@ -8,21 +8,28 @@
     "summary": "・高野町によると、１２月３日午後６時３０分頃、高野町細川で、クマが出没しました。\n・■現場付近の施設・南海高野線■その他・高野町は、このクマは捕獲されたと公表した。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
-    "title": "JR和歌山駅近くに「亜米麻辣湯」 50種の具材から好みの一杯を（みんなの経済新聞ネットワーク）",
-    "url": "https://news.yahoo.co.jp/articles/c4b7b3badd00d891fa13ee772e68e072c575d74e",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-04 23:00",
-    "summary": "・麻辣湯（マーラータン）専門店「亜米（ヤミー）麻辣湯」美園町店（和歌山市美園町5、TEL 073-499-7866）がJR和歌山駅近くにオープンして、11月28日で2カ月がたった。\n・経営は韓国で約100店舗を展開する亜米麻辣湯の日本法人「三国」（大阪市）。\n・（和歌山経済新聞）【写真】約50種から具材や麺を選ぶ「亜米麻辣湯」の麻辣湯　同社は2025年9月に鶴橋店（大阪市）をオープン。",
+    "title": "約50種から具材や麺を選ぶ「亜米麻辣湯」の麻辣湯",
+    "url": "https://wakayama.keizai.biz/photoflash/8078/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-04 23:11",
+    "summary": "・麻辣湯（マーラータン）専門店「亜米（ヤミー）麻辣湯」美園町店（和歌山市美園町5、TEL 073-499-7866）がJR和歌山駅近くにオープンして、11月28日で2カ月がたった。\n・常時50種ほどの具材や麺が並ぶ「亜米麻辣湯」美園町店のショーケース。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
-    "importance_score": 9,
+    "related_articles": [
+      {
+        "title": "JR和歌山駅近くに「亜米麻辣湯」 50種の具材から好みの一杯を（みんなの経済新聞ネットワーク）",
+        "url": "https://news.yahoo.co.jp/articles/c4b7b3badd00d891fa13ee772e68e072c575d74e",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 23:00"
+      }
+    ],
+    "importance_score": 21,
     "is_featured": false
   },
   {
@@ -34,9 +41,9 @@
     "summary": "・最高気温は平年値より１.３度高い１５．７度と１１月下旬並みの最高気温だった。\n・４日の和歌山市は気温はまだ１２月の気温にならないが、JR和歌山駅も人通りが若干、少ない感じであった。\n・中央改札口周辺は外国人観光客が割と多いので、JR和歌山駅も高齢者の方は用心しているのかもしれない。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -347,9 +354,9 @@
     "summary": "・和歌山 串本町で工芸作品の展示即売会。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -419,9 +426,9 @@
     "summary": "・最新の気象警報・注意報の発表状況もご確認ください。\n・この資料は、１日３回（５時頃、１１時頃、１７時頃）作成しています。\n・災害の被災地に対し、市町村毎の気象予測資料を提供するページです。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -445,7 +452,7 @@
     "summary": "・3日夕方、和歌山県の南海電鉄高野線で、電車がクマと衝突しました。\n・南海電鉄によると、3日午後6時半ごろ、高野町の高野線・紀伊細川駅と紀伊神谷駅の間で普通電車がクマと衝突しました。\n・南海電鉄は猟師などとともに点検を行ったため、一時運転を見合わせましたが安全が確認されたため、いまは運転を再開しています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 114,
+    "importance_score": 144,
     "is_featured": true,
     "related_articles": [
       {
@@ -489,6 +496,18 @@
         "url": "https://news.yahoo.co.jp/articles/c564c2804254faea43cac06a0e5f4037d3c579ac/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-04 16:06"
+      },
+      {
+        "title": "電車とクマ衝突…周辺にも数頭 緊急銃猟で運転再開 乗客らにケガなし 和歌山",
+        "url": "https://article.auone.jp/b42776eb-5426-4f22-839f-781ea6c9ce10",
+        "source": "au Webポータル",
+        "published_at": "2026-12-04 15:07"
+      },
+      {
+        "title": "南海電鉄の電車がクマと衝突、周囲に複数のクマ 正午前に運転再開 [和歌山県]",
+        "url": "https://www.asahi.com/sp/articles/photo/AS20261204001421.html",
+        "source": "朝日新聞",
+        "published_at": "2026-12-04 00:05"
       }
     ]
   },
@@ -534,9 +553,16 @@
     "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 21,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
+        "url": "https://www.sanyonews.jp/article/2010127?rct=global_life_content&kw=%E3%83%88",
+        "source": "山陽新聞",
+        "published_at": "2026-12-04 16:39"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
@@ -547,9 +573,9 @@
     "summary": "・向精神薬4万錠を多重受診で入手か 営利所持容疑で和歌山の男ら逮捕 [大阪府]。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -709,9 +735,9 @@
     "summary": "・「平面から立体へ」／現代絵画コレクション展／開館３０周年記念／５日から田辺市立美術館。\n・自宅に放火した疑い／田辺署、男を逮捕。\n・広がる小学校教科担任制　進化に向け研修会、和歌山・田辺。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 23,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -722,9 +748,9 @@
     "summary": "・和歌山県代表の智弁和歌山が、5年ぶり4回目の夏甲子園優勝を果たした。\n・夏は2年ぶりに和歌山を制し、甲子園に挑むと、社（兵庫）、敦賀気比（福井）、仙台育英（宮城）、横浜（神奈川）を破り、健大高崎（群馬）との決勝では、接戦を制して4回目の優勝を果たした。\n・これは2017年以来、9年ぶりのことだった（2020年は開催中止も智弁和歌山が出場扱い）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -813,6 +839,8 @@
     "summary": "・審査の結果、「第6回全国みかん選手権」の最高金賞には和歌山県有田郡有田川町の大ちゃんの畑農園が出品した『夕焼け田口みかん』が輝きました。\n・d110263-191-8eb7f4cc32af895d7f3e915fbdd0cf88.pdf夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。\n・≪最高金賞≫　夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 69,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
@@ -838,9 +866,7 @@
         "source": "JAcom 農業協同組合新聞",
         "published_at": "2026-12-04 00:00"
       }
-    ],
-    "importance_score": 69,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-04",

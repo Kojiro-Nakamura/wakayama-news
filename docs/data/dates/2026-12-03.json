@@ -67,9 +67,9 @@
     "summary": "・和歌山市の給付金【2026年11月最新】3万円の給付は？就業者負担軽減支援金と物価高対策。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
@@ -159,6 +159,8 @@
     "summary": "・「津波防災の日」の５日、マグニチュード（Ｍ）９・１の南海トラフ巨大地震を想定した列車からの津波避難訓練が和歌山県広川町のＪＲ紀勢線で行われた。\n・訓練は町とＪＲ西日本が共催した。\n・運転士は津波の襲来を予測して踏切付近で列車を緊急停止させた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【写真・画像】和歌山で津波避難訓練 「逃げろ」列車から高台へ | | 全国のニュース",
@@ -166,9 +168,7 @@
         "source": "佐賀新聞",
         "published_at": "2026-12-03 06:19"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -182,6 +182,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-03",
+    "title": "和歌山県でインフルエンザ注意報基準値超え 1機関当たり12.16人、昨年より4週遅く（産経新聞）",
+    "url": "https://news.yahoo.co.jp/articles/db1379635053002b156e1cf8587573fe5075f65f",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-03 18:13",
+    "summary": "・和歌山県は3日、県内44医療機関からのインフルエンザ患者報告数が「注意報の基準値を超えた」と発表した。\n・11月23日～11月29日に1医療機関当たり12.16人に上り、注意報基準値の10.00人以上となった。\n・県によると、県内保健所管内別の患者報告数は、和歌山市が165人▽海南が40人▽岩出が57人▽橋本が53人▽湯浅が49人▽御坊が28人▽田辺が48人▽新宮が63人▽串本が32人－の計535人となっている。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 21,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
@@ -714,9 +727,9 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月02日)2026年12月02日。\n・高野山(和歌山県)のアメダスによる2026年12月02日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",

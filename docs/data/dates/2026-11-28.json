@@ -415,7 +415,7 @@
     "summary": "・紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答 (毎日新聞)。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 45,
+    "importance_score": 60,
     "is_featured": false,
     "related_articles": [
       {
@@ -434,6 +434,12 @@
         "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答",
         "url": "https://mainichi.jp/articles/20261127/k00/00m/310/391000c",
         "source": "毎日新聞",
+        "published_at": "2026-11-28 10:30"
+      },
+      {
+        "title": "紀州鉄道は「廃線考えていない」 運営会社社長が地元市に回答（毎日新聞）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWjh6THg2STl6VFNqTFFSLWJPZVpzdWVqR2tqb2JLN1pwMFV5ancyYk95V0RoUVpEd19HWTZMTlN4Q1g0dmZIeWRqc1NQYzVNWTEwVVdWQngtOVdyQ1M0QkU4N0ZEd2swR3I5X3JDREVWT01oUTNSV3psZ251UzQ?oc=5",
+        "source": "Yahoo!ニュース",
         "published_at": "2026-11-28 10:30"
       }
     ]
