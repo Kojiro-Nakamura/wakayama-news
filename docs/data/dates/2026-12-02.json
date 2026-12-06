@@ -191,6 +191,19 @@
   },
   {
     "article_date": "2026-12-02",
+    "title": "クジラから高齢者の町へ 町中にベンチ、自動運転も 和歌山・太地町",
+    "url": "https://www.sanyonews.jp/article/1987767",
+    "source": "山陽新聞",
+    "published_at": "2026-12-02 17:00",
+    "summary": "・狭い道を走る自動運転カート＝４月、和歌山県太地町。\n・江戸時代から古式捕鯨で栄えた和歌山県太地町。\n・捕鯨が衰退して高齢化が進む中、町は住民の生活の質向上につなげようと、移動に便利な自動運転カートを導入するなど外出支援に取り組んでいる。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-02",
     "title": "橋本市PRマルシェを開催します！ | 沿線価値向上プロジェクト - 選ばれる南海沿線を目指して -",
     "url": "https://www.nankai.co.jp/community/ensen/topics/%E6%A9%8B%E6%9C%AC%E5%B8%82pr%E3%83%9E%E3%83%AB%E3%82%B7%E3%82%A7%E3%82%92%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%EF%BC%81/",
     "source": "南海電気鉄道株式会社",
@@ -622,9 +635,16 @@
     "summary": "・和歌山県北山村で始まった特産の「ジャバラ」の収穫＝１０日午前。\n・全国で唯一の飛び地の村、和歌山県北山村で１０日、特産の「ジャバラ」の収穫が始まった。\n・収穫した実は、村が全額出資して設立した会社「じゃばらいず北山」の工場でジュースやジャムなどに加工される。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "和歌山の特産ジャバラ、収穫開始 かんきつ類、飛び地の北山村",
+        "url": "https://www.sanyonews.jp/article/2018377?kw=33",
+        "source": "山陽新聞",
+        "published_at": "2026-12-02 11:48"
+      }
+    ]
   },
   {
     "article_date": "2026-12-02",
