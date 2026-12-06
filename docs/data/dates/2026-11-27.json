@@ -321,6 +321,8 @@
     "summary": "・和歌山市、強みの繊維を「推し」に 関連業者支え、地域活性化目指す [和歌山県]。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 98,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山市、強みの繊維を「推し」に 関連業者支え、地域活性化目指す（朝日新聞）",
@@ -358,9 +360,7 @@
         "source": "朝日新聞",
         "published_at": "2026-11-27 10:45"
       }
-    ],
-    "importance_score": 98,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-11-27",

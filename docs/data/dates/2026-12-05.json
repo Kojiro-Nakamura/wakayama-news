@@ -8,9 +8,9 @@
     "summary": "・【楽待】和歌山県西牟婁郡 区分マンション | 収益物件数No.1不動産投資サイト。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -256,9 +256,9 @@
     "summary": "・これは、田辺商工会議所青年部などが毎年、開催しているもので、会場となった田辺スポーツパークには、３８の企業が出店。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -321,6 +321,8 @@
     "summary": "・「たなべ商工フェア２０２６」（田辺商工会議所青年部主催、紀伊民報など後援）が５日、和歌山県田辺市上の山１丁目の田辺スポーツパーク室内練習場と周辺駐車場を会場に始まった。\n・【交通安全功労者ら表彰　田辺署と白浜署、和歌山の記事】　昨年からスポーツパークで開催している。\n・向井義晃実行委員長（３５）は「新しい事業所から１００年以上続く会社まで、地元の魅力ある企業が集まっている。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 27,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "地元事業所の魅力体感 商工フェア 和歌山県田辺",
@@ -328,9 +330,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-05 14:30"
       }
-    ],
-    "importance_score": 27,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-05",
@@ -374,9 +374,9 @@
     "summary": "・米下院外交委員会などは４日、エヌビディアのジェンスン・フアン最高経営責任者（中央）に対する１日の非公開聴取での証言を公表した。\n・「海洋ごみ削減会議 in和歌山」が12月12日、「和歌の浦アートキューブ」（和歌山市和歌浦南3）で開催される。\n・麻辣湯（マーラータン）専門店「亜米（ヤミー）麻辣湯」美園町店（和歌山市美園町5、TEL 073-499-7866）がJR和歌山駅近くにオープンして、11月28日で2カ月がたった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -551,9 +551,9 @@
     "summary": "・開所された現地警戒所から巡回に出発する和歌山県警のパトカー＝１８日午後、和歌山県太地町。\n・和歌山県警は１８日、イルカなど小型鯨類の追い込み漁が同県太地町で９月１日に始まるのを前に、反捕鯨団体などの違法な活動を監視する現地警戒所の開所式を開いた。\n・現地警戒所は漁が行われる町の畠尻湾近くの高台に２０２０年に建設された。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
@@ -567,6 +567,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-05",
+    "title": "【和歌山】ギネス認定160万球輝く〜 LED最多数 世界記録樹立 けやきライトパレード",
+    "url": "https://www.nwn.jp/news/261205_keyaki_light_parade/",
+    "source": "ニュース和歌山",
+    "published_at": "2026-12-05 06:52",
+    "summary": "・和歌山の中心市街地を光で彩る「けやきライトパレード」が11月21日㊏、始まった。\n・また同時に、ギネスワールドレコーズ公式認定員による審査があり、「街路イルミネーションで使用されたＬＥＤライト球の最多数」でギネス世界記録を樹立。\n・（ニュース和歌山／2026年12月5日更新）。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-05",

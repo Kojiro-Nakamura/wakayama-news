@@ -8,9 +8,9 @@
     "summary": "・南紀白浜・円月島の目の前に絶景カフェが12月開業。\n・今回のプロジェクトは、国内外で熱狂的なファンを持つアパレルブランドを次々と仕掛けてきたトップクリエイター・石川涼氏とタッグを組み、和歌山県・南紀白浜で絶景を楽しめるドライブインカフェ＆フラグメントショップ、「SUNSET Drive-In」をオープンする挑戦です。\n・白浜はパンダ・温泉・白良浜を象徴に発展してきました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -571,6 +571,19 @@
   },
   {
     "article_date": "2026-12-04",
+    "title": "和歌山市の給付金【2026年11月最新】3万円の給付は？就業者負担軽減支援金と物価高対策",
+    "url": "https://www.ikuhaku.com/systems/syugyousha-futan-keigen-shienkin/wakayama/wakayama-shi/",
+    "source": "イクハク",
+    "published_at": "2026-12-04 17:00",
+    "summary": "・和歌山市の給付金【2026年11月最新】3万円の給付は？就業者負担軽減支援金と物価高対策。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-04",
     "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
     "url": "https://www.sanyonews.jp/article/2010127?kw=%E3%83%AB",
     "source": "山陽新聞",
@@ -767,9 +780,16 @@
     "summary": "・「平面から立体へ」／現代絵画コレクション展／開館３０周年記念／５日から田辺市立美術館。\n・自宅に放火した疑い／田辺署、男を逮捕。\n・広がる小学校教科担任制　進化に向け研修会、和歌山・田辺。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 23,
+    "importance_score": 38,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "熊野古道 歩く前に寄って／田辺 エンプラスで企画展",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yVU5NbGlybnFvdDFNaE41bnhSeUw3d0J2OU00Skprd1FDMUtaSFJXZzI3eWJVZUlWRlF5Rm9iM1Bsd2p0WmFXc05BdHpTRDA?oc=5",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-04 14:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-04",
