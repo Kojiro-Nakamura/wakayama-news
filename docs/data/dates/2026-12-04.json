@@ -347,7 +347,7 @@
     "summary": "・昨夜、和歌山市の路上で、男性の顔面を刃物で切りつけるなどした男が、和歌山北警察署に殺人未遂の疑いで逮捕されました。\n・逮捕されたのは、和歌山市園部のパート従業員、野上隼平容疑者３２歳です。\n・一方は、大量に出血している」と１１０番通報があり、駆け付けた警察官が、男性と野上容疑者の２人が路上で倒れているのを見つけ、警察が今朝、野上容疑者を殺人未遂の疑いで逮捕しました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 42,
+    "importance_score": 57,
     "is_featured": false,
     "related_articles": [
       {
@@ -361,6 +361,12 @@
         "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89136",
         "source": "テレビ和歌山",
         "published_at": "2026-12-04 17:46"
+      },
+      {
+        "title": "路上で顔面を包丁で切りつける 殺人未遂容疑で逮捕 和歌山市園部 (テレビ和歌山)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMnJabVZQcmJMb01ncVVvbXF4ZGhyeEppTnRaODhTOUJNNGJrZFAzNE5YT2F2b1pkV0dlc3U5NzA5b3hVLUxsdHlBcXJoXzJ4ODhWZHpnSF90SjUtMFQ4cEVBQmRGRlFCbndxWnNfNENILXdKVDdLRWliZjRIYU1ZOVpwZVJCOFNCNlJvZUlR?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 18:59"
       }
     ]
   },
@@ -386,8 +392,8 @@
     "summary": "・高野山付近で列車と衝突したのは「クマ」です。\n・4日朝に南海電鉄の職員が撮影しました。\n・クマと衝突して一部の区間で運転が見合わせとなっていた南海電鉄の高野線。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 57,
-    "is_featured": false,
+    "importance_score": 72,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "“クマの群れ”で17時間運休 高野山付近の南海電鉄",
@@ -404,6 +410,12 @@
       {
         "title": "“クマの群れ”で17時間運休 高野山付近の南海電鉄 – Quebee キュエビー",
         "url": "https://www.qab.co.jp/quebee/video/000552794/",
+        "source": "QAB 琉球朝日放送",
+        "published_at": "2026-12-04 18:29"
+      },
+      {
+        "title": "“クマの群れ”で17時間運休 高野山付近の南海電鉄 – Quebee キュエビー",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54WndpR3NKbG9ZNGlxM0VKN05qUFE0ckF3d094aHJHZV9WcmFNR3U1MWNHWGp1aTB4TVBsYmd6RW1nbTZsQVlSM19tY3ljaWdzYUJpTmJKNkI?oc=5",
         "source": "QAB 琉球朝日放送",
         "published_at": "2026-12-04 18:29"
       }
@@ -578,9 +590,9 @@
     "summary": "・和歌山市の給付金【2026年11月最新】3万円の給付は？就業者負担軽減支援金と物価高対策。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-04",
@@ -591,12 +603,18 @@
     "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
         "url": "https://www.sanyonews.jp/article/2010127?rct=global_life_content&kw=%E3%83%88",
+        "source": "山陽新聞",
+        "published_at": "2026-12-04 16:39"
+      },
+      {
+        "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQekJnMGxGTnZRWjRjemVWYnp3OS05OEpqc2k3anRsak05UVBteEJWRk5yMXhXTF93dnp0clJtX1hLQTVMYzNtQ3lzLVl4Mzk1NXB6SmRSXzVWcE5heUxneGJLNFlvamVQQ0IzcUY5Uktwb3RNa0toREdEcTZ0VjJuLUtGdw?oc=5",
         "source": "山陽新聞",
         "published_at": "2026-12-04 16:39"
       }
@@ -892,7 +910,7 @@
     "summary_type": "auto",
     "category": "スポーツ",
     "importance_score": 69,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",

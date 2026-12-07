@@ -440,9 +440,16 @@
     "summary": "・熊野古道を歩く外国人旅行者＝和歌山県田辺市。\n・世界文化遺産の熊野古道を歩く外国人旅行者が急増している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrNjJ4Vjl4cDl0M2oxQS1NNl9ncGlrUjJ1a3B0Nl9tdXlJV0VmQWxSNXZTc25hczYxMVFqRXVZZVZCbUdRUC1BV2JOYktMc3NTYkE?oc=5",
+        "source": "山陽新聞",
+        "published_at": "2026-12-01 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -1087,6 +1094,8 @@
     "summary": "・飲酒機会が増える年末に向け飲酒運転をなくそうと、和歌山県警の飲酒運転根絶大使を務める演歌歌手の天童よしみさんが出身地の和歌山県田辺市で、出演するCMでおなじみの「なめたらあかん」のフレーズを用いて、飲酒運転をしないよう呼び掛けた。\n・11月20日にJR紀伊田辺駅前の弁慶像周辺で行われた出陣式には、県警や県交通安全協会田辺支部などが参加した。\n・県警音楽隊の演奏とともに登場した天童さんは、「飲酒運転は大変危険な犯罪です。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「飲酒運転なめたらあかん」天童よしみさん、故郷・和歌山県田辺市で根絶呼び掛け 出陣式",
@@ -1094,9 +1103,7 @@
         "source": "産経ニュース",
         "published_at": "2026-12-01 08:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-01",
@@ -1224,8 +1231,15 @@
     "summary": "・「北山村は住みやすい街・駅なのか？」を調べるため、安全性、便利さ、豊かさ、将来性で住みやすさを点数化およびランキングにしました。\n・北山村は人口が382人と、都道府県内では37位（全30市区町村）で、都道府県内では小規模の自治体です。\n・奈良県と三重県の県境にあり、森林と北山川に囲まれた、和歌山県内の他市町村と接しない全国唯一の飛び地の村です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "北山村は和歌山県において15位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFdiTklwa2Z0dFpwbXJZTzlMTzJEeTBxVEVYRVhHZl83b09xWFRWOG0zcDZ4OXZza1dtbGJiRDd1Tk8xRDZfOVRNdmdZQ3k5Q01va0NxdnV5SkRCa1ROTnZqUkNTQWVfbXZldkVSMkZ3SDczVDVTNkQ4MWx3V3ZQNVZTT0JzekozYVZfMVUyenhER3F5bXRwVDZnOXhpZVQ2aXlleVBrZUxucGZ0ak1wSlI0MGJELS1mdUJ4SFVKZHIySDhPNHc?oc=5",
+        "source": "ダイヤモンド不動産研究所",
+        "published_at": "2026-12-01 00:00"
+      }
+    ]
   }
 ]

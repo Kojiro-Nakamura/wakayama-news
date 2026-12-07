@@ -499,7 +499,7 @@
     "summary": "・世界農業遺産に認定され、市制施行７０周年を迎えた有田市(ありだし)が、首都圏のメディアや消費者に有田市産の食材を広くＰＲする「首都圏食材フェア」を開催しています。\n・フェアは、１２月１０日まで開かれていて、期間中、首都圏のホテルのレストランや全国のふるさと産品が出展される見本市で、有田みかんや有田市近海の魚介類などが出品されます。\n・また、千葉市美浜区の幕張メッセで、今月（１１月）２２日と２３日に開催される「楽天超ふるさと納税祭」にも、有田市産の食材を使った商品が出展される予定です。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 44,
+    "importance_score": 59,
     "is_featured": false,
     "related_articles": [
       {
@@ -513,6 +513,12 @@
         "url": "https://news.yahoo.co.jp/articles/bbea2eafc990ec87c351d871855bda73584be012",
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-20 14:07"
+      },
+      {
+        "title": "和歌山県有田市が「首都圏食材フェア」イタリアン特別限定メニュー（WBS和歌山放送ニュース）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9feFFDbWx6QVpWVlJNLXFvQW9Lckd1RjZiMy1mUlFWaElFXzQ1RGp1SGliWnhCWTU1UzZUUlVKZGN4TFl4ZDNyM2ZXV3NYTm43TVl5ZXkwdlNEWjdYWS03XzR6MTdSRm54QnpuRzltM1VJdTFNNkp5bTZsVktwdHc?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-20 17:00"
       }
     ]
   },
@@ -598,6 +604,19 @@
         "published_at": "2026-11-20 10:48"
       }
     ]
+  },
+  {
+    "article_date": "2026-11-20",
+    "title": "日帰りや宿泊での宴会受付 白浜町のシーモア",
+    "url": "https://wakayamashimpo.co.jp/2026/11/20261121_140121.html",
+    "source": "わかやま新報",
+    "published_at": "2026-11-20 17:00",
+    "summary": "・和歌山県白浜町のホテル「SHIRAHAMA KEY TERRACE HOTEL SEAMORE」では、来年の２月１５日まで（除外日あり）、今が旬の海の幸や山の幸を取り入れた料理が味わえる、忘新年会の予約を受け付けています。\n・会席やビュッフェ、個室での宿泊プランなどから選べ、夫婦や家族、友人たちとの集まりなど、さまざまなシーンで利用できます。\n・【ホテルシーモア】白浜町１８２１▽℡０７３９・４３・１０００（会席、ビュッフェ）、℡０７３９・３３・９８１８（海ゆぅ庭）。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 14,
+    "is_featured": false
   },
   {
     "article_date": "2026-11-20",

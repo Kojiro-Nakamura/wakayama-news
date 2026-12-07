@@ -720,22 +720,28 @@
   {
     "article_date": "2026-12-03",
     "title": "〈関西の名所を訪ねて〉 和歌山・湯浅町（1）「伝建地区」",
-    "url": "https://www.seikyoonline.com/article/1E9E924730D9837ED9C4C9DAFFD7D395",
+    "url": "https://www.seikyoonline.com/article/4446976737E4C2524CA09CDE70F847CE",
     "source": "聖教新聞",
-    "published_at": "2026-12-03 05:06",
+    "published_at": "2026-12-03 05:08",
     "summary": "・和歌山県湯浅町は江戸時代、紀州藩有数の商工業都市として栄えた町です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 15,
-    "is_featured": false,
     "related_articles": [
+      {
+        "title": "〈関西の名所を訪ねて〉 和歌山・湯浅町（1）「伝建地区」",
+        "url": "https://www.seikyoonline.com/article/1E9E924730D9837ED9C4C9DAFFD7D395",
+        "source": "聖教新聞",
+        "published_at": "2026-12-03 05:06"
+      },
       {
         "title": "〈関西の名所を訪ねて〉 和歌山・湯浅町（1）「伝建地区」",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOHRGeHoxUVRsaXdxMDE5c0RZYmozMEZNUndRQlJYQS1lNndzOXVHYXlDcVYxc0VuSXhsbEhpU1ZoQWE2Z2tFUTkyV3NSb3FxQ1pZck91QXRDRHFMZFVSaFZWVk1JbzZnc0FyYjdqOFd4WG51emRrTQ?oc=5",
         "source": "聖教新聞",
         "published_at": "2026-12-03 05:06"
       }
-    ]
+    ],
+    "importance_score": 30,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-03",
