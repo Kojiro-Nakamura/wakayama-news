@@ -385,6 +385,8 @@
     "summary": "・動物の気持ちは？ 食への感謝育む 北山村でジビエ出前授業（朝日新聞）。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 45,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "動物の気持ちは？ 食への感謝育む 北山村でジビエ出前授業（朝日新聞）",
@@ -404,9 +406,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-21 10:45"
       }
-    ],
-    "importance_score": 45,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-21",

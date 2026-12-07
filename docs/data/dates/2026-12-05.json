@@ -145,7 +145,7 @@
     "summary": "・きのう（４日）午後８時前和歌山市内でミニバイクを運転していた少年と軽乗用車が衝突しミニバイクを運転していた少年が胸を強く打ってなくなりました。\n・現場は和歌山市鳴神の県道で別の方向から走ってきたミニバイクと軽乗用車がぶつかりました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 41,
+    "importance_score": 56,
     "is_featured": true,
     "related_articles": [
       {
@@ -157,6 +157,12 @@
       {
         "title": "軽乗用車と正面衝突 ミニバイクの10歳代男性が死亡 和歌山市 (テレビ和歌山)",
         "url": "https://news.yahoo.co.jp/articles/d7297a46475a72199280d6f6615902d948c994b8/images/001",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-05 18:29"
+      },
+      {
+        "title": "軽乗用車と正面衝突 ミニバイクの10歳代男性が死亡 和歌山市 (テレビ和歌山)",
+        "url": "https://news.yahoo.co.jp/articles/d7297a46475a72199280d6f6615902d948c994b8/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-05 18:29"
       }
@@ -554,6 +560,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-05",
+    "title": "和歌山県教育委員会、Microsoft Teamsの設定不備で約2万5,000人の個人情報漏洩の恐れ ライセンス変更で閲覧制限が解除",
+    "url": "https://rocket-boys.co.jp/security-measures-lab/wakayama-education-teams-license-misconfiguration-25000-20261202/",
+    "source": "合同会社ロケットボーイズ",
+    "published_at": "2026-12-05 08:00",
+    "summary": "・和歌山県教育委員会は、県立学校の児童生徒や教職員、県教育庁職員が利用するMicrosoft Teamsにおいて、ライセンス更新作業に伴う設定不備により、約2万5,000人の個人情報が本来閲覧を認められていない児童生徒から参照できる状態になっていたと発表しました。\n・管理委託事業者が2026年11月28日に実施したライセンスの付け替え作業で閲覧制限が解除され、12月1日に制限の再設定が反映されました。\n・和歌山県教育委員会でMicrosoft Teamsのライセンス更新に伴い閲覧制限が解除され、約2万5,000人の個人情報が漏洩した恐れ。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-05",

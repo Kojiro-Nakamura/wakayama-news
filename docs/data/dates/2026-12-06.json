@@ -8,9 +8,9 @@
     "summary": "・2026年10月の焼肉（外食）1人前の価格は、県庁所在市のなかで千葉市が1958円と最も高くなりました。\n・◆【画像】県庁所在市の焼肉1人前の価格、最も高い千葉市は1958円家族や友人と焼肉店に行くと、1人前の価格は人数分だけ積み重なります。\n・総務省統計局の「主要品目の都市別小売価格【2026年10月】」（2026年11月20日公開）では、東京都区部と県庁所在市の計47市について、品目「焼肉(外食)」の1人前の価格を示しています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -21,6 +21,8 @@
     "summary": "・熊野古道トレイルランニングレース 三重 熊野。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 71,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "熊野古道でトレイルランニング 約600人が名所を駆け抜ける 三重・熊野市",
@@ -39,10 +41,14 @@
         "url": "https://news.web.nhk/newsweb/na/nd-20261206de87211",
         "source": "NHKニュース",
         "published_at": "2026-12-06 17:29"
+      },
+      {
+        "title": "熊野古道でトレイルランニング 約600人が名所を駆け抜ける 三重・熊野市（2026年12月6日掲載）",
+        "url": "https://news.ntv.co.jp/n/ctv/category/society/ctc112cf5975924c36aa35b4bc42622a6b",
+        "source": "日テレNEWS NNN",
+        "published_at": "2026-12-06 19:09"
       }
-    ],
-    "importance_score": 56,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -53,6 +59,8 @@
     "summary": "・和歌山県和歌山市一棟マンション。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【楽待】和歌山県和歌山市 1棟アパート | 収益物件数No.1不動産投資サイト",
@@ -60,9 +68,7 @@
         "source": "rakumachi.jp",
         "published_at": "2026-12-06 13:45"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -73,9 +79,9 @@
     "summary": "・広島市の原爆ドームの世界遺産登録から３０年となるのを前に、平和記念公園内の被爆建物で６日、市主催の記念セレモニーが行われ、約１００人が参加した。\n・写真はキャンドルに明かりをともす観光客。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -208,22 +214,6 @@
     "related_articles": []
   },
   {
-    "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
-    "url": "https://www.fnn.jp/articles/-/1166159",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-06 18:28",
-    "related_articles": [
-      {
-        "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
-        "url": "https://news.yahoo.co.jp/articles/c260b110f7fba498fefd8088d34dd36233428b46?source=rss",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-06 18:28"
-      }
-    ],
-    "importance_score": 24,
-    "is_featured": false
-  },
-  {
     "article_date": "2026-12-06",
     "title": "【和歌山県】12/7の天気予報",
     "url": "https://www.fnn.jp/articles/-/1166045",
@@ -232,16 +222,22 @@
     "summary": "・和歌山地方気象台が12月6日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山20℃、潮岬21℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/6の天気予報",
         "url": "https://www.fnn.jp/articles/-/1165904",
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-06 05:10"
+      },
+      {
+        "title": "【和歌山県】12/7の天気予報",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Gdi1WR2FQWC0yZzlUMTl0aEZBZFN6N2xCTWlsNDBhaHE4d1RfTjh6RTM2aHRHcjJzOFotVERIUTNzU3ZOTjIzN1VYbWNUQQ?oc=5",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-06 19:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -252,9 +248,9 @@
     "summary": "・熊野古道でトレイルランニング 約600人が名所を駆け抜ける 三重・熊野市（2026年12月6日掲載）｜中京テレビNEWS NNN。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -265,9 +261,9 @@
     "summary": "・江戸初期の寛永３（１６２６）年、将軍徳川家光が後水尾天皇を二条城でもてなした「寛永行幸」から４００年となるのを記念し、京都市内で６日、特別装束姿の約４６０人が参加し行幸行列が再現された。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -290,6 +286,23 @@
     ]
   },
   {
+    "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
+    "url": "https://www.fnn.jp/articles/-/1166159",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-06 18:28",
+    "importance_score": 24,
+    "is_featured": false,
+    "summary": "・暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
+    "related_articles": [
+      {
+        "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
+        "url": "https://news.yahoo.co.jp/articles/c260b110f7fba498fefd8088d34dd36233428b46?source=rss",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-06 18:28"
+      }
+    ]
+  },
+  {
     "article_date": "2026-12-06",
     "title": "クリスマスを前に…サンタ姿の飼育員が水槽のガラスを大掃除 魚のそばを泳ぎながらガラスを磨く 家族連れは魚とサンタを一緒に撮影 和歌山・串本町",
     "url": "https://www.ktv.jp/news/articles/?id=31466",
@@ -298,6 +311,8 @@
     "summary": "・クリスマスを前に…サンタ姿の飼育員が水槽のガラスを大掃除 魚のそばを泳ぎながらガラスを磨く 家族連れは魚とサンタを一緒に撮影 和歌山・串本町。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "クリスマスを前に…サンタ姿の飼育員が大水槽のガラスを大掃除 魚のそばを泳ぎながらガラスを磨く 家族連れは魚とサンタを一緒に撮影 和歌山・串本町（関西テレビ）",
@@ -305,9 +320,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-06 17:59"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -357,9 +370,9 @@
     "summary": "・木葉神社で行われた「ねんねこ祭り」で頭におひつを載せた「ご飯持ち巫女」＝6日午前、和歌山県串本町｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
@@ -494,7 +507,7 @@
     "summary": "・6日午前11時16分ごろ、和歌山県で最大震度1を観測する地震がありました。\n・最大震度1を観測したのは、和歌山県の和歌山市です。\n・【各地の震度詳細】■震度1□和歌山県和歌山市気象庁の発表に基づき、地域ごとに震度情報をお伝えしています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 132,
+    "importance_score": 147,
     "is_featured": true,
     "related_articles": [
       {
@@ -543,6 +556,12 @@
         "title": "和歌山県で最大震度1の地震 和歌山県・和歌山市",
         "url": "https://news.livedoor.com/article/detail/32991302/",
         "source": "ライブドアニュース",
+        "published_at": "2026-12-06 11:18"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震　和歌山県・和歌山市",
+        "url": "https://topics.smt.docomo.ne.jp/article/tbs/nation/tbs-3137281",
+        "source": "ｄメニューニュース",
         "published_at": "2026-12-06 11:18"
       }
     ]
@@ -595,9 +614,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)07日11:10発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",

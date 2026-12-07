@@ -489,7 +489,7 @@
     "summary": "・3日夕方、和歌山県の南海電鉄高野線で、電車がクマと衝突しました。\n・南海電鉄によると、3日午後6時半ごろ、高野町の高野線・紀伊細川駅と紀伊神谷駅の間で普通電車がクマと衝突しました。\n・南海電鉄は猟師などとともに点検を行ったため、一時運転を見合わせましたが安全が確認されたため、いまは運転を再開しています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 144,
+    "importance_score": 159,
     "is_featured": true,
     "related_articles": [
       {
@@ -545,6 +545,12 @@
         "url": "https://www.asahi.com/sp/articles/photo/AS20261204001421.html",
         "source": "朝日新聞",
         "published_at": "2026-12-04 00:05"
+      },
+      {
+        "title": "和歌山・高野町で緊急銃猟 南海高野線の電車と衝突したツキノワグマ 県内2例目（産経新聞）",
+        "url": "https://news.yahoo.co.jp/articles/c564c2804254faea43cac06a0e5f4037d3c579ac",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-04 16:06"
       }
     ]
   },
