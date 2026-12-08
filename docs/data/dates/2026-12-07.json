@@ -8,9 +8,16 @@
     "summary": "・マーケットイベント「PARK（パーク）」が12月13日、紀の川市桃源郷運動公園（紀の川市桃山町最上）で開催される。\n・桃源郷運動公園での開催は初めて。\n・本町公園と比べ、桃源郷運動公園は広いので芝生広場の屋根付きベンチ中心にDJブースを設け、店を密集させて冬の屋外でも過ごしやすい空間にする。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
+    "importance_score": 24,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "紀の川市・桃源郷運動公園でマーケットイベント「パーク」 クリスマス企画も（みんなの経済新聞ネットワーク）",
+        "url": "https://news.yahoo.co.jp/articles/bf494a1987c7dc48fe9e659d0b8de2aabd1e03fa",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-07 23:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -21,9 +28,9 @@
     "summary": "・マーケットイベント「PARK（パーク）」が12月13日、紀の川市桃源郷運動公園（紀の川市桃山町最上）で開催される。\n・「海洋ごみ削減会議 in和歌山」が12月12日、「和歌の浦アートキューブ」（和歌山市和歌浦南3）で開催される。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -48,7 +55,7 @@
     "summary_type": "auto",
     "category": "地域・一般",
     "importance_score": 59,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "子育て世帯に支援金給付へ 物価高騰対策で和歌山県田辺市（紀伊民報）",
@@ -125,8 +132,8 @@
     "summary": "・人件費、３億円増へ　和歌山県田辺市議会が開会。\n・和歌山県田辺市議会１２月定例会の一般質問が４日、始まった。\n・初日は４議員が、地域産業の振興などについて市当局に聞いた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 47,
-    "is_featured": false,
+    "importance_score": 62,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "地域産業の振興策など聞く 和歌山県田辺市議会一般質問、初日",
@@ -138,6 +145,12 @@
         "title": "地域産業の振興策など聞く 和歌山県田辺市議会一般質問、初日",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZVWJYbHRLdHkzdzdhcE9MV3cybFlndGhfcFhuVmtfR1lrWXRDVlpWWVdaeXhZMjRhXzB2eV9wcVhWcldVUmR1a2h6dw?oc=5",
         "source": "47NEWS",
+        "published_at": "2026-12-07 14:30"
+      },
+      {
+        "title": "地域産業の振興策など聞く　和歌山県田辺市議会一般質問、初日",
+        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow722348",
+        "source": "ｄメニューニュース",
         "published_at": "2026-12-07 14:30"
       }
     ]
@@ -371,9 +384,9 @@
     "summary": "・和歌山地方気象台が12月7日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山22℃、潮岬23℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -436,9 +449,9 @@
     "summary": "・（12月7日）文学などを読むことで得た感動や発見を子供たちが自らの声で表現し伝える暗唱大会が、このほど和歌山市で開かれました。\n・和歌山市子ども暗唱大会は、小・中学生に、「読む」「話す」「聞く」といった基盤となる国語力やコミュニケーション能力などを養ってもらおうと、社会奉仕団体の和歌山城南ロータリークラブが毎年開いているもので、今回で１７回目となります。\n・大会は、小学生の部と中学生の部に分けて行われ、チームで発表する「群読」に合わせて５チームが、個人の部に合わせて３０人が出場して練習の成果を競いました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -482,9 +495,9 @@
     "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。\n・「津波防災の日」の５日、マグニチュード（Ｍ）９・１の南海トラフ巨大地震を想定した列車からの津波避難訓練が和歌山県広川町のＪＲ紀勢線で行われた。\n・地元の小学生ら約３５０人が運転士の誘導で列車を降り、消防団員が「逃げろ」と声をかける中、高台の神社に走って向かった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
@@ -541,6 +554,8 @@
     "summary": "・丸山千枚田やツエノ峰など熊野市紀和町一帯の山あいを走破する「熊野古道トレイルランニングレース」（実行委員会主催）が6日に開かれた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 51,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "雨の熊野古道、651人が駆ける 熊野市でトレイルランニングレース",
@@ -553,10 +568,14 @@
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53NHR3Y0tOOUw4M2pMRUZoUWRHVHlUcThBTm9lLWExdGFXTExRTFVRV0pUeVhFaVZJSVZ4cFgtT0YtUEgySTRnR1Vpdw?oc=5",
         "source": "47NEWS",
         "published_at": "2026-12-07 05:05"
+      },
+      {
+        "title": "雨の熊野古道、651人が駆ける 熊野市でトレイルランニングレース",
+        "url": "https://www.47news.jp/15342518.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-07 05:05"
       }
-    ],
-    "importance_score": 36,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -636,6 +655,19 @@
   },
   {
     "article_date": "2026-12-07",
+    "title": "そあいさん、ノーベル博物館に",
+    "url": "https://wakayama.keizai.biz/gpnews/1779682/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-07 12:54",
+    "summary": "・ノーベル賞授賞式に出席するためスウェーデンに滞在中のそあい憲三・東京理科大栄誉教授（右）は６日、ストックホルム市内のノーベル博物館を訪れた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-07",
     "title": "請求書の修正に2～3日が最短10分に、和歌山県田辺市が進める自治体DX",
     "url": "https://news.mynavi.jp/techplus/article/20261207-5502725/",
     "source": "マイナビニュース",
@@ -669,9 +701,9 @@
     "summary": "・和歌山県気象防災速報（竜巻注意）　第１号　　２０２６年１２月７日午後１１時１２分　気象庁発表　　和歌山県北部、南部は、竜巻などの激しい突風が発生しやすい気象状況になっています。\n・空の様子に注意してください。\n・【注意情報対象地域】　和歌山市、海南市、橋本市、有田市、御坊市、田辺市田辺、田辺市龍神、田辺市中辺路、田辺市大塔、田辺市本宮、新宮市、紀の川市、岩出市、紀美野町、３０３４１０１、３０３４１０２、九度山町、高野町、湯浅町、広川町、３０３６６０１、３０３６６０２、美浜町、日高町、由良町、印南町、みなべ町、３０３９２０１、３０３９２０２、３０３９２０３、白浜町、上富田町、すさみ町、那智勝浦町、太地町、古座川町、北山村、串本町　　この情報は１２月８日０時２０分まで有効です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 21,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-07",
