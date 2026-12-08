@@ -248,9 +248,16 @@
     "summary": "・熊野古道でトレイルランニング 約600人が名所を駆け抜ける 三重・熊野市（2026年12月6日掲載）｜中京テレビNEWS NNN。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "熊野古道でトレイルランニング 約600人が名所を駆け抜ける 三重・熊野市（2026年12月6日掲載）｜中京テレビNEWS NNN",
+        "url": "https://news.ntv.co.jp/n/ctv/category/society/ctc112cf5975924c36aa35b4bc42622a6b",
+        "source": "日テレNEWS NNN",
+        "published_at": "2026-12-06 19:09"
+      }
+    ]
   },
   {
     "article_date": "2026-12-06",
@@ -292,7 +299,7 @@
     "published_at": "2026-12-06 18:28",
     "importance_score": 24,
     "is_featured": false,
-    "summary": "・暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
+    "summary": "・暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける。",
     "related_articles": [
       {
         "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",

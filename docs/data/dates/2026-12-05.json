@@ -406,9 +406,16 @@
     "summary": "・カイロスロケット打ち上げ前に串本町の施設でイベントや展示。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 14,
+    "importance_score": 29,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "カイロスロケット打ち上げ前に串本町の施設でイベントや展示",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261205de86703",
+        "source": "NHKニュース",
+        "published_at": "2026-12-05 12:14"
+      }
+    ]
   },
   {
     "article_date": "2026-12-05",
@@ -570,9 +577,9 @@
     "summary": "・和歌山県教育委員会は、県立学校の児童生徒や教職員、県教育庁職員が利用するMicrosoft Teamsにおいて、ライセンス更新作業に伴う設定不備により、約2万5,000人の個人情報が本来閲覧を認められていない児童生徒から参照できる状態になっていたと発表しました。\n・管理委託事業者が2026年11月28日に実施したライセンスの付け替え作業で閲覧制限が解除され、12月1日に制限の再設定が反映されました。\n・和歌山県教育委員会でMicrosoft Teamsのライセンス更新に伴い閲覧制限が解除され、約2万5,000人の個人情報が漏洩した恐れ。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-05",
