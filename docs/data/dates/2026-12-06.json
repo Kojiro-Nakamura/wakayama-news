@@ -297,7 +297,7 @@
     "url": "https://www.fnn.jp/articles/-/1166159",
     "source": "FNNプライムオンライン",
     "published_at": "2026-12-06 18:28",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": false,
     "summary": "・暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける。",
     "related_articles": [
@@ -306,6 +306,12 @@
         "url": "https://news.yahoo.co.jp/articles/c260b110f7fba498fefd8088d34dd36233428b46?source=rss",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-06 18:28"
+      },
+      {
+        "title": "暗い中ヘッドライトつけ疾走…「熊野古道トレイルランニングレース」全国から約600人が参加し美しいコース駆け抜ける",
+        "url": "https://www.tokai-tv.com/tokainews/feature/article_20261206_49694",
+        "source": "東海テレビ放送",
+        "published_at": "2026-12-06 17:21"
       }
     ]
   },
@@ -351,8 +357,21 @@
     "summary": "・「梅収穫ワーケーション」の休憩中に農家の山本康雄さん（左）と談笑する山本幸司さんと妻の尚子さん＝和歌山県みなべ町。\n・梅の産地として知られる和歌山県みなべ町で２０２２年から始まった「梅収穫ワーケーション」。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-06",
+    "title": "クジラから高齢者の町へ 町中にベンチ、自動運転も 和歌山・太地町",
+    "url": "https://www.sanyonews.jp/article/1987767",
+    "source": "山陽新聞",
+    "published_at": "2026-12-06 17:00",
+    "summary": "・狭い道を走る自動運転カート＝４月、和歌山県太地町。\n・江戸時代から古式捕鯨で栄えた和歌山県太地町。\n・捕鯨が衰退して高齢化が進む中、町は住民の生活の質向上につなげようと、移動に便利な自動運転カートを導入するなど外出支援に取り組んでいる。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {
@@ -403,7 +422,7 @@
     "summary": "・和歌山県北部、南部は、竜巻などの激しい突風が発生しやすい気象状況になっています。\n・空の様子に注意してください。\n・和歌山市、海南市、橋本市、有田市、御坊市、田辺市田辺、田辺市龍神、田辺市中辺路、田辺市大塔、田辺市本宮、新宮市、紀の川市、岩出市、紀美野町、３０３４１０１、３０３４１０２、九度山町、高野町、湯浅町、広川町、３０３６６０１、３０３６６０２、美浜町、日高町、由良町、印南町、みなべ町、３０３９２０１、３０３９２０２、３０３９２０３、白浜町、上富田町、すさみ町、那智勝浦町、太地町、古座川町、北山村、串本町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 231,
+    "importance_score": 246,
     "is_featured": true,
     "related_articles": [
       {
@@ -489,6 +508,12 @@
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUk13UUVRUzI1Mm1rNXZyNm5VcHNES1RJRU8wUEkwMDExcThRZ0FRemFiMHFfTERDN1hRX0IyTHNsVEtzZ0F1X1NCLTRGRHR5SEk0S2l6U0daYmhsSVEwZTRRNjNFVGRWVUJJZEtaanlQcjJ2RWZMQk1hdE1TeWFGQTdBRTjSAYQBQVVfeXFMUFJNd1FFUVMyNTJtazV2cjZuVXBzREtUSUVPMFBJMDAxMXE4UWdBUXphYjBxX0xEQzdYUV9CMkxzbFRLc2dBdV9TQi00RkR0eUhJNEtpelNHWmJobElRMGU0UTYzRVRkVlVCSWRLWmp5UHIydkVmTEJNYXRNU3lhRkE3QUU4?oc=5",
         "source": "大分合同新聞",
         "published_at": "2026-12-06 09:22"
+      },
+      {
+        "title": "和歌山県気象防災速報（竜巻注意） 第６号＝気象庁発表",
+        "url": "https://www.kyoto-np.co.jp/articles/-/1839454",
+        "source": "京都新聞デジタル",
+        "published_at": "2026-12-06 12:57"
       }
     ]
   },
@@ -608,9 +633,16 @@
     "summary": "・和歌山 串本町でイルミネーション ロケットにちなんだものも",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 11,
+    "importance_score": 26,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "和歌山 串本町でイルミネーション ロケットにちなんだものも",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261205de86903",
+        "source": "NHKニュース",
+        "published_at": "2026-12-06 06:57"
+      }
+    ]
   },
   {
     "article_date": "2026-12-06",
