@@ -397,6 +397,8 @@
     "summary": "・三重県立熊野古道センター（尾鷲市）は来年1月9日の午前9時～正午、奈良県下北山村の池原ダムの見学ツアーを実施する。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "奈良・池原ダム 来月９日、見学ツアー…三重県立熊野古道センター：地域ニュース",
@@ -404,9 +406,7 @@
         "source": "読売新聞",
         "published_at": "2026-12-07 09:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-07",
@@ -587,6 +587,8 @@
     "summary": "・丸山千枚田やツエノ峰など熊野市紀和町一帯の山あいを走破する「熊野古道トレイルランニングレース」（実行委員会主催）が6日に開かれた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 51,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "雨の熊野古道、651人が駆ける 熊野市でトレイルランニングレース",
@@ -606,9 +608,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-07 05:05"
       }
-    ],
-    "importance_score": 51,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-07",

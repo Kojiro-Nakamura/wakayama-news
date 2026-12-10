@@ -2,11 +2,11 @@
   "dates": [
     {
       "article_date": "2026-12-10",
-      "count": 10
+      "count": 46
     },
     {
       "article_date": "2026-12-09",
-      "count": 40
+      "count": 48
     },
     {
       "article_date": "2026-12-08",
@@ -282,7 +282,7 @@
     },
     {
       "article_date": "2026-10-01",
-      "count": 12
+      "count": 13
     },
     {
       "article_date": "2026-09-30",
@@ -962,8 +962,8 @@
     }
   ],
   "stats": {
-    "total_articles": 5808,
+    "total_articles": 5872,
     "total_days": 240,
-    "last_updated": "2026-12-10T00:58:00.853363+09:00"
+    "last_updated": "2026-12-10T18:13:10.018351+09:00"
   }
 }

@@ -66,7 +66,7 @@
     "summary": "・和歌山県古座川水系古座川レベル５氾濫特別警報。\n・【警戒レベル５相当情報［洪水］】〔警戒レベル４相当から５相当に切替〕和歌山県古座川水系古座川では、氾濫しているおそれ。\n・【警戒レベル２】相瀬基準観測所（東牟婁郡古座川町）受け持ち区間　古座川の相瀬基準観測所（東牟婁郡古座川町）では、「避難判断水位」に到達しましたが、今後、水位は上昇しない見込みです。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 120,
+    "importance_score": 135,
     "is_featured": true,
     "related_articles": [
       {
@@ -109,6 +109,12 @@
         "title": "指定河川洪水予報＝和歌山県東牟婁振興局串本建設部 和歌山地方気象台 共同発表",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xcG1KOUNRRGJMYl9OV2VKZ2dzM1lrVklkMUxaaEltQi1oOVlLTUVlamFjQUVMajVOcFFMcDZUeVFXLXlucGFTM1VTR2lMdw?oc=5",
         "source": "静岡新聞DIGITAL",
+        "published_at": "2026-06-03 16:00"
+      },
+      {
+        "title": "指定河川洪水予報＝和歌山県東牟婁振興局串本建設部　和歌山地方気象台　共同発表",
+        "url": "https://www.oita-press.co.jp/1002000000/2026/06/03/NP2026060302000011",
+        "source": "大分合同新聞",
         "published_at": "2026-06-03 16:00"
       }
     ]
