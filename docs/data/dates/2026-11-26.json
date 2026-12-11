@@ -409,6 +409,8 @@
     "summary": "・グランプリに草分さん／みなべ町の「海―１」。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "グランプリに草分さん／みなべ町の「海―１」",
@@ -416,9 +418,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-11-26 14:30"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-26",

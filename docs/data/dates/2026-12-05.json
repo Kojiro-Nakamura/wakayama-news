@@ -178,7 +178,7 @@
     "summary_type": "auto",
     "category": "スポーツ",
     "importance_score": 41,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "全国高校ラグビー組み合わせ抽選会 高鍋は27日 近畿大学付属和歌山と対戦（MRT宮崎放送）",
@@ -452,8 +452,8 @@
     "summary": "・南海電鉄によりますと、12月3日午後6時半ごろ、南海電鉄高野線の紀伊神谷～紀伊細川間で、普通列車が走行中にクマ1頭と衝突しました。\n・高野町によりますと、列車にひかれたクマは午前8時50分ごろ、現場で緊急銃猟が行われたということです。\n・静かな集落を騒然とさせたクマと列車の事故…MBS上田芹莉アナウンサーが現場近くからお伝えします。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 39,
-    "is_featured": false,
+    "importance_score": 54,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【クマと列車衝突】全長1.4m・体重70kgのツキノワグマ　地元は驚き「珍しい」　線路上には他2頭　目撃情報は3年前の約5倍に【和歌山・高野町】",
@@ -465,6 +465,12 @@
         "title": "【クマと列車衝突】全長1.4m・体重70kgのツキノワグマ 地元は驚き「珍しい」 線路上には他2頭 目撃情報は3年前の約5倍に【和歌山・高野町】",
         "url": "https://news.yahoo.co.jp/articles/d994bee288bbf0dfe74e4edb1382e2a25a051a35",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-05 12:00"
+      },
+      {
+        "title": "【クマと列車衝突】全長1.4m・体重70kgのツキノワグマ 地元は驚き「珍しい」 線路上には他2頭 目撃情報は3年前の約5倍に【和歌山・高野町】 | MBSニュース | 関西の最新ニュースを分かりやすく。",
+        "url": "https://newsdig.tbs.co.jp/articles/mbs/3135553",
+        "source": "TBS NEWS DIG",
         "published_at": "2026-12-05 12:00"
       }
     ]

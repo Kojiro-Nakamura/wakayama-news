@@ -60,9 +60,9 @@
     "summary": "・半導体の国際業界団体ＳＥＭＩが主催する展示会「セミコン・ジャパン２０２６」が９日、東京ビッグサイトで開幕した。\n・人工知能（ＡＩ）が急速に普及する中、ＡＩの計算基盤を支える最先端半導体の製造技術が集結した　【時事通信社】。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -112,6 +112,8 @@
     "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
@@ -119,9 +121,7 @@
         "source": "山陽新聞",
         "published_at": "2026-12-09 12:02"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-09",
@@ -191,9 +191,9 @@
     "summary": "・原口社長は高校時代にラグビーをしていて、ポジションはスクラムの最前線を担う「プロップ」、岩田支社長も同じく経験者で攻撃を組んでトライを狙う「バックス」でした。\n・原口社長は「地域が元気でなければ私たち企業も元気になれない。\n・来年３月で創業１００周年を迎える大樹生命保険㈱。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -276,16 +276,23 @@
   },
   {
     "article_date": "2026-12-09",
-    "title": "地元ガイドが「友人」として飲食店を案内する訪日客向け「和歌山ローカルフードツアー」を造成",
-    "url": "http://www.excite.co.jp/news/article/Atpress_654933/",
-    "source": "Excite エキサイト",
-    "published_at": "2026-12-09 16:00",
-    "summary": "・地元ガイドが「友人」として飲食店を案内する訪日客向け「和歌山ローカルフードツアー」を造成。",
+    "title": "地元ガイドが「友人」として飲食店を案内する 訪日客向け「和歌山ローカルフードツアー」を造成",
+    "url": "https://news.nicovideo.jp/watch/nw20105652",
+    "source": "ニコニコニュース",
+    "published_at": "2026-12-09 16:03",
+    "summary": "・地元ガイドが「友人」として飲食店を案内する 訪日客向け「和歌山ローカルフードツアー」を造成。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 0,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "地元ガイドが「友人」として飲食店を案内する訪日客向け「和歌山ローカルフードツアー」を造成",
+        "url": "http://www.excite.co.jp/news/article/Atpress_654933/",
+        "source": "Excite エキサイト",
+        "published_at": "2026-12-09 16:00"
+      }
+    ],
+    "importance_score": 15,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-09",
@@ -296,9 +303,9 @@
     "summary": "・和歌山県更生保護女性連盟（坂田悦子会長）は８日、刑事施設で受刑中の人や更生保護施設で生活している人など、犯罪や非行に陥った人の立ち直りを支援しようと、県内の更生保護女性会員約１６００人が集めた「愛の物資」を県内９施設・団体に贈った。\n・贈呈式は和歌山市二番丁の和歌山保護観察所で行われ、和歌山刑務所や少年鑑別所、県立仙渓学園などの施設・団体にタオルや洗剤などの日用品、レトルトカレーやカップ麺などの食品など、多くの物資が贈られた。\n・坂田会長は「この事業を途切れさせることなく、つないでこられたことは、私たち更生保護女子連盟の会員の誇りであり、喜び。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -309,9 +316,9 @@
     "summary": "・和歌山市のイラスト作家Ｒｕｉさんが８作目の絵本『あなたならできるよ。\n・第１作から１０年の節目を迎え、生きづらさを抱える人の背中を押す作品に仕上がった。\n・Ｒｕｉさんは、いじめや不登校、引きこもりなどの経験を生かし、２０１５年に１作目『だいじょうぶだよ。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -322,9 +329,9 @@
     "summary": "・レスリングの「東京都知事杯全国中学選抜Ｕ１５選手権」が１１月２１、２２の両日に東京で行われ、和歌山県内から出場した和歌山レスリングクラブ所属の中学生３人が入賞を果たした。\n・小学１年から競技を続け、得意の「俵返し」などを磨いて臨んだ國本さんは「優勝できず悔しい気持ちもあるが、Ｕ１５日本代表選考会で優勝し、高校では全国や国スポを制して天皇杯に立ちたい」と前を向いた。\n・準決勝では山梨の選手に敗れたが、２年生ながら自身初となる全国大会の表彰台に立った。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 23,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -361,9 +368,9 @@
     "summary": "・12月8日、国土交通省より「一般国道42号すさみ串本道路」が令和9年8月に開通予定であること、そして、インターチェンジの名称が発表されました。\n・開通により地域間の移動が円滑になることで、地域振興、救急医療への対応、災害時の交通確保など、地域の活性化と安全・安心に大きく寄与するものと期待しております。\n・開通まで引き続き、国や関係機関と連携しながら準備を進めるとともに、開通後の地域の新たな発展につなげるため、観光や地域産業の振興、民間ロケット射場を中心とした宇宙産業の集積など、道路を生かしたまちづくりに、より一層取り組んでまいります。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 21,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -387,9 +394,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)10日18:05発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
@@ -679,9 +686,9 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月08日)2026年12月08日。\n・高野山(和歌山県)のアメダスによる2026年12月08日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-09",
