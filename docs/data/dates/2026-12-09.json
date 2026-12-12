@@ -250,6 +250,26 @@
   },
   {
     "article_date": "2026-12-09",
+    "title": "「すさみ串本道路」2027年8月開通予定/和歌山県（WBS和歌山放送ニュース）",
+    "url": "https://news.yahoo.co.jp/articles/9215c04a7c9bcf605b306d9442176f2dae2d226e",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-09 16:25",
+    "summary": "・紀伊半島一周高速道路の一部で、和歌山県南部に建設中の「すさみ串本道路」は「2027年8月に開通予定」と発表されました。\n・これらのことから、会議では、これまで2027年夏としていた開通予定を同年8月と明確にし、一日も早い供用をめざすことが確認されました。\n・これらについて、和歌山県の宮﨑泉(みやざき・いずみ)知事は「開通時期が明確に示されたことで、沿線地域の地域振興や防災などに関する取組を加速させるもので、観光シーズンの来訪客の増加にもつながると大変期待している」とするコメントを出しました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "「すさみ串本道路」は、２０２７年８月開通予定／和歌山",
+        "url": "https://news.wbs.co.jp/222331",
+        "source": "WBS和歌山放送ニュース",
+        "published_at": "2026-12-09 06:09"
+      }
+    ],
+    "importance_score": 33,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-09",
     "title": "アバローム 売却公募に4事業者",
     "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89166",
     "source": "テレビ和歌山",
@@ -283,6 +303,8 @@
     "summary": "・地元ガイドが「友人」として飲食店を案内する 訪日客向け「和歌山ローカルフードツアー」を造成。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "地元ガイドが「友人」として飲食店を案内する訪日客向け「和歌山ローカルフードツアー」を造成",
@@ -290,9 +312,7 @@
         "source": "Excite エキサイト",
         "published_at": "2026-12-09 16:00"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-09",
@@ -459,9 +479,16 @@
     "summary": "・串本海中公園センター水族館にクリスマス水槽、12月25日まで [和歌山県]。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 8,
+    "importance_score": 23,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "串本海中公園センター水族館にクリスマス水槽、12月25日まで（朝日新聞）",
+        "url": "https://news.yahoo.co.jp/articles/aa3d702611f756ce1a7127326d84b96cde95e4e2",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-09 10:45"
+      }
+    ]
   },
   {
     "article_date": "2026-12-09",
@@ -517,7 +544,7 @@
     "summary": "・土砂崩れとそれに伴う落石があり、周辺道路が通行止めとなった=和歌山市、田中祐也撮影（朝日新聞）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 33,
+    "importance_score": 48,
     "is_featured": true,
     "related_articles": [
       {
@@ -531,21 +558,14 @@
         "url": "https://www.asahi.com/articles/ASVD83HCMVD8PXLB00KM.html",
         "source": "朝日新聞",
         "published_at": "2026-12-09 06:00"
+      },
+      {
+        "title": "和歌山市で土砂崩れ、3世帯6人にレベル4の避難指示 [和歌山県]",
+        "url": "https://www.asahi.com/articles/photo/AS20261208003681.html?oai=ASVD83HCMVD8PXLB00KM&ref=yahoo_kijinaka",
+        "source": "朝日新聞",
+        "published_at": "2026-12-09 06:00"
       }
     ]
-  },
-  {
-    "article_date": "2026-12-09",
-    "title": "「すさみ串本道路」は、２０２７年８月開通予定／和歌山",
-    "url": "https://news.wbs.co.jp/222331",
-    "source": "WBS和歌山放送ニュース",
-    "published_at": "2026-12-09 06:09",
-    "summary": "・紀伊半島一周高速道路の一部で、建設中の「すさみ串本道路」は、「来年（２０２７年）８月に開通予定」と発表されました。\n・これは、きょう（８日）、和歌山市で開かれた国土交通省の第４回事業工程会議で明らかにされたものです。\n・これらのことから、会議では、これまで来年夏としていた開通予定を来年８月と明確にし、一日も早い供用をめざすことが確認されました。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 23,
-    "is_featured": false,
-    "related_articles": []
   },
   {
     "article_date": "2026-12-09",

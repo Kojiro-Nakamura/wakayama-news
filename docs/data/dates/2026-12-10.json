@@ -1,6 +1,26 @@
 [
   {
     "article_date": "2026-12-10",
+    "title": "和歌経記者の「推し記事2026」で紹介した5月11日の記事「『和歌山市子』が『地に足』着け再始動 全身イラストで魅力発信『一歩』前へ」の写真",
+    "url": "https://wakayama.keizai.biz/photoflash/8106/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-10 23:59",
+    "summary": "・和歌山経済新聞の2026年年間PV（ページビュー）ランキング1位は、5人組ダンスボーカルグループ「M！LK（ミルク）」のメンバーで和歌山市出身の塩崎太智（崎はたつさきが正式表記）さんが和歌山県観光大使に就任したことを伝える記事だった。\n・和歌山県在住のイラストレーター・矢吹つなさんが12月3日、和歌山弁のLINEスタンプ第3弾「楽しく使える!!和歌山弁のうさぎたち」を発売した。\n・和歌山市・本町公園で開催されたマーケットイベント「おやつの時間」会場。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "和歌経記者の「推し記事2026」で紹介した9月7日の記事「和歌山城公園で音楽フェス『ネクストヒーローズフェス』 若手が運営・出演」の写真",
+        "url": "https://wakayama.keizai.biz/photoflash/8094/",
+        "source": "和歌山経済新聞",
+        "published_at": "2026-12-10 23:24"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-10",
     "title": "「わかやまジビエフェスタ」に県内86施設参加 イノシシ・シカ肉料理を提供（みんなの経済新聞ネットワーク）",
     "url": "https://news.yahoo.co.jp/articles/eb893632bfc19ba6e0b72976043340efae9557a9",
     "source": "Yahoo!ニュース",
@@ -8,22 +28,9 @@
     "summary": "・「わかやまジビエフェスタ2026-2027」が12月1日、和歌山県内86の飲食店や宿泊施設で始まった。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-12-10",
-    "title": "和歌経記者の「推し記事2026」で紹介した9月7日の記事「和歌山城公園で音楽フェス『ネクストヒーローズフェス』 若手が運営・出演」の写真",
-    "url": "https://wakayama.keizai.biz/photoflash/8094/",
-    "source": "和歌山経済新聞",
-    "published_at": "2026-12-10 23:24",
-    "summary": "・和歌山県在住のイラストレーター・矢吹つなさんが12月3日、和歌山弁のLINEスタンプ第3弾「楽しく使える!!和歌山弁のうさぎたち」を発売した。\n・「わかやまジビエフェスタ2026-2027」が12月1日、和歌山県内86の飲食店や宿泊施設で始まった。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -34,8 +41,21 @@
     "summary": "・「わかやまジビエフェスタ2026-2027」が12月1日、和歌山県内86の飲食店や宿泊施設で始まった。\n・和歌山県在住のイラストレーター・矢吹つなさんが12月3日、和歌山弁のLINEスタンプ第3弾「楽しく使える!!和歌山弁のうさぎたち」を発売した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-10",
+    "title": "球心会イベントで議論",
+    "url": "https://wakayama.keizai.biz/gpnews/1779780/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-10 22:29",
+    "summary": "・野球振興を目的にソフトバンク球団会長の王貞治さん（左端）が中心となって設立した「球心会」のイベントが１０日、東京都内で行われ、球界が抱えるさまざまなテーマについて議論が交わされた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
     "is_featured": false
   },
   {
@@ -47,9 +67,9 @@
     "summary": "・山間部もスムーズ軽自動車タクシー 和歌山 九度山町などで運行。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -60,9 +80,9 @@
     "summary": "・最小種のペンギン「コガタペンギン」生まれる 和歌山 白浜町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -73,9 +93,9 @@
     "summary": "・和歌山地方気象台が12月10日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山18℃、潮岬19℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -86,8 +106,28 @@
     "summary": "・みなべ町の７０代男性、約１４００万円詐欺被害／和歌山和歌山放送ニュース12/10 19:2212/10(木) 19:22 配信和歌山放送ニュース続きを読む（外部サイト）出典元: 和歌山放送ニュース。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-10",
+    "title": "官公庁にボーナス",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89171",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-10 19:03",
+    "summary": "・官公庁にボーナス。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [
+      {
+        "title": "官公庁に冬のボーナス　県職員は１人平均91万円",
+        "url": "https://wakayamashimpo.co.jp/2026/12/20261210_140339.html",
+        "source": "わかやま新報",
+        "published_at": "2026-12-10 16:43"
+      }
+    ],
+    "importance_score": 15,
     "is_featured": false
   },
   {
@@ -458,8 +498,21 @@
     "summary": "・出初式は、火災や災害のない一年を願い、地域全体で防災意識を高めるための節目として行われています。\n・〇屋内式典：９時００分～　橋本市教育文化会館。\n・〇部隊行進：１０時２０分～　橋本市保健福祉センター東側道路。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-10",
+    "title": "日本初、民間ロケット”カイロス”宇宙へ！ | 南大阪・和歌山のおでかけ情報 Natts(ナッツ)",
+    "url": "https://www.nankai.co.jp/community/natts/event/0122_wakayama_rocket/",
+    "source": "南海電気鉄道株式会社",
+    "published_at": "2026-12-10 17:29",
+    "summary": "・電車の運行状況やリアルタイム走行位置・遅延情報などが取得できるほか、minapita会員証の表示や沿線のお出かけ情報のチェックもできる、南海電鉄アプリです。\n・和歌山県串本町と那智勝浦町にまたがる日本初の民間小型ロケット射場「スペースポート紀伊」から、カイロスロケット４号機が打ち上がります。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 15,
     "is_featured": false
   },
   {
@@ -490,19 +543,6 @@
   },
   {
     "article_date": "2026-12-10",
-    "title": "官公庁に冬のボーナス　県職員は１人平均91万円",
-    "url": "https://wakayamashimpo.co.jp/2026/12/20261210_140339.html",
-    "source": "わかやま新報",
-    "published_at": "2026-12-10 16:43",
-    "summary": "・官公庁で１０日、職員に冬のボーナスが支給された。\n・和歌山県の一般職の支給割合は前年より０・０２５カ月分増の平均２・３２５カ月分となり、１万５８３０人（平均年齢４２歳２カ月）に総額１４４億１３７７万７０００円（前年比４・８１％増）を支給。\n・和歌山市は一般職２８４２人（平均年齢４４歳８カ月）に総額２５億１７３５万円（前年比４・２５％増）を支給。",
-    "summary_type": "auto",
-    "category": "政治・行政",
-    "importance_score": 14,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-10",
     "title": "女子団体でＳＴＡ優勝 個人は田辺の男女２組、和歌山県中学新人ソフトテニス（紀伊民報）",
     "url": "https://news.yahoo.co.jp/articles/ed46db55d709539b13bcf5b8e7ed81003c3a2607",
     "source": "Yahoo!ニュース",
@@ -510,6 +550,8 @@
     "summary": "・第４２回和歌山県中学校ソフトテニス新人大会が１１月７、８日、和歌山市のつつじが丘テニスコートであり、女子団体でＳＴＡ（田辺市）が優勝した。\n・男子個人（ダブルス）では田辺クラブ（同）の中村琥太郎・隣凜太郎組、女子個人はＳＴＡの谷本あい・山中咲季組がそれぞれ優勝した。\n・男女の団体上位４チームと個人上位１６組は、１２月２７、２８日に滋賀県長浜市である近畿中学生ソフトテニス選抜インドア大会の出場権を得た。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 30,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "女子団体でＳＴＡ優勝／県中学新人ソフトテニス 個人は田辺の男女２組 （12/9 14:30）",
@@ -517,9 +559,7 @@
         "source": "紀伊民報",
         "published_at": "2026-12-10 00:57"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-10",
