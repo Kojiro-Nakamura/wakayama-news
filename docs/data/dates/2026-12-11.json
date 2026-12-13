@@ -8,16 +8,22 @@
     "summary": "・和歌山経済新聞の2026年年間PV（ページビュー）ランキング1位は、5人組ダンスボーカルグループ「M！LK（ミルク）」のメンバーで和歌山市出身の塩崎太智（崎はたつさきが正式表記）さんが和歌山県観光大使に就任したことを伝える記事だった。\n・和歌山競輪場近くにオープンした「マイルストーンコーヒー」店主の林栄子さん。\n・1. 塩崎太智さんが和歌山県観光大使に就任　地元の魅力を発信へ（8/27）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌経2026年PV1位は「M！LK」塩崎太智さん和歌山県観光大使就任",
         "url": "https://article.auone.jp/64faf92a-b916-4642-a0f2-60762bf7b29b",
         "source": "au Webポータル",
         "published_at": "2026-12-11 23:00"
+      },
+      {
+        "title": "和歌経2026年PV1位は「M！LK」塩崎太智さん和歌山県観光大使就任（みんなの経済新聞ネットワーク）",
+        "url": "https://news.yahoo.co.jp/articles/c9d21611c44ea89b2921a940892ad96660c80ad9",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 23:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -28,9 +34,9 @@
     "summary": "・和歌山経済新聞の2026年年間PV（ページビュー）ランキング1位は、5人組ダンスボーカルグループ「M！LK（ミルク）」のメンバーで和歌山市出身の塩崎太智（崎はたつさきが正式表記）さんが和歌山県観光大使に就任したことを伝える記事だった。\n・和歌山県在住のイラストレーター・矢吹つなさんが12月3日、和歌山弁のLINEスタンプ第3弾「楽しく使える!!和歌山弁のうさぎたち」を発売した。\n・「わかやまジビエフェスタ2026-2027」が12月1日、和歌山県内86の飲食店や宿泊施設で始まった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -41,9 +47,9 @@
     "summary": "・海南市の人形店で夏季限定のかき氷店「けずり氷 西岡」を営業する人形師の西岡伸浩さん。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -54,9 +60,9 @@
     "summary": "・深井ゆうや（我孫子市議）12/12高野山小で避難所運営訓練！夜間照明や仕切り設営を実践体験へ",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -219,7 +225,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 35,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "東洋ライスとNPO法人キャンパーが災害時連携で協定/和歌山市（WBS和歌山放送ニュース）",
@@ -394,6 +400,8 @@
     "summary": "・和歌山地方気象台が12月11日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山17℃、潮岬18℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/11の天気予報",
@@ -401,9 +409,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-11 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -505,9 +511,9 @@
     "summary": "・安全保障上重要な土地の取引規制を強化する改正重要土地等調査法が１１日の参院本会議で、与党や国民民主、公明、参政各党の賛成多数で可決、成立した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -544,9 +550,9 @@
     "summary": "・クリスマスを祝福するためのイベントで、観光客らは普段見られない「人と魚の水中での共演」を楽しんだ。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -622,9 +628,9 @@
     "summary": "・高野山金剛峯寺の藤田光寛法印が今月９日、亡くなりました。\n・高野山大圓院の住職、藤田法印は、今年２月に高野山金剛峯寺第５２７世の寺務検校執行法印に就任、今月９日に亡くなりました。\n・法印は、弘法大師の名代として重要な法会や儀式の導師を務める高野山内の最高位の役職で、新たな法印には高野山西門院住職の辻秀道大僧正が就任しました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -891,6 +897,8 @@
     "summary": "・南海トラフ地震の発生に備え、和歌山県は、ホームセンターを展開するコメリ（新潟市）の物流部門を担う子会社・北星産業（同市）と災害協定を結んだ。\n・災害時に国の救援物資などを中継輸送する「県広域物資輸送拠点」として、コメリ関西流通センター（橋本市あやの台）を利用できるように指定した。\n・令和6年1月に発生した能登半島地震では、国などからの支援物資が現地に届いても保管や整理を行う場所がなく、十分に物資を活用できなかったという問題があった。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "能登半島地震の教訓生かし物資輸送拠点を拡充 和歌山県、コメリ物流子会社と災害協定締結",
@@ -898,9 +906,7 @@
         "source": "産経ニュース",
         "published_at": "2026-12-11 09:00"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -911,9 +917,9 @@
     "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。\n・「津波防災の日」の５日、マグニチュード（Ｍ）９・１の南海トラフ巨大地震を想定した列車からの津波避難訓練が和歌山県広川町のＪＲ紀勢線で行われた。\n・地元の小学生ら約３５０人が運転士の誘導で列車を降り、消防団員が「逃げろ」と声をかける中、高台の神社に走って向かった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",

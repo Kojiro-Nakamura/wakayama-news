@@ -1,6 +1,46 @@
 [
   {
     "article_date": "2026-12-12",
+    "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
+    "url": "https://news.yahoo.co.jp/articles/fbddc425467a5ea8fd75cbec1a688515d5c95f86",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-12 23:26",
+    "summary": "・１２日午後、和歌山県かつらぎ町で、８０代女性が軽四貨物車にはねられて死亡する事故がありました。\n・建設中のマンションから落下　２７歳男性死亡　安全装置を装着せず　警察によりますと１２日午後５時ごろ、かつらぎ町の国道２４号で、近くに住む８０代女性が道路を南向きに横断していたところ、東から走ってきた軽四貨物車にはねられました。\n・女性は横断歩道を渡っていましたが、信号機はなかったということで、警察が当時の詳しい状況を調べています。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
+        "url": "https://www.asahi.co.jp/webnews/pages/abc_64129.html",
+        "source": "ABCテレビ",
+        "published_at": "2026-12-12 23:26"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-12",
+    "title": "熊野古道の保全活動で石垣を積み直す体験 三重 熊野",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90683",
+    "source": "NHKニュース",
+    "published_at": "2026-12-12 21:34",
+    "summary": "・熊野古道の保全活動で石垣を積み直す体験 三重 熊野。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "熊野古道の保全活動で石垣を積み直す体験 三重 熊野",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261212de90652",
+        "source": "NHKニュース",
+        "published_at": "2026-12-12 18:02"
+      }
+    ],
+    "importance_score": 26,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-12",
     "title": "あなた宛てに違法薬物が送られてきた？！県内の８０代の男性が特殊詐欺被害/和歌山県警",
     "url": "https://news.wbs.co.jp/222429",
     "source": "WBS和歌山放送ニュース",
@@ -8,9 +48,9 @@
     "summary": "・「あなた宛てに中国の上海から違法薬物が送られてきたので被害届を出しなさい」といううその情報にだまされた伊都郡内に住む８０代の男性が現金５０万円を騙し取られる特殊詐欺事件がありました。\n・警察によりますと被害者の男性は今月４日から１０までの間に郵政省や警視庁、検察官を騙るものからかかる電話に次々騙され、「現金５０万円を振り込めば逮捕されない」といいう言葉を信じＡＴＭから指定口座に現金を振り込んで騙し取られました。\n・警察ではこうした電話に応じないよう呼び掛けているほか、特殊詐欺被害防止のための相談電話ちょっと確認電話を設けていて、騙されて行動を起こす前に相談してほしいと呼びかけています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -21,8 +61,28 @@
     "summary": "・和歌山市は市民からの寄せられる問い合わせに対応するため、AI・人工知能を使って市民に回答する実証実験を今月（１２月）１４日から開始することになりました。\n・実証実験は和歌山市にある事業者と連携しAIを使って市民から寄せられる行政への問い合わせに回答するもので、該当するホームページを示すなどして利用者に情報を提供します。\n・市では来年（２０２７年）２月中旬ごろまで実証実験をして成果を判断することにしています。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-12",
+    "title": "和歌山唯一の屋外スケートリンクがオープン 来年３月７日まで営業",
+    "url": "https://www.asahi.co.jp/webnews/pages/abc_64127.html",
+    "source": "ABCテレビ",
+    "published_at": "2026-12-12 18:52",
+    "summary": "・和歌山県で唯一、青空の下で滑れる屋外型のスケートリンクが道の駅にオープンしました。\n・和歌山県で唯一の屋外アイススケート場「ＡＯＺＯＲＡ ＩＣＥ ＰＡＲＫ」は、和歌山市明王寺にある道の駅「四季の郷公園」にある池の上に作られました。\n・来場者「めっちゃ楽しい、いえーい」「スケートって見るだけで、やる機会中々無いので、（子どもに）和歌山市内でやらせてあげられるのがうれしいです」　このスケートリンクは来年３月７日まで営業されます。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "和歌山唯一の屋外スケートリンクがオープン 来年３月７日まで営業",
+        "url": "https://news.yahoo.co.jp/articles/ccec2c26539a03af1f70c5c7a87c57fbbd3bee82",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-12 18:04"
+      }
+    ],
+    "importance_score": 24,
     "is_featured": false
   },
   {
@@ -34,35 +94,9 @@
     "summary": "・明治安田Ｊ１リーグは１２日、各地で第１９節の３試合が行われ、町田はＣ大阪を２―１で破り、１０戦負けなしで勝ち点を３７に伸ばした。\n・写真はゴールを決める町田のデューク＝大阪・ヤンマーハナサカスタジアム　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-12-12",
-    "title": "和歌山唯一の屋外スケートリンクがオープン 来年３月７日まで営業",
-    "url": "https://news.yahoo.co.jp/articles/ccec2c26539a03af1f70c5c7a87c57fbbd3bee82",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-12 18:04",
-    "summary": "・和歌山県で唯一、青空の下で滑れる屋外型のスケートリンクが道の駅にオープンしました。\n・冬限定の露天風呂「仙人風呂」　川の水を引き入れ４２度前後に調整　和歌山・田辺市の川湯温泉　和歌山県で唯一の屋外アイススケート場「ＡＯＺＯＲＡ ＩＣＥ ＰＡＲＫ」は、和歌山市明王寺にある道の駅「四季の郷公園」にある池の上に作られました。\n・来場者「めっちゃ楽しい、いえーい」「スケートって見るだけで、やる機会中々無いので、（子どもに）和歌山市内でやらせてあげられるのがうれしいです」　このスケートリンクは来年３月７日まで営業されます。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 12,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-12-12",
-    "title": "熊野古道の保全活動で石垣を積み直す体験 三重 熊野",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261212de90652",
-    "source": "NHKニュース",
-    "published_at": "2026-12-12 18:02",
-    "summary": "・熊野古道の保全活動で石垣を積み直す体験 三重 熊野。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -73,8 +107,21 @@
     "summary": "・１２日、ゲームキャラクター「パックマン」と子どもたちが渋谷の街を清掃するイベントが開催された＝ＰＡＣ―ＭＡＮ（ＴＭ）Ｓｅｒｉｅｓ＆（Ｃ）Ｂａｎｄａｉ　Ｎａｍｃｏ　Ｅｎｔｅｒｔａｉｎｍｅｎｔ　Ｉｎｃ．　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-12",
+    "title": "かつらぎ町の国道２４号で死亡事故",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89179",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-12 16:46",
+    "summary": "・（１２月１３日）昨日夕方、かつらぎ町の国道２４号で、横断歩道を渡っていたお年寄りが軽ワゴン車にはねられ、死亡しました。\n・かつらぎ警察署によりますと、昨日午後５時ごろ、かつらぎ町妙寺の国道２４号で北から南に横断歩道を渡っていた町内に住む８０歳代の女性が岩出市方面に走ってきた軽ワゴン車にはねられました。\n・女性は、頭を強く打つなどして、和歌山市内の病院に搬送されましたが、病院で死亡が確認されました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -86,16 +133,22 @@
     "summary": "・年末年始を前に、和歌山県那智勝浦町では旅客船の安全点検が行われました。\n・熊野古道や那智の滝など毎年多くの観光客が訪れる那智勝浦町。\n・点検では職員らが管理についての聞き取りを行ったほか、通信機器の設置状況や救命胴衣の数などを確認しました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 42,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "旅客船の安全点検 救命胴衣の数や通信機器の設置状況を確認 和歌山・那智勝浦町 | 関西のニュース | ニュース",
         "url": "https://www.ktv.jp/news/articles/?id=31610",
         "source": "ktv.jp",
         "published_at": "2026-12-12 14:21"
+      },
+      {
+        "title": "旅客船の安全点検 救命胴衣の数や通信機器の設置状況を確認 和歌山・那智勝浦町",
+        "url": "https://www.fnn.jp/articles/-/1170239",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-12 14:21"
       }
-    ],
-    "importance_score": 27,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -106,6 +159,8 @@
     "summary": "・警察庁が主催する「大切な命を守る全国中学・高校生作文コンクール」で、警察庁長官官房審議官賞を受賞した和歌山市立西和中学2年の津村東吾さん（14）への表彰伝達式が、和歌山県警本部で行われた。\n・今年度は全国の中高生1万2861人から応募があり、津村さんを含め10人が同賞を受賞した。\n・伝達式では、県警の壱岐恭秀本部長が津村さんに表彰状を手渡した。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 27,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「大切な命を守る」作文コンクール、和歌山市立中2年生が受賞　県警本部で表彰伝達式",
@@ -113,9 +168,7 @@
         "source": "Infoseek",
         "published_at": "2026-12-12 14:00"
       }
-    ],
-    "importance_score": 27,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -126,9 +179,9 @@
     "summary": "・老若男女に愛される「ほねく」。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -139,9 +192,9 @@
     "summary": "・稲むらの火の“いなむー”（和歌山県広川町【公式】） (@inamuu_) on X。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -152,9 +205,9 @@
     "summary": "・成長の「持納め」熊野本宮大社で御竈木神事 [和歌山県]。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -165,9 +218,9 @@
     "summary": "・和歌山電鉄貴志川線で、クリスマスバージョン電車の運行が始まり、和歌山駅で出発式があった。\n・和歌山市立宮保育所年長の17人が駅長候補生「ろくたま」と共に出発を見送り、歌を披露した。\n・出発式で同社広報担当者は「（ろくたまが）『ぜひ乗りに来てくださいニャー』と言っている」と説明。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -178,9 +231,9 @@
     "summary": "・和歌山市内原の健康研究所鉄板ダイニングＢＥＮＫでは、県産食材をふんだんに使い、調味料から全て手作りにこだわった１人用の洋風おせちの予約を受け付けています。\n・おせちは伝統と洋風を組み合わせた内容で、胃もたれしない、同店ならではの味わいが楽しめます。\n・おせちは、１人用を作ってほしいとの声を受け、昨年から販売を始めました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -191,9 +244,9 @@
     "summary": "・もみほぐし、よもぎ蒸し やすみ処「mikari」。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -204,9 +257,9 @@
     "summary": "・「和歌山発の人工衛星」の開発・製造を目指して立ち上がった宇宙事業会社「WALL」（和歌山市）に、新たに2社の参画が決まった。\n・WALL以外でも宇宙機器の部品製造などに取り組む県内企業が続いており、小型ロケット「カイロス4号機」の打ち上げ（来年1月22日）を前に、宇宙産業参入が活発化している。\n・WALLは昨年10月、画像処理機器のノーリツプレシジョン（和歌山市）や化学薬品製造の三木理研工業（同）、人工衛星開発のアークエッジ・スペース（東京）など7社で設立。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -217,9 +270,9 @@
     "summary": "・うまくいけば１回１００円で生活必需品を入手できるお得感とワクワク感で人気＝１１月撮影、相模原市の「クレーン横丁　極　相模原小山店」　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -230,6 +283,8 @@
     "summary": "・目次を表示INDEX第1位：和歌山県（163.8円）第6位：奈良県（164.9円）第5位：埼玉県（164.8円）第4位：愛知県（164.7円）第3位：三重県（164.6円）第1位：和歌山県（163.8円）第1位：青森県（163.8円）。\n・ガソリン価格やガソリンスタンドのサービス情報などを共有するクチコミサイト「gogo.gs」では、都道府県ごとのガソリン（レギュラー／ハイオク）や軽油・灯油などの平均価格を公開しています。\n・今回はgogo.gsの協力のもと、レギュラーガソリンの価格が安い都道府県をランキング形式で紹介します。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「レギュラーガソリンが安い都道府県」ランキング！　1位は「青森県」と「和歌山県」の163.8円【2026年12月10日時点】（1/2） | ライフ ねとらぼリサーチ",
@@ -237,9 +292,7 @@
         "source": "ねとらぼ",
         "published_at": "2026-12-12 07:20"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -250,9 +303,9 @@
     "summary": "・【12月11日（金）】和歌山県議会では質疑及び一般質問３日目が開会し、午後３番目に登壇させてい...",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -263,9 +316,9 @@
     "summary": "・来春の第９９回選抜高校野球大会（日本高野連、毎日新聞社主催）の２１世紀枠で、全国９地区の候補校が１１日に発表され、県高野連推薦の那賀（岩出市）は選出されなかった。\n・【振り返る歓喜の瞬間】センバツの覇者たち　那賀は、今秋の近畿地区大会県２次予選で４強に進出した点に加え、学業と部活動を両立させ、特別支援学校生徒や保育所の園児との交流にも熱心な点などが評価されていた。\n・２１世紀枠は来年１月２９日の選考委員会で、全国９地区から東西の区別なく、出場する２校が選出される。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -276,9 +329,9 @@
     "summary": "・岩出市は、謎を解きながら市内の観光名所や中心市街地を巡り、ゴールを目指す周遊型イベント「いわで冬の冒険ミステリーツアー」を初めて企画、開催している。\n・岩出市内で休日や帰省時に遊んでもらえるようにと、市内外の人でも楽しめる「謎解き」企画に着目した。\n・目安の所要時間が２～３時間の「はじめての冒険コース」と、６～７時間の「本格冒険コース」があり、巡る場所や取り組むミッションの数が異なる。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -289,9 +342,9 @@
     "summary": "・世界文化遺産の熊野古道を歩く外国人旅行者が急増している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -302,9 +355,9 @@
     "summary": "・高野町の高野山大師教会本部で9日、年末恒例の「大般若転読会」が営まれた。\n・仏教の経典の中で最も長いとされる「大般若波羅蜜多経」を僧侶ら約25人が転読し、1年の厄を払い、2027年の平和を祈った。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -315,8 +368,21 @@
     "summary": "・衆院は１１日夜の本会議で、臨時国会の会期を２３日まで延長することを議決した＝国会内　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-12",
+    "title": "潮汐・海面水位のデータ 潮位表 串本（KUSHIMOTO）",
+    "url": "https://www.data.jma.go.jp/kaiyou///db/tide/suisan/suisan.php?stn=KS&ys=2026&ms=12&ds=12&ye=2026&me=12&de=26",
+    "source": "気象庁",
+    "published_at": "2026-12-12 01:50",
+    "summary": "・2026年の潮位表（毎時潮位、満潮・干潮の時刻と潮位）は、PDF版、テキストデータ版でもご利用いただけます。\n・潮位表ダウンロード（潮位表基準面上の値）　　PDF版（満潮・干潮のみ　約70KB）　　PDF版（毎時潮位含む　約300KB）　　テキストデータ版（50KB）。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   }
 ]

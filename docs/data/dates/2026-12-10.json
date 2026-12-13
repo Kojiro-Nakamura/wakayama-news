@@ -8,6 +8,8 @@
     "summary": "・和歌山経済新聞の2026年年間PV（ページビュー）ランキング1位は、5人組ダンスボーカルグループ「M！LK（ミルク）」のメンバーで和歌山市出身の塩崎太智（崎はたつさきが正式表記）さんが和歌山県観光大使に就任したことを伝える記事だった。\n・和歌山県在住のイラストレーター・矢吹つなさんが12月3日、和歌山弁のLINEスタンプ第3弾「楽しく使える!!和歌山弁のうさぎたち」を発売した。\n・和歌山市・本町公園で開催されたマーケットイベント「おやつの時間」会場。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌経記者の「推し記事2026」で紹介した9月7日の記事「和歌山城公園で音楽フェス『ネクストヒーローズフェス』 若手が運営・出演」の写真",
@@ -15,9 +17,7 @@
         "source": "和歌山経済新聞",
         "published_at": "2026-12-10 23:24"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-10",
@@ -54,9 +54,9 @@
     "summary": "・野球振興を目的にソフトバンク球団会長の王貞治さん（左端）が中心となって設立した「球心会」のイベントが１０日、東京都内で行われ、球界が抱えるさまざまなテーマについて議論が交わされた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-10",
@@ -119,6 +119,8 @@
     "summary": "・官公庁にボーナス。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "官公庁に冬のボーナス　県職員は１人平均91万円",
@@ -126,9 +128,7 @@
         "source": "わかやま新報",
         "published_at": "2026-12-10 16:43"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-10",
@@ -511,8 +511,21 @@
     "summary": "・電車の運行状況やリアルタイム走行位置・遅延情報などが取得できるほか、minapita会員証の表示や沿線のお出かけ情報のチェックもできる、南海電鉄アプリです。\n・和歌山県串本町と那智勝浦町にまたがる日本初の民間小型ロケット射場「スペースポート紀伊」から、カイロスロケット４号機が打ち上がります。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 15,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-10",
+    "title": "梅産地で収穫手助け、和歌山・みなべ町 交流通じて充足感も",
+    "url": "https://www.sanyonews.jp/article/1942327?rct=prime_special",
+    "source": "山陽新聞",
+    "published_at": "2026-12-10 17:00",
+    "summary": "・「梅収穫ワーケーション」の休憩中に農家の山本康雄さん（左）と談笑する山本幸司さんと妻の尚子さん＝和歌山県みなべ町。\n・梅の産地として知られる和歌山県みなべ町で２０２２年から始まった「梅収穫ワーケーション」。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 3,
     "is_featured": false
   },
   {

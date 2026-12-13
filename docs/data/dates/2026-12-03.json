@@ -73,9 +73,16 @@
     "summary": "・審査の結果、「第6回全国みかん選手権」の最高金賞には和歌山県有田郡有田川町の大ちゃんの畑農園が出品した『夕焼け田口みかん』が輝きました。\n・入賞：奇跡のみかん／Nファーム／和歌山県有田郡有田川町。\n・≪最高金賞≫　夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
+        "url": "https://www.agrinews.co.jp/news/prtimes/423297",
+        "source": "日本農業新聞",
+        "published_at": "2026-12-03 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -347,6 +354,8 @@
     "summary": "・みなべＵＭＥ―１／ポスターデザイン決まる／宇賀さん（神島高）の作品採用。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "みなべＵＭＥ―１／ポスターデザイン決まる／宇賀さん（神島高）の作品採用",
@@ -354,9 +363,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-03 14:30"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-03",
@@ -367,9 +374,9 @@
     "summary": "・特定外来生物「クビアカツヤカミキリ」は、近隣市町において、ウメ等の樹木を食い荒らして枯死させる被害が9月末に確認されました。\n・振興課　農林水産班〒649-2192和歌山県西牟婁郡上富田町朝来763番地電話番号：0739-34-2370　ファックス：0739-47-4005。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-03",
