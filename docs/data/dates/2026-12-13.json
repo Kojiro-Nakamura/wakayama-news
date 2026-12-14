@@ -8,9 +8,9 @@
     "summary": "・和歌山県警によると、１２月１３日午後３時３０分頃、広川町上津木で、クマが出没しました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-13",
@@ -21,6 +21,8 @@
     "summary": "・和歌山地方気象台が12月13日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山15℃、潮岬18℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/13の天気予報",
@@ -28,8 +30,19 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-13 05:10"
       }
-    ],
-    "importance_score": 24,
+    ]
+  },
+  {
+    "article_date": "2026-12-13",
+    "title": "秀次が生きていれば豊臣家は滅びなかったのに…NHK大河では描かれない､秀長亡き後の後継者が迎えた最期 (5ページ目)",
+    "url": "https://president.jp/articles/-/124305?page=5",
+    "source": "PRESIDENT Online（プレジデントオンライン）",
+    "published_at": "2026-12-13 18:00",
+    "summary": "・茶々でも寧々でもない…｢豊臣兄弟！｣には登場しなかった\"いつも一緒に入浴していた\"秀吉最愛の妻の名前。\n・そして第二の疑問は、「秀次は、秀吉の命によって高野山へ向かったのか？」だ。\n・文禄4（1595）年7月8日、秀次は高野山へ出奔した。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -62,7 +75,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 32,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "高野龍神ＳＬと高野山ＢＰなどが冬季通行規制へ／和歌山",
@@ -107,7 +120,7 @@
     "summary": "・12月13日17時14分、紀伊水道の深さ50キロメートルを震源とするマグニチュード2.7の地震があり、和歌山県湯浅町で最大震度1の地震が観測されました。\n・【画像】この地震の詳細情報はこちらこの地震による津波の心配はありません。\n・プーチン大統領「最大の敵」が語る、ロシアに戦争をやめさせる方法　現代的で民主的だった人物はなぜ「別人になった」のか。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 111,
+    "importance_score": 126,
     "is_featured": true,
     "related_articles": [
       {
@@ -151,6 +164,12 @@
         "url": "https://newsdig.tbs.co.jp/articles/-/3153889",
         "source": "TBS NEWS DIG",
         "published_at": "2026-12-13 17:16"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・湯浅町",
+        "url": "https://www.fnn.jp/articles/-/1170624",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-13 17:16"
       }
     ]
   },
@@ -163,12 +182,18 @@
     "summary": "・「紀州のドン・ファン」と呼ばれた資産家・野崎幸助氏の死をめぐって刑事裁判と民事裁判が起きた。\n・【写真をみる】「紀州のドン・ファン」と55歳下の妻■ただの「金持ちの好色家」だったのか　2018年5月、「紀州のドン・ファン」と呼ばれた和歌山県田辺市の資産家・野崎幸助氏(当時77)が自宅で覚醒剤中毒により急死し、55歳下の妻・須藤早貴氏(同22)が殺人と覚醒剤取締法違反の容疑で逮捕、起訴された。\n・取材を重ねると、報道では「金持ちの好色家」という印象しかなかった野崎氏の意外な素顔が浮かび上がり、死の真相もおぼろげながら見えてきた。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 27,
-    "is_featured": false,
+    "importance_score": 42,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "美女4000人に30億円を貢いだだけの男ではない…｢紀州のドン･ファン｣が全財産13億円を託した\"意外な相手\" (6ページ目)",
         "url": "https://president.jp/articles/-/124049?page=6",
+        "source": "PRESIDENT Online（プレジデントオンライン）",
+        "published_at": "2026-12-13 17:00"
+      },
+      {
+        "title": "美女4000人に30億円を貢いだだけの男ではない…｢紀州のドン･ファン｣が全財産13億円を託した\"意外な相手\"",
+        "url": "https://president.jp/articles/-/124049?page=1",
         "source": "PRESIDENT Online（プレジデントオンライン）",
         "published_at": "2026-12-13 17:00"
       }
@@ -308,9 +333,9 @@
     "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。\n・「津波防災の日」の５日、マグニチュード（Ｍ）９・１の南海トラフ巨大地震を想定した列車からの津波避難訓練が和歌山県広川町のＪＲ紀勢線で行われた。\n・地元の小学生ら約３５０人が運転士の誘導で列車を降り、消防団員が「逃げろ」と声をかける中、高台の神社に走って向かった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-13",
@@ -321,9 +346,9 @@
     "summary": "・（１２月１３日）昨日夕方、かつらぎ町の国道２４号で、横断歩道を渡っていたお年寄りが軽ワゴン車にはねられ、死亡しました。\n・かつらぎ警察署によりますと、昨日午後５時ごろ、かつらぎ町妙寺の国道２４号で北から南に横断歩道を渡っていた町内に住む８０歳代の女性が岩出市方面に走ってきた軽ワゴン車にはねられました。\n・女性は、頭を強く打つなどして、和歌山市内の病院に搬送されましたが、病院で死亡が確認されました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-13",
@@ -419,8 +444,8 @@
     "summary": "・和歌山県の落雷地点・雷予報をチェック！\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(過去)では、過去24時間にどれだけ雨が降ったかを気象レーダーやアメダス雨量計などから解析した結果を確認することができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

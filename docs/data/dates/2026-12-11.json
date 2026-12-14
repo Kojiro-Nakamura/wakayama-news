@@ -73,9 +73,9 @@
     "summary": "・岩出市の和カフェ「茶玄」で抹茶を点てる茶人の梅原宗直さん。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -86,9 +86,9 @@
     "summary": "・一棟貸しの宿泊施設「noroshi（ノロシ）」（有田市宮崎）が有田市矢櫃（やびつ）地区にオープンして3カ月がたった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -478,9 +478,9 @@
     "summary": "・和歌山 橋本の小学校で地層や断層の出前授業。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-11",
@@ -601,6 +601,8 @@
     "summary": "・和歌山県田辺市下万呂の会津小学校で１１月２５日、５年生８１人を対象にした、東京海上日動火災保険（本店・東京都）の防災授業があった。\n・【地域防災の知恵、母国へ　８カ国の行政官、和歌山県田辺市を視察の記事】　東京海上日動が全国の小学校高学年を対象に取り組んでいる授業。\n・紀南で過去に発生した「七夕水害」（２００９年）や「紀伊半島大水害」（１１年）についても説明し、水害から自分と大切な人を守れるように、通学路で危険な場所を把握し、ハザードマップを確認してどこに逃げるか家族で決めておくこと、家に非常用持ち出しバッグを用意することなどの大切さを訴えた。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 42,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市",
@@ -614,9 +616,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-11 14:30"
       }
-    ],
-    "importance_score": 42,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-11",
@@ -627,6 +627,8 @@
     "summary": "・あがらの日記㊳ 最後まで南紀らしく 土永択也（紀伊民報）。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 30,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "あがらの日記㊳ 最後まで紀南らしく 土永拓也",
@@ -640,9 +642,7 @@
         "source": "47NEWS",
         "published_at": "2026-12-11 14:30"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-11",

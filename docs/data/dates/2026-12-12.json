@@ -8,9 +8,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)14日09:30発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -42,7 +42,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 26,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "熊野古道の保全活動で石垣を積み直す体験 三重 熊野",
@@ -218,9 +218,9 @@
     "summary": "・和歌山市は１１日、解体工事が行われている市中央卸売市場の保守監視業務を受託する同市の会社「ジェイイーエス」の従業員が銅板など約２・４トンを盗み、うち約１トン（約２００万円相当）を売却していたことを明らかにした。\n・説明によると、市場職員らが５月、銅板などがなくなっていることに気づき、従業員に聞き取ったところ「１月２５日頃から持ち出していた」などと話したことで発覚した。\n・従業員は１１月２６日、窃盗罪で在宅起訴された。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -244,9 +244,16 @@
     "summary": "・和歌山電鉄貴志川線で、クリスマスバージョン電車の運行が始まり、和歌山駅で出発式があった。\n・和歌山市立宮保育所年長の17人が駅長候補生「ろくたま」と共に出発を見送り、歌を披露した。\n・出発式で同社広報担当者は「（ろくたまが）『ぜひ乗りに来てくださいニャー』と言っている」と説明。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 14,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 29,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "クリスマス電車「乗ってニャー」 「ろくたま」と出発式 和歌山（毎日新聞）",
+        "url": "https://news.yahoo.co.jp/articles/12625c88f7e4e8c234dd4c8ffb232851e7bb4faa",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-12 10:15"
+      }
+    ]
   },
   {
     "article_date": "2026-12-12",
