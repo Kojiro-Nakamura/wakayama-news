@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-12",
+    "title": "和歌山県の雨雲レーダー(実況) / リアルタイムの雨雲",
+    "url": "https://tenki.jp/radar/6/33/",
+    "source": "tenki.jp",
+    "published_at": "2026-12-12 23:46",
+    "summary": "・和歌山県の雨雲レーダー(実況)14日09:30発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-12",
     "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
     "url": "https://news.yahoo.co.jp/articles/fbddc425467a5ea8fd75cbec1a688515d5c95f86",
     "source": "Yahoo!ニュース",
@@ -8,6 +21,8 @@
     "summary": "・１２日午後、和歌山県かつらぎ町で、８０代女性が軽四貨物車にはねられて死亡する事故がありました。\n・建設中のマンションから落下　２７歳男性死亡　安全装置を装着せず　警察によりますと１２日午後５時ごろ、かつらぎ町の国道２４号で、近くに住む８０代女性が道路を南向きに横断していたところ、東から走ってきた軽四貨物車にはねられました。\n・女性は横断歩道を渡っていましたが、信号機はなかったということで、警察が当時の詳しい状況を調べています。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
@@ -15,9 +30,7 @@
         "source": "ABCテレビ",
         "published_at": "2026-12-12 23:26"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -28,6 +41,8 @@
     "summary": "・熊野古道の保全活動で石垣を積み直す体験 三重 熊野。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 26,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "熊野古道の保全活動で石垣を積み直す体験 三重 熊野",
@@ -35,9 +50,7 @@
         "source": "NHKニュース",
         "published_at": "2026-12-12 18:02"
       }
-    ],
-    "importance_score": 26,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -74,6 +87,8 @@
     "summary": "・和歌山県で唯一、青空の下で滑れる屋外型のスケートリンクが道の駅にオープンしました。\n・和歌山県で唯一の屋外アイススケート場「ＡＯＺＯＲＡ ＩＣＥ ＰＡＲＫ」は、和歌山市明王寺にある道の駅「四季の郷公園」にある池の上に作られました。\n・来場者「めっちゃ楽しい、いえーい」「スケートって見るだけで、やる機会中々無いので、（子どもに）和歌山市内でやらせてあげられるのがうれしいです」　このスケートリンクは来年３月７日まで営業されます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山唯一の屋外スケートリンクがオープン 来年３月７日まで営業",
@@ -81,9 +96,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-12 18:04"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-12",
@@ -120,9 +133,9 @@
     "summary": "・（１２月１３日）昨日夕方、かつらぎ町の国道２４号で、横断歩道を渡っていたお年寄りが軽ワゴン車にはねられ、死亡しました。\n・かつらぎ警察署によりますと、昨日午後５時ごろ、かつらぎ町妙寺の国道２４号で北から南に横断歩道を渡っていた町内に住む８０歳代の女性が岩出市方面に走ってきた軽ワゴン車にはねられました。\n・女性は、頭を強く打つなどして、和歌山市内の病院に搬送されましたが、病院で死亡が確認されました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-12",
@@ -195,6 +208,19 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-12",
+    "title": "市中央卸売市場の銅板盗み１トン売却、保守監視会社の従業員を在宅起訴 （読売新聞オンライン）",
+    "url": "https://news.yahoo.co.jp/articles/0dfc9617a7b60130f9ba355d877164aa21e96d5b",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-12 11:16",
+    "summary": "・和歌山市は１１日、解体工事が行われている市中央卸売市場の保守監視業務を受託する同市の会社「ジェイイーエス」の従業員が銅板など約２・４トンを盗み、うち約１トン（約２００万円相当）を売却していたことを明らかにした。\n・説明によると、市場職員らが５月、銅板などがなくなっていることに気づき、従業員に聞き取ったところ「１月２５日頃から持ち出していた」などと話したことで発覚した。\n・従業員は１１月２６日、窃盗罪で在宅起訴された。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-12",
@@ -381,8 +407,8 @@
     "summary": "・2026年の潮位表（毎時潮位、満潮・干潮の時刻と潮位）は、PDF版、テキストデータ版でもご利用いただけます。\n・潮位表ダウンロード（潮位表基準面上の値）　　PDF版（満潮・干潮のみ　約70KB）　　PDF版（毎時潮位含む　約300KB）　　テキストデータ版（50KB）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

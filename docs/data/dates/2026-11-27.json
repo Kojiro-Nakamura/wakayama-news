@@ -371,6 +371,8 @@
     "summary": "・みなべ町の紀州みなべ梅干協同組合（殿畑雅敏代表理事）の梅供養が２６日、山内地内の新福寺で行われた。\n・梅加工業の先駆者に感謝の気持ちを込め、業界のさらなる発展を誓おうと毎年行っている。\n・原田俊覚住職が読経で梅産業発展の礎を築いた先人の名前を読み上げ、出席者が順番に焼香して手を合わせた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 26,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "みなべ町で先人に感謝の梅供養",
@@ -378,9 +380,7 @@
         "source": "日高新報",
         "published_at": "2026-11-27 15:04"
       }
-    ],
-    "importance_score": 26,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-27",

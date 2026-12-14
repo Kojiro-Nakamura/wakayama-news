@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 39,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌経2026年PV1位は「M！LK」塩崎太智さん和歌山県観光大使就任",
@@ -66,6 +66,32 @@
   },
   {
     "article_date": "2026-12-11",
+    "title": "岩出市の和カフェ「茶玄」で抹茶を点てる茶人の梅原宗直さん",
+    "url": "https://wakayama.keizai.biz/photoflash/8123/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-11 23:05",
+    "summary": "・岩出市の和カフェ「茶玄」で抹茶を点てる茶人の梅原宗直さん。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "紀の川市貴志川町にオープンした自家焙煎コーヒーとクレープの店「ハトバコーヒー」店内",
+    "url": "https://wakayama.keizai.biz/photoflash/8126/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-11 23:05",
+    "summary": "・一棟貸しの宿泊施設「noroshi（ノロシ）」（有田市宮崎）が有田市矢櫃（やびつ）地区にオープンして3カ月がたった。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-11",
     "title": "和歌山県産南高梅グミが総選挙1位 ＪＡ全農",
     "url": "https://www.agara.co.jp/article/725290",
     "source": "紀伊民報",
@@ -73,14 +99,20 @@
     "summary": "・人と接する経験を、支援学級の児童が梅専門店とジュース販売、和歌山・白浜。\n・神島高が13連覇　生徒商業研究発表、和歌山県大会。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 29,
-    "is_featured": false,
+    "importance_score": 44,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山県産南高梅グミが総選挙1位　ＪＡ全農",
         "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow725290?fm=latestnews",
         "source": "ｄメニューニュース",
         "published_at": "2026-12-11 14:30"
+      },
+      {
+        "title": "和歌山県産南高梅グミが総選挙1位 ＪＡ全農（紀伊民報）",
+        "url": "https://news.yahoo.co.jp/articles/91f478f7864637a8893e24bdfb25f59549387b63",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 16:25"
       }
     ]
   },
@@ -126,12 +158,18 @@
     "summary": "・子育て世帯に支援金給付へ　物価高騰対策で和歌山県田辺市。\n・和歌山県内の官公庁で１０日、冬のボーナスが支給された。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 26,
+    "importance_score": 41,
     "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県 官公庁に冬のボーナス 平均91万536円 総額145億円（テレビ和歌山）",
         "url": "https://news.yahoo.co.jp/articles/3e9bf62543ad147d73626134b3e4c8e101f809b1",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-11 18:07"
+      },
+      {
+        "title": "和歌山県 官公庁に冬のボーナス 平均91万536円 総額145億円 (テレビ和歌山)",
+        "url": "https://news.yahoo.co.jp/articles/3e9bf62543ad147d73626134b3e4c8e101f809b1/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-11 18:07"
       }
@@ -433,6 +471,19 @@
   },
   {
     "article_date": "2026-12-11",
+    "title": "和歌山 橋本の小学校で地層や断層の出前授業",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261211de90285",
+    "source": "NHKニュース",
+    "published_at": "2026-12-11 19:14",
+    "summary": "・和歌山 橋本の小学校で地層や断層の出前授業。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-11",
     "title": "和歌山県がゲームコンテスト・展示・ステージの「GGX Games Showcase 2nd」を1月24日に開催！ 参加無料",
     "url": "https://www.appbank.net/2026/12/11/game/3199613.php",
     "source": "AppBank",
@@ -525,7 +576,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 36,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「吉野熊野」90周年、魅力を再確認 熊野古道センターで国立公園企画展",
@@ -540,6 +591,58 @@
         "published_at": "2026-12-11 05:05"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市（紀伊民報）",
+    "url": "https://news.yahoo.co.jp/articles/25f75570c2f0bc985e13b91e8a02d734a7fae684",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-11 16:25",
+    "summary": "・和歌山県田辺市下万呂の会津小学校で１１月２５日、５年生８１人を対象にした、東京海上日動火災保険（本店・東京都）の防災授業があった。\n・【地域防災の知恵、母国へ　８カ国の行政官、和歌山県田辺市を視察の記事】　東京海上日動が全国の小学校高学年を対象に取り組んでいる授業。\n・紀南で過去に発生した「七夕水害」（２００９年）や「紀伊半島大水害」（１１年）についても説明し、水害から自分と大切な人を守れるように、通学路で危険な場所を把握し、ハザードマップを確認してどこに逃げるか家族で決めておくこと、家に非常用持ち出しバッグを用意することなどの大切さを訴えた。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市",
+        "url": "https://www.47news.jp/15364704.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-11 14:30"
+      },
+      {
+        "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市",
+        "url": "https://www.agara.co.jp/article/724641",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-11 14:30"
+      }
+    ],
+    "importance_score": 42,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-11",
+    "title": "あがらの日記㊳ 最後まで南紀らしく 土永択也（紀伊民報）",
+    "url": "https://news.yahoo.co.jp/articles/d7ba7794ea135707c6edd17bcbf2fac446b3dd68",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-11 16:25",
+    "summary": "・あがらの日記㊳ 最後まで南紀らしく 土永択也（紀伊民報）。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "あがらの日記㊳ 最後まで紀南らしく 土永拓也",
+        "url": "https://www.agara.co.jp/article/725296",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-11 14:30"
+      },
+      {
+        "title": "あがらの日記㊳ 最後まで南紀らしく 土永択也",
+        "url": "https://www.47news.jp/15364701.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-11 14:30"
+      }
+    ],
+    "importance_score": 30,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-11",
@@ -680,26 +783,6 @@
   },
   {
     "article_date": "2026-12-11",
-    "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市",
-    "url": "https://www.47news.jp/15364704.html",
-    "source": "47NEWS",
-    "published_at": "2026-12-11 14:30",
-    "summary": "・和歌山県田辺市下万呂の会津小学校で１１月２５日、５年生８１人を対象にした、東京海上日動火災保険（本店・東京都）の防災授業があった。\n・和歌山県南部のニュースをお届けします。\n・「確認する→記録する→...詳しく見る未経験歓迎 生協ドライバー ルート配送 土日休み 研修完備 月給30万円以上 横浜/世田谷 世田谷事業所株式会社ロジカル正社員東京都月給31万2,543円～44万円【仕事内容】未経験の方も歓迎です。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 24,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "災害の仕組み学ぶ 会津小で防災授業、保険会社、和歌山県田辺市",
-        "url": "https://www.agara.co.jp/article/724641",
-        "source": "AGARA 紀伊民報",
-        "published_at": "2026-12-11 14:30"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-11",
     "title": "しめ飾り作り大詰め／田辺市中辺路町／迎春支度",
     "url": "https://www.agara.co.jp/article/725305",
     "source": "AGARA 紀伊民報",
@@ -775,26 +858,6 @@
     "importance_score": 11,
     "is_featured": false,
     "related_articles": []
-  },
-  {
-    "article_date": "2026-12-11",
-    "title": "あがらの日記㊳ 最後まで紀南らしく 土永拓也",
-    "url": "https://www.agara.co.jp/article/725296",
-    "source": "AGARA 紀伊民報",
-    "published_at": "2026-12-11 14:30",
-    "summary": "・あがらの日記㊲　カキの養殖　山西秀明。\n・あがらの日記㉟　「住む」から「つくる」へ　奥川季花。\n・あがらの日記㉞　伝えたい地域の食文化　ブラッド・トウル。",
-    "summary_type": "auto",
-    "category": "スポーツ",
-    "importance_score": 26,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "あがらの日記㊳ 最後まで南紀らしく 土永択也",
-        "url": "https://www.47news.jp/15364701.html",
-        "source": "47NEWS",
-        "published_at": "2026-12-11 14:30"
-      }
-    ]
   },
   {
     "article_date": "2026-12-11",
