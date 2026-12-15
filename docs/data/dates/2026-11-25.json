@@ -450,9 +450,16 @@
     "summary": "・すさみ町多世代交流施設E'coraご視察（和歌山県すさみ町）。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "すさみ町多世代交流施設E'coraご視察（和歌山県すさみ町）",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaFJIWnoybFhVSEJTV0l5NndES00wWnhnZnppYU9PbWswMnBZTzBobV9ubzNwd0FCRWVYM2dMYjRZZHM4dnFmNmJWVnE2MDZ2WWtFM3F5UE1EbnRCQ1pBTFREU1lwRkpjRURFWlQ0UXF2WnZrUVZkblZrdzFZa2F3VjdBUQ?oc=5",
+        "source": "宮内庁",
+        "published_at": "2026-11-25 16:57"
+      }
+    ]
   },
   {
     "article_date": "2026-11-25",

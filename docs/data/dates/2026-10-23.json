@@ -151,8 +151,8 @@
     "summary": "・昨年度の出場チームおよび判明分の出場チームを元に暫定リーグ表を作成しました。\n・今年度のリーグ編成情報の提供お待ちしています。\n・リーグ戦表より情報ありがとうございます！",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 51,
-    "is_featured": false,
+    "importance_score": 66,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "奈良・和歌山のイオンモールで開催されるおすすめハロウィンイベント3選[2026年10月24日・25日開催分]（ウォーカープラス）",
@@ -171,6 +171,12 @@
         "url": "https://www.juniorsoccer-news.com/post-1959258",
         "source": "Green Card ニュース",
         "published_at": "2026-10-23 01:20"
+      },
+      {
+        "title": "【和歌山】2026年10月24日・25日週末開催の無料イベント8選 秋祭り＆グルメも満喫！",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxREpTTFdFVm1rcnVDWVlSZnlxOWdMbFQwc2dkNm4zVy1hLTVWY0hPbV8tZWVuSWFTLVhpWVFBMkY3LW94TDNXRHNnY19pdEtDT3c?oc=5",
+        "source": "いこーよニュース",
+        "published_at": "2026-10-23 16:00"
       }
     ]
   },
@@ -731,7 +737,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 54,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "探偵！ナイトスクープ＞高野山の寺でモルモットの大運動会やりたい米国人僧侶 子どもの頃の思い出忘れられず 住職「ペット禁止です」（MANTANWEB）",

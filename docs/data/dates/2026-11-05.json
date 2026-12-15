@@ -68,7 +68,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 89,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「世界津波の日」に語り継がれる「稲むらの火」…緊急停止した電車から高台へ走って避難訓練",
@@ -262,8 +262,8 @@
     "summary": "・国連「世界津波の日」制定のきっかけとなった「稲むらの火」の舞台・広川町(ひろがわちょう)で、きょう（１１月５日）村人を津波から救った濱口梧陵(はまぐち・ごりょう)の功績をしのぶ「津浪祭(つなみまつり)」が営まれ、町民らが玉串を捧げました。\n・濱口梧陵は、１８５４年・安政元年の１１月５日、南海地震による津波の襲来を察知し、稲わらに火を放って村人を避難させたとされ、のちに「稲むらの火」の故事として伝えられました。\n・広川町では、安政の南海地震から５０年後の１９０３年（明治３６年）に津浪祭を開始し、犠牲者を追悼するとともに梧陵に感謝を捧げていて、今回で１２４回目となります。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 86,
-    "is_featured": false,
+    "importance_score": 101,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「世界津波の日」広川町のＪＲ紀勢線で津波避難訓練／和歌山",
@@ -292,6 +292,12 @@
       {
         "title": "「世界津波の日」和歌山県広川町で濱口梧陵をしのぶ「津浪祭」 (WBS和歌山放送ニュース)",
         "url": "https://news.yahoo.co.jp/articles/f3d8370bc8195d7a08172c068b4dc366109fd036/images/001",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-11-05 17:00"
+      },
+      {
+        "title": "「世界津波の日」和歌山県広川町で濱口梧陵をしのぶ「津浪祭」（WBS和歌山放送ニュース）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56aHVySGNEMk9IY245X2d0eVZYcU1kRHhEdjVfdk9rdFBuWnJkc0hMSjljYUZPSm41dmUwZ3E5YzZWODdQS05uaGp3aFNRRDVqOS1RN3RJMWFORDZiODdzWjczT1J1bzZib24yRUJnZTdUX0gyOWIzWXM5QjA4S28?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-11-05 17:00"
       }

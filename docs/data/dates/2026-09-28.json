@@ -99,7 +99,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 14,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
@@ -111,9 +111,16 @@
     "summary": "・印南町 新しい切目橋が供用開始。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 5,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 20,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "印南町 新しい切目橋が供用開始",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IRWRMSUhqc29XeVBHNVYwVU9HTENZUjJXNURSV1labjdEVEJpUjczbFJ0OHBPU2NpaUpsLUw1NlB1bXN6X0ZpUENwWlg?oc=5",
+        "source": "日高新報",
+        "published_at": "2026-09-28 16:00"
+      }
+    ]
   },
   {
     "article_date": "2026-09-28",

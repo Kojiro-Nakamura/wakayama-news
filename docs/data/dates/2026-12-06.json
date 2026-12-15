@@ -389,55 +389,20 @@
   },
   {
     "article_date": "2026-12-06",
-    "title": "ストックホルム市庁舎の光アート",
-    "url": "https://wakayama.keizai.biz/gpnews/1779662/",
-    "source": "和歌山経済新聞",
-    "published_at": "2026-12-06 16:06",
-    "summary": "・ノーベル賞の晩さん会会場となるストックホルム市庁舎の外壁に映し出された光のアート作品。",
-    "summary_type": "auto",
-    "category": "政治・行政",
-    "importance_score": 0,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-06",
-    "title": "トニー・レオン主演映画舞台あいさつでイルディコー監督が笑い誘う「熊野古道に向かおうとハイキングシューズを…」",
-    "url": "https://news.yahoo.co.jp/articles/24e570cfc7687fa40886d622d7e05c4083bc2b10",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-06 14:40",
-    "summary": "・香港の俳優トニー・レオンが６日、大阪市内で行われた主演映画「静かな友人」（イルディコー・エニェディ監督）の公開記念舞台あいさつに登壇した。\n・【写真】トニー・レオンの大ファンだという玄理「ツーショットは待ち受けにしてます」　主人公はコロナ禍で研究がストップした神経科学者。\n・イルディコー監督は初めての大阪に「残念ながら大阪には長くは滞在できず、すぐにまた熊野古道へ向かおうと思っていて、ハイキングシューズを持ってきました」とちゃめっけたっぷりにあいさつし笑わせた。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-06",
-    "title": "木葉神社で行われた「ねんねこ祭り」で頭におひつを載せた「ご飯持ち巫女」＝6日午前、和歌山県串本町 - 子の成長願い、巫女練り歩く 和歌山「ねんねこ祭り」 - 写真・画像(1/1)",
-    "url": "https://www.nishinippon.co.jp/image/1110321/",
-    "source": "西日本新聞me",
-    "published_at": "2026-12-06 14:33",
-    "summary": "・木葉神社で行われた「ねんねこ祭り」で頭におひつを載せた「ご飯持ち巫女」＝6日午前、和歌山県串本町｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-06",
     "title": "和歌山県気象防災速報（竜巻注意） 第６号＝気象庁発表",
-    "url": "https://www.okinawatimes.co.jp/articles/-/1982224",
-    "source": "沖縄タイムス社",
-    "published_at": "2026-12-06 12:57",
-    "summary": "・和歌山県北部、南部は、竜巻などの激しい突風が発生しやすい気象状況になっています。\n・空の様子に注意してください。\n・和歌山市、海南市、橋本市、有田市、御坊市、田辺市田辺、田辺市龍神、田辺市中辺路、田辺市大塔、田辺市本宮、新宮市、紀の川市、岩出市、紀美野町、３０３４１０１、３０３４１０２、九度山町、高野町、湯浅町、広川町、３０３６６０１、３０３６６０２、美浜町、日高町、由良町、印南町、みなべ町、３０３９２０１、３０３９２０２、３０３９２０３、白浜町、上富田町、すさみ町、那智勝浦町、太地町、古座川町、北山村、串本町。",
+    "url": "https://www.kyoto-np.co.jp/articles/-/1839452",
+    "source": "京都新聞デジタル",
+    "published_at": "2026-12-06 17:00",
+    "summary": "・【速報】湖岸道路で自身のオートバイとともに倒れていた男性が死亡　近くの縁石に接触の跡。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 306,
-    "is_featured": true,
     "related_articles": [
+      {
+        "title": "和歌山県気象防災速報（竜巻注意） 第６号＝気象庁発表",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1982224",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-06 12:57"
+      },
       {
         "title": "和歌山県気象防災速報（竜巻注意）　第５号＝気象庁発表",
         "url": "https://www.oita-press.co.jp/1002000000/2026/12/06/NP2026120602000227?amp=true",
@@ -552,7 +517,48 @@
         "source": "信濃毎日新聞デジタル",
         "published_at": "2026-12-06 09:17"
       }
-    ]
+    ],
+    "importance_score": 303,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-06",
+    "title": "ストックホルム市庁舎の光アート",
+    "url": "https://wakayama.keizai.biz/gpnews/1779662/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-06 16:06",
+    "summary": "・ノーベル賞の晩さん会会場となるストックホルム市庁舎の外壁に映し出された光のアート作品。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-06",
+    "title": "トニー・レオン主演映画舞台あいさつでイルディコー監督が笑い誘う「熊野古道に向かおうとハイキングシューズを…」",
+    "url": "https://news.yahoo.co.jp/articles/24e570cfc7687fa40886d622d7e05c4083bc2b10",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-06 14:40",
+    "summary": "・香港の俳優トニー・レオンが６日、大阪市内で行われた主演映画「静かな友人」（イルディコー・エニェディ監督）の公開記念舞台あいさつに登壇した。\n・【写真】トニー・レオンの大ファンだという玄理「ツーショットは待ち受けにしてます」　主人公はコロナ禍で研究がストップした神経科学者。\n・イルディコー監督は初めての大阪に「残念ながら大阪には長くは滞在できず、すぐにまた熊野古道へ向かおうと思っていて、ハイキングシューズを持ってきました」とちゃめっけたっぷりにあいさつし笑わせた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "importance_score": 15,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-06",
+    "title": "木葉神社で行われた「ねんねこ祭り」で頭におひつを載せた「ご飯持ち巫女」＝6日午前、和歌山県串本町 - 子の成長願い、巫女練り歩く 和歌山「ねんねこ祭り」 - 写真・画像(1/1)",
+    "url": "https://www.nishinippon.co.jp/image/1110321/",
+    "source": "西日本新聞me",
+    "published_at": "2026-12-06 14:33",
+    "summary": "・木葉神社で行われた「ねんねこ祭り」で頭におひつを載せた「ご飯持ち巫女」＝6日午前、和歌山県串本町｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-06",
