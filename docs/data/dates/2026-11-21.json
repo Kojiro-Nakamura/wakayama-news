@@ -625,9 +625,16 @@
     "summary": "・日高川オランジェット完成！このお土産を通じて我々の町のこと知って下さい｜和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 0,
-    "is_featured": false
+    "importance_score": 15,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "日高川オランジェット完成！このお土産を通じて我々の町のこと知って下さい｜和歌山",
+        "url": "https://camp-fire.jp/projects/985876/view",
+        "source": "CAMPFIRE (キャンプファイヤー)",
+        "published_at": "2026-11-21 13:13"
+      }
+    ]
   },
   {
     "article_date": "2026-11-21",

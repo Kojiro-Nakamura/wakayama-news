@@ -396,6 +396,8 @@
     "summary": "・【速報】湖岸道路で自身のオートバイとともに倒れていた男性が死亡　近くの縁石に接触の跡。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 303,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山県気象防災速報（竜巻注意） 第６号＝気象庁発表",
@@ -517,9 +519,7 @@
         "source": "信濃毎日新聞デジタル",
         "published_at": "2026-12-06 09:17"
       }
-    ],
-    "importance_score": 303,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-06",

@@ -1,6 +1,19 @@
 [
   {
     "article_date": "2026-12-15",
+    "title": "和歌山でファシリテーション勉強会 噛み合わない議論解消目指す（和歌経写真ニュース）",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85a3d1WFo3VTRnQjZwQngzbEtyanZHVFBzQWw2dFlfanBRLXZrU1lQeUNIUl9iYzFwYnYzV05nUW5LZGFXMjlLX3hlOTkwdFRzQmZsNjVuMA?oc=5",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-15 23:00",
+    "summary": "・和歌山でファシリテーション勉強会 噛み合わない議論解消目指す（和歌経写真ニュース）。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
     "title": "前湯浅町長を書類送検 官製談合防止法違反容疑 和歌山県警（時事通信）",
     "url": "https://news.yahoo.co.jp/articles/197201e43e7c2e8076a5828878a2da7bdea73df1",
     "source": "Yahoo!ニュース",
@@ -8,9 +21,9 @@
     "summary": "・和歌山県湯浅町の発注工事を巡り、入札情報を業者側に漏らしたとして、県警は15日、官製談合防止法違反などの容疑で上山章善前町長（87）を書類送検した。\n・送検容疑は、2024年10月に行われた町営野球場の整備工事に関する指名競争入札において、最低制限価格の情報を業者側に事前に漏らした疑い。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -21,9 +34,9 @@
     "summary": "・直径６メートル・重さ１７トンの浮き魚礁、４５キロ流され回収…白浜町沖から漂流し（読売新聞オンライン）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -34,6 +47,8 @@
     "summary": "・和歌山 湯浅町前町長を官製談合疑いで書類送検 本人は否定。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山 湯浅町前町長を官製談合疑いで書類送検へ 本人は否定",
@@ -41,9 +56,7 @@
         "source": "NHKニュース",
         "published_at": "2026-12-15 12:40"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -54,8 +67,21 @@
     "summary": "・今月からオープンしているのは、すさみ町周参見のホテル ベルヴェデーレのいちご園「すさみんのいちご畑」です。\n・宿泊客や、この地方を訪れる観光客らに気軽に短時間で楽しめるものをと、令和５年にオープン、およそ３０００平方メートルの敷地にビニールハウスが２棟あり、今年は、「紅ほっぺ」や「おいＣベリー」など８種類が栽培されています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "世界遺産「紀伊山地の霊場と参詣道」 南こうせつ祈りのうた～霊場高野山から熊野の聖域へ～",
+    "url": "https://www.bs11.jp/education/kosetsu-inorinouta/",
+    "source": "BS11",
+    "published_at": "2026-12-15 18:11",
+    "summary": "・和歌山と奈良、三重県にまたがる世界遺産「紀伊山地の霊場と参詣道」。\n・南こうせつは3年前の秋、真言密教の聖地「高野山」での祈りのうたコンサートを成功させ、今回は同じ和歌山県にあるもうひとつの聖地「熊野」でのコンサートを実現させた。\n・南こうせつさんが、古人も歩いた熊野への参詣道、熊野古道を歩き、その歴史医を体感します。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 18,
     "is_featured": false
   },
   {
@@ -67,8 +93,41 @@
     "summary": "・串本町、佐藤弘道氏を「ふるさと大使」に、２２日委嘱式／和歌山和歌山放送ニュース12/15 17:5112/15(火) 17:51 配信和歌山放送ニュース続きを読む（外部サイト）出典元: 和歌山放送ニュース。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "「高野山」のヤフコメタイムライン",
+    "url": "https://news.yahoo.co.jp/comment-timeline?p=%E9%AB%98%E9%87%8E%E5%B1%B1&article_id=fd063141f32ccfd124bf3bb6cd9c2d0a51bb1b5b",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 17:46",
+    "summary": "・「高野山」のニュースに関連する多様な意見や考え、感想が集まる場所です。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [],
     "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "和歌山市・けやき大通りイルミネーション周辺のスポットを巡り、 謎を解き明かす「妖怪ナゾトキラリー」開催！",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zQ2xGYW44Y1B6Q1B5TUVxVFdtbnVMbk9haG1nWnEzOUZGOTBob21saUhNdFZPS0pCUnJYWHJGNTdqUVpIX0R2S2E0SGlMMzFyM3hZelM1VE5Md1R4SDNYU1pYLWZIUm9QNG9SamdYV3pxVk0?oc=5",
+    "source": "ニコニコニュース",
+    "published_at": "2026-12-15 17:03",
+    "summary": "・和歌山市・けやき大通りイルミネーション周辺のスポットを巡り、 謎を解き明かす「妖怪ナゾトキラリー」開催！",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [
+      {
+        "title": "和歌山市・けやき大通りイルミネーション周辺のスポットを巡り、謎を解き明かす「妖怪ナゾトキラリー」開催！",
+        "url": "https://news.livedoor.com/pr_topics/detail/33065456/",
+        "source": "ライブドアニュース",
+        "published_at": "2026-12-15 17:00"
+      }
+    ],
+    "importance_score": 18,
     "is_featured": false
   },
   {
@@ -80,9 +139,9 @@
     "summary": "・文化芸術や学術の向上、発展に顕著な功績のある人、将来一層の活躍が見込まれる人に和歌山県が贈る２０２６年度県文化表彰の受賞者７人が決まり、「文化賞」には和歌山工業高等専門学校出身の化学者、宇恵誠さん（７０）＝茨城県阿見町＝が選ばれた。\n・私自身も、県の歴史と文化の一端につながる者として、このたびの受賞を大変感慨深く受け止めております」とコメントしている。\n・２０１４年にアートビリティ登録作家として活動を開始し、２４年にはヘラルボニーアートプライズでトヨタ自動車賞を受賞した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -93,9 +152,9 @@
     "summary": "・「忠臣蔵」で知られる赤穂浪士の討ち入りを題材にした、森久美子フラメンコ舞踊団らによる公演が１２日、和歌山市の県民文化会館であった。\n・森さんが立ち上げた和歌山フラメンコ協会の設立２５周年記念公演として「男達のレクイエム（鎮魂歌）」と題し開催。\n・永田さんはつえ（バストン）を使った迫力のフラメンコも披露し、命を懸けて忠義を尽くそうとする男たちの心の高まりの過程を、胸に迫るようなリズムとともに刻んだ。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -106,8 +165,34 @@
     "summary": "・和歌山市北出島の県勤労福祉会館主催の第４０回写真コンテストの入賞作品が決まり、一席（県勤労福祉会館館長賞）に海南市の大橋充幸さん（７７）の「氷鏡の幻想」が選ばれた。\n・大橋さんは「雲一つない真っ青な空と薄氷、そして太陽の光が斜めに差し込んだタイミングで紅葉もきれいに見え、とても幻想的でした。\n・入賞作を含む写真展が１６日から２０日まで、同館２階ギャラリーで開かれる。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "ミキ昴生、和歌山公演前に食べた豚骨醤油ラーメンを絶賛⇒「うまいー！ニンニクが効いてる！」（ハフポスト日本版）",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aZTdId0lYMEFYQ0tWSmVmN05Pd3hONGlnMXVfRTM5TG5wUFR1eC1Pd1pMR1JMTnpkU2JtazRBNVo0OVZKZ0dGd3RCQl80eUduUEhsYjJkbEVmWW9XR1RJSFVwUHl4NW4zR0hMS0l0eXdwa09PMUk2RkZ4YmJnRmM?oc=5",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 16:46",
+    "summary": "・ミキ昴生、和歌山公演前に食べた豚骨醤油ラーメンを絶賛⇒「うまいー！ニンニクが効いてる！」（ハフポスト日本版）。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "和歌山市公式PRキャラクター「わかおしっ」グッズを販売開始！",
+    "url": "https://news.infoseek.co.jp/article/prtimes_000000006_000145977/",
+    "source": "Infoseek",
+    "published_at": "2026-12-15 16:40",
+    "summary": "・和歌山市公式PRキャラクター「わかおしっ」グッズを販売開始！",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
     "is_featured": false
   },
   {
@@ -119,9 +204,9 @@
     "summary": "・和歌山県白浜町議会１２月定例会の一般質問が１０、１１日にあり、議員２人が、梅やサクラなどを枯死させる特定外来生物クビアカツヤカミキリ（クビアカ）の対策を講じるべきだと求めた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -132,6 +217,8 @@
     "summary": "・和歌山県田辺市は１４日、２０２４年５月に閉庁した市役所旧庁舎（新屋敷町）の跡地活用について、建物を解体せずそのまま活用する可能性も含め、民間事業者の意向を調査すると明らかにした。\n・【将来的な財政リスク考慮　大学構想見送り、和歌山県田辺市の動画】　市議会「田辺ＯＮＥ（ワン）未来デザイン調査特別委員会」の会合で、市が報告した。\n・旧庁舎跡地を含む田辺湾岸エリアのまちづくりを巡っては、市が２４年３月、「田辺ＯＮＥ未来デザイン」構想を策定した。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 54,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "民間の意向調査へ 旧庁舎跡地活用で、和歌山県田辺市",
@@ -144,10 +231,34 @@
         "url": "https://www.47news.jp/15382165.html",
         "source": "47NEWS",
         "published_at": "2026-12-15 14:30"
+      },
+      {
+        "title": "民間の意向調査へ 旧庁舎跡地活用で、和歌山県田辺市",
+        "url": "https://www.agara.co.jp/article/726704",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-15 14:30"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方",
+    "url": "https://news.yahoo.co.jp/articles/fd063141f32ccfd124bf3bb6cd9c2d0a51bb1b5b/images/000",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 15:14",
+    "summary": "・【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方",
+        "url": "https://news.yahoo.co.jp/articles/fd063141f32ccfd124bf3bb6cd9c2d0a51bb1b5b",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 15:14"
       }
     ],
-    "importance_score": 39,
-    "is_featured": true
+    "importance_score": 18,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-15",
@@ -158,9 +269,16 @@
     "summary": "・世界ご当地キャラグランプリで由良町のゆらの助が大健闘20位。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 5,
-    "is_featured": false
+    "importance_score": 20,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "世界ご当地キャラグランプリで由良町のゆらの助が大健闘20位",
+        "url": "https://hidakashimpo.co.jp/?p=109808",
+        "source": "日高新報",
+        "published_at": "2026-12-15 14:54"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -171,9 +289,9 @@
     "summary": "・南海トラフ巨大地震を想定し、ドローンやデジタル技術を活用して、被災した建物の危険度を離れた場所から確認する防災訓練が、和歌山県すさみ町で行われました。\n・ソフトバンクは、現実の建物をデジタル空間に再現する「デジタルツイン」を活用し、地震による二次災害を防ぐための「応急危険度判定」を、判定士が遠隔から行えるよう支援する技術を検証しました。\n・さらに、訓練で想定した判定結果をドローンで住民に伝え、避難行動につなげる取り組みも行いました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -184,9 +302,9 @@
     "summary": "・暖冬や雨の影響で、収穫期を迎えた和歌山県紀南地方の温州ミカンに傷みや腐りが発生する被害が出ている。\n・お歳暮にミカン／田辺　「紀菜柑」。\n・ハート形のミカン／上富田の森さん発見。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -197,6 +315,8 @@
     "summary": "・南方熊楠ゆかりの場所を巡る街歩きイベント「南方を訪ねて」が１３日、和歌山県田辺市内であり、県内外から５２人が参加した。\n・和歌山県南部のニュースをお届けします。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "熊楠ゆかりの場所巡る 52人が街歩き、和歌山県田辺",
@@ -204,9 +324,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-15 14:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -217,9 +335,9 @@
     "summary": "・紀州材 もっと利用を／県木材推進協 ４市町に要望書。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -230,9 +348,9 @@
     "summary": "・ジュニア４階級を制覇　キックボクシングの阪本選手（明洋中３年）、和歌山・田辺。\n・日高４年ぶりＶ／新宮田辺は準優勝／梅の里ガールズ野球。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -243,9 +361,9 @@
     "summary": "・海の事故に気を付けて　天神崎で啓発、田辺海保、和歌山。\n・少人数でゆったり　親子で遊べる凸凹広場、和歌山県田辺の「ひがしやま」。\n・和歌山県田辺市天神崎で１３日、写生を楽しむイベントがあり、約２０人の子どもらが参加した。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -256,9 +374,54 @@
     "summary": "・坂下さんの創作展／１７日まで印南 人形や絵画１００点。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 5,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "ロケット応援まつり／１９日、那智勝浦町",
+    "url": "https://www.agara.co.jp/article/726638",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-15 14:30",
+    "summary": "・「浦神ロケット公園」に／公式見学場の旧小学校。\n・１月22日午後打ち上げ　小型ロケット「カイロス４号機」、和歌山・串本。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 17,
     "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "高野山の精進料理吐き出し動画で炎上…パデル競技スペイン人選手が謝罪「著しく敬意を欠くもの」 (日刊スポーツ)",
+    "url": "https://news.yahoo.co.jp/articles/324d0db7c8995a5b5455dbbc2eddd525ac060598/images/000",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 13:52",
+    "summary": "・ルシア・ペレス・パラのXから（日刊スポーツ）。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "高野山の精進料理を「吐きそう」と酷評 スペイン人選手、謝罪でさらなる批判招き再謝罪",
+        "url": "https://article.auone.jp/6d37e5a4-6907-45d9-94ae-a8691dc3016b",
+        "source": "au Webポータル",
+        "published_at": "2026-12-15 12:51"
+      },
+      {
+        "title": "高野山の精進料理を「吐きそう」と酷評 スペイン人選手、謝罪でさらなる批判招き再謝罪（J-CASTニュース）",
+        "url": "https://news.yahoo.co.jp/articles/0a6c71d5646473efc1527b47f4723086faee785f",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 12:40"
+      },
+      {
+        "title": "高野山の精進料理を「吐きそう」と酷評 スペイン人選手、謝罪でさらなる批判招き再謝罪",
+        "url": "https://news.yahoo.co.jp/articles/0a6c71d5646473efc1527b47f4723086faee785f/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 12:40"
+      }
+    ],
+    "importance_score": 48,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-15",
@@ -269,9 +432,9 @@
     "summary": "・和歌山県白浜町の白良浜海水浴場の海開きを、これまでの５月から、来年度は大型連休前の４月に前倒しする条例案が、町議会で、全会一致で可決されました。\n・可決された条例改正案は、白浜町が「本州で最も早い」とする白良浜海水浴場の海開きについて、可能になる時期を、来年度に限って試験的に、従来の「５月１日」から「４月１日」に前倒しするものです。\n・白浜町によりますと、来年の海開きは、大型連休前を検討しているといい、海水浴客をさらに呼び込んで、４０万人の大台を目指すとしています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -282,9 +445,9 @@
     "summary": "・ＥＵが検討する「産業加速法案」が日本製の電気自動車を優遇措置の対象から外していることに関し、年明けに具体的な協議を始めることで合意＝１４日　【ロイター時事】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -295,9 +458,16 @@
     "summary": "・紀伊半島南西部、田辺湾の北側に突き出た天神崎（和歌山県田辺市）。\n・そんな天神崎の自然は当たり前に残されたものではない。\n・昭和49年、天神崎に別荘地を造成する計画が進んでいることを知った市民らが、「天神崎の自然を大切にする会」を結成。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 14,
-    "is_featured": false
+    "importance_score": 29,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "「冬も夕暮れ」和歌山のウユニ塩湖・天神崎 日本のナショナル・トラスト運動草分けの地",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkR5VUpKX0hWZVAzMzVJNEtDNDhjVTM3VzdLNVlSNDdnTUJDMkstblJHaTRNM2dqRXB4MV9JM3VuMHYxWVhPRXJaNG9ZX0loODdUNTY1MG5iR2N4ZW5vaGZFSXJUb01LbG1oLTB5ZjFkS3RLVFlIcG5SU3lkZ0ZKSlgyQXdjUEZKa0NuTQ?oc=5",
+        "source": "産経ニュース",
+        "published_at": "2026-12-15 11:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -308,8 +478,21 @@
     "summary": "・【和歌山県橋本市】1歳8か月児のむし歯0.0％を達成！親子の笑顔を守る食育・歯科指導で橋本市が「8020の里賞 優秀賞」を受賞。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "「いつも生地のご機嫌に振り回されています」 岩出市の「ＰＩＥＣＥ ＯＦ ＣＡＫＥ」 ボリューム満点のクレープを提供",
+    "url": "https://www.yomiuri.co.jp/local/wakayama/feature/CO073716/20261215-GYTAT00027/",
+    "source": "読売新聞",
+    "published_at": "2026-12-15 10:00",
+    "summary": "・岩出市内にずっと行きたいと思っていたお店があった。\n・頭に浮かんだのが、中学時代に何度も通ったボリューム満点のクレープのお店だった。\n・「岩出にはない本格的な店を作りたい」と奮起し、約１年間、各地で食べ歩いて理想のクレープを研究。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 11,
     "is_featured": false
   },
   {
@@ -321,9 +504,16 @@
     "summary": "・今だけのふわふわ羽毛姿見に来て、キタイワトビペンギンのヒナ一般公開始まる…和歌山県アドベンチャーワールド。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 8,
-    "is_featured": false
+    "importance_score": 23,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "今だけのふわふわ羽毛姿見に来て、キタイワトビペンギンのヒナ一般公開始まる…和歌山県アドベンチャーワールド",
+        "url": "https://www.yomiuri.co.jp/national/20261214-GYT1T00478/",
+        "source": "読売新聞",
+        "published_at": "2026-12-15 09:43"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -334,6 +524,8 @@
     "summary": "・南紀方面でカマスが好調と聞いて４〜５日、釣友の草水有美さん（４５）と三重県紀宝町〜和歌山県串本町をライトタックル（ＬＴ）でランガンしてきた。\n・カマスは串本町の波ノ浦港で群れに遭遇して入れ食い。\n・串本まで来たからにはもう少し釣りたいと、午後７時に波ノ浦港に戻ってカマスを狙う。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ヤマトカマス回る 和歌山県串本町・波ノ浦港",
@@ -341,9 +533,7 @@
         "source": "中日新聞Web",
         "published_at": "2026-12-15 05:05"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -354,9 +544,9 @@
     "summary": "・和歌山）九度山町で「町家の人形めぐり」 [和歌山県]。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -367,8 +557,21 @@
     "summary": "・【和歌山県】12/15の天気予報。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "【和歌山市】12/15 最高13℃、冷え込み、昼間もくもりの予想【朝版】",
+    "url": "https://news.yahoo.co.jp/articles/1739345cb79cae15448cfa0e261a166fea91912b",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 05:10",
+    "summary": "・【和歌山市】12/15 最高13℃、冷え込み、昼間もくもりの予想【朝版】。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
     "is_featured": false
   },
   {
@@ -380,9 +583,9 @@
     "summary": "・和歌山県の南東部、北山村の人口は約370人。\n・泉清久村長は「他市町との合併など論外。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -638,8 +841,8 @@
     "summary": "・JFA U-12サッカーリーグ2026和歌山県ホップリーグ 後期 1部優勝はSC和歌山ヴィーヴォU-12まつえ！1・2・4部全結果掲載 3部C未判明分のスコア情報募集。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

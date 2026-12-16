@@ -21,12 +21,18 @@
     "summary": "・１２日午後、和歌山県かつらぎ町で、８０代女性が軽四貨物車にはねられて死亡する事故がありました。\n・建設中のマンションから落下　２７歳男性死亡　安全装置を装着せず　警察によりますと１２日午後５時ごろ、かつらぎ町の国道２４号で、近くに住む８０代女性が道路を南向きに横断していたところ、東から走ってきた軽四貨物車にはねられました。\n・女性は横断歩道を渡っていましたが、信号機はなかったということで、警察が当時の詳しい状況を調べています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 21,
-    "is_featured": false,
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
         "url": "https://www.asahi.co.jp/webnews/pages/abc_64129.html",
+        "source": "ABCテレビ",
+        "published_at": "2026-12-12 23:26"
+      },
+      {
+        "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Fb3c4MnNHUWh3OU14MGdkY1pMdnNnZjZNTnUtc1BLZVpKSTY2WDI1SnlqVnhRM0NUWXZFQS01ZGNTT05oTFZnVVZiY1ZZQUVlTkJuVTRla2hwZ0JiMkJFM29R?oc=5",
         "source": "ABCテレビ",
         "published_at": "2026-12-12 23:26"
       }
@@ -173,7 +179,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 27,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「大切な命を守る」作文コンクール、和歌山市立中2年生が受賞　県警本部で表彰伝達式",

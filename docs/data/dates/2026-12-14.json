@@ -21,9 +21,9 @@
     "summary": "・2022年1月15日（土）、16日（日）に行われた第45回和歌山県小学生サッカー大会（リーグ決勝） 和歌山北予選の情報をお知らせします。\n・Aリーグ決勝大会出場：SC和歌山ヴィーヴォ、ルターマユナイテッド。\n・Bリーグ決勝大会出場：西脇JFC、八幡台JSC。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-14",
@@ -34,9 +34,16 @@
     "summary": "・マーケットイベント「忘年祭」が12月19日、本町公園（和歌山市北桶屋町）で開催される。\n・11月に和歌山市・本町公園で開催された「和歌山珈琲市場」の様子。\n・前田さんはマーケットイベント「PICNIC JAM 2026」「おやつの時間」などを主催し、仁尾さんは県内各地でコーヒー店をメインにしたマーケットイベント「和歌山珈琲（コーヒー）市場」を主催してきた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "和歌山・本町公園で「忘年祭」 昼夜の2部制、コーヒー店やDJプレーも（みんなの経済新聞ネットワーク）",
+        "url": "https://news.yahoo.co.jp/articles/8d5fc131fa4c71282f481f8f1be661c09604b145",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-14 23:55"
+      }
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -112,9 +119,9 @@
     "summary": "・イノブタ農場直営の同店で、牛肉のような風味とホッとする家庭的な味わいが楽しめる特産品「イブの恵み」を使ったイノブタ焼肉丼を詳しくリポートします。\n・みき食堂は、ミッキーファームというイノブタ農場直営店なので、当然のごとく店内はイノブタ推し！　食堂のなかはテーブル4卓、カウンター3席、最大23人ほど座れそうである。\n・和歌山県すさみ町の国道42号線沿いにある農場直営「お食事処 みき食堂」は、雄イノシシと雌ブタの交雑種「イブの恵み」を使うイノブタ焼肉丼が看板メニューで、道の駅すさみから徒歩30秒の好立地から長距離ドライバーや観光客に親しまれている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-14",
@@ -172,7 +179,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 45,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【ＢＳ日テレ】「吉瀬美智子が世界遺産・熊野古道を歩く！」",
@@ -203,6 +210,38 @@
   },
   {
     "article_date": "2026-12-14",
+    "title": "㊗️10万再生！高野山の精進料理を酷評するスペイン人女性🇪🇸の末路",
+    "url": "https://youtu.be/P6f1PA8LWUY?:shorts",
+    "source": "YouTube",
+    "published_at": "2026-12-14 17:52",
+    "summary": "・㊗️10万再生！高野山の精進料理を酷評するスペイン人女性🇪🇸の末路。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山】高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",
+        "url": "https://t.co/JNe1O0gopO",
+        "source": "Howl.Link",
+        "published_at": "2026-12-14 13:30"
+      },
+      {
+        "title": "高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",
+        "url": "https://coki.jp/article/column/101910/",
+        "source": "coki",
+        "published_at": "2026-12-14 12:44"
+      },
+      {
+        "title": "高野山の精進料理に「吐きそう」の動画、スペイン出身の女性が日本語で謝罪 実際に何と言っていたか",
+        "url": "https://spain-press.com/2026/12/13/koyasan-shojin-ryori-video-spanish-woman-japanese-apology-what-she-said-2026/",
+        "source": "スペインプレス",
+        "published_at": "2026-12-14 07:55"
+      }
+    ],
+    "importance_score": 48,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-14",
     "title": "【公式】北山村観光協会 (@kitayamamura) on X",
     "url": "https://t.co/WHaDP3n1kC",
     "source": "Howl.Link",
@@ -223,7 +262,7 @@
     "summary": "・南部リトルシニア優勝／中学硬式野球　由良町長杯。\n・【速報】広島が立命・西野（和歌山県出身）を２位指名　プロ野球ドラフト。\n・県代表で「甲子園」へ　ボートレース、和歌山県上富田出身の田上選手。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 62,
+    "importance_score": 77,
     "is_featured": true,
     "related_articles": [
       {
@@ -243,6 +282,12 @@
         "url": "https://www.47news.jp/15376658.html",
         "source": "47NEWS",
         "published_at": "2026-12-14 14:30"
+      },
+      {
+        "title": "県ゆかりの選手紹介 プロ野球、和歌山市で企画展（紀伊民報）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ILU52QmhBd1hTNEROT3ZGQXFUVDVYVmstR2tHMUNjSW4tbnZJeFg2SmRwV1RsckZTYmk3Y1Y1NDdiSlUxNjdQU2hyR3hseUpQZ2RQM1NwTV9MZWc4aWRaY2hDdkxIakJfN013SmJoUmJPOFNLLWYtMGltd2VRY3M?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-14 16:25"
       }
     ]
   },
@@ -265,6 +310,19 @@
         "published_at": "2026-12-14 17:09"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-14",
+    "title": "和歌山で津波避難訓練 「逃げろ」列車から高台へ",
+    "url": "https://www.sanyonews.jp/photo/detail?article_id=2015988",
+    "source": "山陽新聞",
+    "published_at": "2026-12-14 17:00",
+    "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-14",
@@ -372,6 +430,8 @@
     "summary": "・和歌山県上富田町とＮＴＴＳｐｏｒｔｉｃｔ（スポルティクト、本社・大阪市）は１３日、同町の上富田スポーツセンターで、元ラグビー日本代表主将の菊谷崇さんを招き、小学高学年を対象にした、ラグビーと野球の要素を取り入れたゲーム形式の練習をした。\n・【タグラグビーを体験　筒香選手オーナー、和歌山県上富田で少年野球チームの記事】　前日にコーチ陣の研修があり、そこで考えた子どもが楽しくできる練習メニューを実践した。\n・参加したのは「シーカラグビーアカデミー」（上富田町）と少年硬式野球チーム「和歌山橋本アラボーイズ」（橋本市）の小学５、６年生約５０人。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ゲーム形式で楽しく練習 ラグビーと野球融合、和歌山・上富田",
@@ -379,9 +439,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-14 14:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -502,6 +560,19 @@
   },
   {
     "article_date": "2026-12-14",
+    "title": "「ベストツーリズムビレッジ」に新たに７地域が選ばれました！ ～北海道上士幌町(かみしほろちょう)、新潟県山古志(やまこし)、福井県越前市白山地区(しらやまちく)、長野県野沢温泉村(のざわおんせんむら)、 和歌山県北山村(きたやまむら)、長崎県小値賀町(おぢかちょう)、鹿児",
+    "url": "https://www.mlit.go.jp/kankocho/news07_00012.html",
+    "source": "国土交通省",
+    "published_at": "2026-12-14 14:16",
+    "summary": "・(BTV2026セレモニー時の写真(長野県野沢温泉村、鹿児島県与論町))。\n・日本からは、北海道上士幌町、新潟県山古志、福井県越前市白山地区、長野県野沢温泉村、和歌山県北山村、長崎県小値賀町、鹿児島県与論町の７地域が認定され、日本のベストツーリズムビレッジ認定地域は19地域となりました。\n・BTVは、持続可能な開発目標（SDGs）に沿って、観光を通じた自然・文化遺産の保全等により、持続可能な観光地域づくりに取り組む優良な地域を認定するUN Tourismのプロジェクトで、2021年から始まりました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-14",
     "title": "【店舗】白浜町テナント",
     "url": "https://www.rakumachi.jp/syuuekibukken/kansai/wakayama/dim1003/3830271/show.html",
     "source": "www.rakumachi.jp",
@@ -522,32 +593,6 @@
   },
   {
     "article_date": "2026-12-14",
-    "title": "【和歌山】高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",
-    "url": "https://t.co/JNe1O0gopO",
-    "source": "Howl.Link",
-    "published_at": "2026-12-14 13:30",
-    "summary": "・【和歌山】高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 33,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",
-        "url": "https://coki.jp/article/column/101910/",
-        "source": "coki",
-        "published_at": "2026-12-14 12:44"
-      },
-      {
-        "title": "高野山の精進料理に「吐きそう」の動画、スペイン出身の女性が日本語で謝罪 実際に何と言っていたか",
-        "url": "https://spain-press.com/2026/12/13/koyasan-shojin-ryori-video-spanish-woman-japanese-apology-what-she-said-2026/",
-        "source": "スペインプレス",
-        "published_at": "2026-12-14 07:55"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-14",
     "title": "キタイワトビペンギンの一般公開が再開 世界で初めて人工授精で誕生 和歌山・白浜町のアドベンチャーワールド",
     "url": "https://news.ntv.co.jp/n/ytv/category/society/yt3cf3604809d44cd89745973f95fa7d6e",
     "source": "日テレNEWS NNN",
@@ -555,12 +600,18 @@
     "summary": "・和歌山県白浜町のアドベンチャーワールドで、キタイワトビペンギンとして世界で初めて人工授精で誕生したひなの一般公開が再開されました。\n・アドベンチャーワールドでは今年（2026年）10月、 絶滅危惧種の「キタイワトビペンギン」の人工授精による繁殖に世界で初めて成功しました。\n・これまで体調管理のため非公開エリアで過ごしていましたが、きょう（14日）から一般公開が再開され、元気な姿を見せています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 30,
+    "importance_score": 45,
     "is_featured": false,
     "related_articles": [
       {
         "title": "キタイワトビペンギンの一般公開が再開 世界で初めて人工授精で誕生 和歌山・白浜町のアドベンチャーワールド（読売テレビ）",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uazNLSWZMNi1LLXNwbm4wNkR1a1BjVDJnWXVxVmtxZFN1Q0d0Sk5MTXZaTmZtYTl6TjFqNk5mWEVwQm5URWR2RTZNcjFQRGNnOFd6YU9OeWY1bUlNV0JSRG1tR21FaWdrU0c1YTc0Y192UnhKQ2RIazNnQ2lOOTg?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-14 12:10"
+      },
+      {
+        "title": "キタイワトビペンギンの一般公開が再開 世界で初めて人工授精で誕生 和歌山・白浜町のアドベンチャーワールド（読売テレビ）",
+        "url": "https://news.yahoo.co.jp/articles/b6368878ba3e9da4dc28c1e34da98a31dca2d403",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-14 12:10"
       }
