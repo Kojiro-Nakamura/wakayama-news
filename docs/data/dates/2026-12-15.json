@@ -113,9 +113,16 @@
     "summary": "・「高野山」のニュースに関連する多様な意見や考え、感想が集まる場所です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「高野山」のヤフコメタイムライン",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTzZ4SDNkYWZESFBkaERDdEJqWnYwVVhLTXBqWjlJeDl5OFNTeFZpS1NLUmZhdjM4LWx2LU5GV2ZxNk9TNUltVF8xME1YV0x4MzVVeTBlOVZQYkRYYTZLVEtmZV9ZNTB4cjl1aEQ3SkNFc0RGcWpPWGtQZ3R0Y0dESExwRmhhUXRVblVCcmxnQ0pvbXJUUEJ3WlEyWWFGbm4wNUY2d3RQYUc4Wi1tOWNGVzFMY3Nkam82LV9mZEtXVk4?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 17:46"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -126,6 +133,8 @@
     "summary": "・和歌山市のシンボル和歌山城で、今日、自衛隊員らが参加した年末の大掃除が行われました。\n・「和歌山城クリーン作戦」と題したこの活動は和歌山市が毎年行っているもので、今年も、大阪府和泉市の陸上自衛隊信太山駐屯地から隊員およそ７０人が参加し、地元企業や団体の職員らとともに和歌山城公園内の清掃にあたりました。\n・澤井英俊広報陸曹は「市民にも観光客にもきれいな和歌山城を楽しんでもらえたら」と話していました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "自衛隊や団体による「和歌山城クリーン作戦」実施",
@@ -133,9 +142,7 @@
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-12-15 03:32"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -146,9 +153,9 @@
     "summary": "・インターネットを活用して、場所にとらわれずに働く人たち「デジタルノマド」を国内外から受け入れ、交流を深めるイベントがこのほど、那智勝浦町で開かれました。\n・このイベント「那智勝浦デジタルノマドリトリート」は、町が去年に続いて開いたもので、５日間の日程で行われ、アメリカやブラジル、スイスなど７か国から１０人が参加しました。\n・堀順一郎町長は「那智勝浦町で積んだ色んな体験を、インターネットで全世界に発信してほしい。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -296,9 +303,9 @@
     "summary": "・（１２／１５）串本町の橋杭海水浴場では、イルミネーションなどで周辺の夜を彩るイベントが行われています。\n・イベント初日となったこの日、串本町の橋杭海水浴場では、およそ１１万球のＬＥＤ電球を使ったイルミネーションが一斉に点灯し、全長およそ２５０メートルの松の並木道が青と白の光に照らされました。\n・くしもとイルミネーションは来年２月２８日まで行われます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -362,9 +369,16 @@
     "summary": "・暖冬や雨の影響で、収穫期を迎えた和歌山県紀南地方の温州ミカンに傷みや腐りが発生する被害が出ている。\n・お歳暮にミカン／田辺　「紀菜柑」。\n・ハート形のミカン／上富田の森さん発見。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 14,
+    "importance_score": 29,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "紀南地方／暖冬と雨 ミカン直撃／出荷できず廃棄相次ぐ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11OUxDNzBBNEdaV0lPdjVQeUZCMU56Zmw3Nk51YjktMUpFRWhUT1Z5RU1HZk9TWXVDOXhUSEk1RkhtRHdFb25yWlB1ZUdVRzA?oc=5",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-15 14:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -485,6 +499,19 @@
   },
   {
     "article_date": "2026-12-15",
+    "title": "すさみ町でいちご園オープン",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89190",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-15 13:35",
+    "summary": "・すさみ町でいちご園オープン。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
     "title": "「ベストツーリズムビレッジ」に上士幌町、山古志、越前市白山、野沢温泉村、北山村、小値賀町、与論町を認定",
     "url": "https://www.travelnews.co.jp/news/kankou/2026121512452151564.html",
     "source": "トラベルニュース",
@@ -492,9 +519,9 @@
     "summary": "・世界観光機関（ＵＮ Ｔｏｕｒｉｓｍ）は12月10日、今年の「ベストツーリズムビレッジ（ＢＴＶ）」49地域を認定した。\n・日本からは北海道上士幌町、新潟県山古志、福井県越前市白山地区、長野県野沢温泉村、和歌山県北山村、長崎県小値賀町、鹿児島県与論町の７地域が選定。\n・ＢＴＶは、観光を通じた自然・文化遺産の保全などで持続可能な観光地域づくりに取り組む優良な地域を認定するもので、２０２１年にスタート。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -505,9 +532,16 @@
     "summary": "・和歌山県白浜町の白良浜海水浴場の海開きを、これまでの５月から、来年度は大型連休前の４月に前倒しする条例案が、町議会で、全会一致で可決されました。\n・可決された条例改正案は、白浜町が「本州で最も早い」とする白良浜海水浴場の海開きについて、可能になる時期を、来年度に限って試験的に、従来の「５月１日」から「４月１日」に前倒しするものです。\n・白浜町によりますと、来年の海開きは、大型連休前を検討しているといい、海水浴客をさらに呼び込んで、４０万人の大台を目指すとしています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「本州で最も早い海開き」１カ月前倒しして４月１日に 和歌山・白浜町が条例改正案を可決",
+        "url": "https://news.yahoo.co.jp/articles/9fb9b95aa928933aed8dddb768ceab30048208b2",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 12:23"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -656,9 +690,16 @@
     "summary": "・和歌山県の南東部、北山村の人口は約370人。\n・泉清久村長は「他市町との合併など論外。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "人口370人の和歌山・北山村「合併など論外」 じゃばらと筏で生きる",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YYlFLRTFiWWNHWE1pVTUzYTJMWF85SksxWDN1dWp1S29fRTJmSXQ3UUFPdDJsOWNZNjZLNWgtN2NlNGNpczNueXZMV0pUR3pvVmVFbHVubVh3cWp3ZjNSNHVYS0Y0dGtOaDh1Yg?oc=5",
+        "source": "日本経済新聞",
+        "published_at": "2026-12-15 05:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",

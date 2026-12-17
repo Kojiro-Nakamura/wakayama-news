@@ -627,9 +627,16 @@
     "summary": "・みなべ町は、役場庁舎の移転も含めた整備に向け、町民アンケートを行っている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 5,
+    "importance_score": 20,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "庁舎整備で町民アンケート／１２月１５日まで みなべ町",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6QUNJYzJ3cXhRREhKTVQ2dkRhT1dTN0VnN1ZVVUNBN2dNT0dGeks2bFZFTUZkejFyTnNScTVlX1ZOcFU4ck5iMy1UeGd1N00?oc=5",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-11-27 14:30"
+      }
+    ]
   },
   {
     "article_date": "2026-11-27",

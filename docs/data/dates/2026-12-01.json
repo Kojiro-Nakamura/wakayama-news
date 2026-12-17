@@ -537,6 +537,8 @@
     "summary": "・上富田町学校給食センター調理等業務委託事業者の選定結果について",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "上富田町学校給食センター調理等業務委託事業者の選定結果について",
@@ -544,9 +546,7 @@
         "source": "上富田町",
         "published_at": "2026-12-01 14:03"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-01",

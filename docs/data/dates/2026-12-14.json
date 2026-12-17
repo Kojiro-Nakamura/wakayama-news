@@ -204,9 +204,9 @@
     "summary": "・昨年度の出場チームおよび判明分の出場チームを元に暫定リーグ表を作成しました。\n・今年度のリーグ編成情報の提供お待ちしています。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-14",
@@ -230,7 +230,7 @@
     "summary": "・㊗️10万再生！高野山の精進料理を酷評するスペイン人女性🇪🇸の末路。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 48,
+    "importance_score": 63,
     "is_featured": true,
     "related_articles": [
       {
@@ -248,6 +248,12 @@
       {
         "title": "高野山の精進料理に「吐きそう」の動画、スペイン出身の女性が日本語で謝罪 実際に何と言っていたか",
         "url": "https://spain-press.com/2026/12/13/koyasan-shojin-ryori-video-spanish-woman-japanese-apology-what-she-said-2026/",
+        "source": "スペインプレス",
+        "published_at": "2026-12-14 07:55"
+      },
+      {
+        "title": "高野山の精進料理に「吐きそう」の動画、スペイン出身の女性が再び謝罪 実際に何と言っていたか",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMUlDR2xoMVdVeUpGYWhoWUVGMVFMaXNFa2lKOXNVMkpyMmRzUXhZTXpPVG53Mm5sVkRwSXRTNHI3Q2haM0plU2pNdTlybWRna1l4bzFhdG1uNmpQQldnWVV6M1hDSVVOSk96VUVsZjhTNUsxZ1hiZm1tUnlfQzdxUmF3VmktalVnNXdscmJqaXZUQ3NkOUFiOHo0NVdHd1ozOTJRQnppTjBFQmxuakd2YVFB?oc=5",
         "source": "スペインプレス",
         "published_at": "2026-12-14 07:55"
       }
@@ -599,12 +605,18 @@
     "summary": "・【店舗】白浜町テナント。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
     "related_articles": [
       {
         "title": "白浜町で防災イベント",
         "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89185",
+        "source": "テレビ和歌山",
+        "published_at": "2026-12-14 13:00"
+      },
+      {
+        "title": "白浜町で防災イベント",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qMC1OclFXZXRIeGp5UzYyekM3V3lxTmQ1MXBlWFM2YTMyc0RNcmVTLVhrS2VSUHFVa2tQRWZYMlpWa1VMSDFPRkZUUnlra0pfZmpKTTZiclJQWlFoUGJuUzAtczI?oc=5",
         "source": "テレビ和歌山",
         "published_at": "2026-12-14 13:00"
       }
