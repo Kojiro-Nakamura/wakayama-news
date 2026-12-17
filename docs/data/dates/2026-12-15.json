@@ -8,9 +8,9 @@
     "summary": "・和歌山でファシリテーション勉強会 噛み合わない議論解消目指す（和歌経写真ニュース）。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -67,9 +67,16 @@
     "summary": "・今月からオープンしているのは、すさみ町周参見のホテル ベルヴェデーレのいちご園「すさみんのいちご畑」です。\n・宿泊客や、この地方を訪れる観光客らに気軽に短時間で楽しめるものをと、令和５年にオープン、およそ３０００平方メートルの敷地にビニールハウスが２棟あり、今年は、「紅ほっぺ」や「おいＣベリー」など８種類が栽培されています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "いちご園オープン 白い実の「天使のいちご」など8種類を栽培 和歌山県すさみ町（テレビ和歌山）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRkRaaHdoeE56VHJvVllyb1Q4OFNtODJlTWVoSUdZVl9lMTg3M3RNVUltR1E1VV9LN3R0OHV6cFF2MV9iRVQ5NmN2RWVBR0p3dHoza0haQmo3c0JKS3hkVFcwTGQzZFhHVUpHaWgwYnJwOEFjcGZ2ZWs0RWN1OFk?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 18:20"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -80,9 +87,9 @@
     "summary": "・和歌山と奈良、三重県にまたがる世界遺産「紀伊山地の霊場と参詣道」。\n・南こうせつは3年前の秋、真言密教の聖地「高野山」での祈りのうたコンサートを成功させ、今回は同じ和歌山県にあるもうひとつの聖地「熊野」でのコンサートを実現させた。\n・南こうせつさんが、古人も歩いた熊野への参詣道、熊野古道を歩き、その歴史医を体感します。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -106,8 +113,41 @@
     "summary": "・「高野山」のニュースに関連する多様な意見や考え、感想が集まる場所です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "自衛隊も参加 「和歌山城クリーン作戦」 お城で年末の大掃除 和歌山市（テレビ和歌山）",
+    "url": "https://news.yahoo.co.jp/articles/f77f1cd3377eff637023f0164b7b7d106da967d9",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 17:16",
+    "summary": "・和歌山市のシンボル和歌山城で、今日、自衛隊員らが参加した年末の大掃除が行われました。\n・「和歌山城クリーン作戦」と題したこの活動は和歌山市が毎年行っているもので、今年も、大阪府和泉市の陸上自衛隊信太山駐屯地から隊員およそ７０人が参加し、地元企業や団体の職員らとともに和歌山城公園内の清掃にあたりました。\n・澤井英俊広報陸曹は「市民にも観光客にもきれいな和歌山城を楽しんでもらえたら」と話していました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "自衛隊や団体による「和歌山城クリーン作戦」実施",
+        "url": "https://news.wbs.co.jp/222463",
+        "source": "WBS和歌山放送ニュース",
+        "published_at": "2026-12-15 03:32"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "「デジタルノマド」インターネットを活用して場所にとらわれずに働く人たちと交流 和歌山県那智勝浦町（テレビ和歌山）",
+    "url": "https://news.yahoo.co.jp/articles/0870de94eab1c5d0eb05e793f45742af8525192f",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-15 17:16",
+    "summary": "・インターネットを活用して、場所にとらわれずに働く人たち「デジタルノマド」を国内外から受け入れ、交流を深めるイベントがこのほど、那智勝浦町で開かれました。\n・このイベント「那智勝浦デジタルノマドリトリート」は、町が去年に続いて開いたもので、５日間の日程で行われ、アメリカやブラジル、スイスなど７か国から１０人が参加しました。\n・堀順一郎町長は「那智勝浦町で積んだ色んな体験を、インターネットで全世界に発信してほしい。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {
@@ -119,6 +159,8 @@
     "summary": "・和歌山市・けやき大通りイルミネーション周辺のスポットを巡り、 謎を解き明かす「妖怪ナゾトキラリー」開催！",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山市・けやき大通りイルミネーション周辺のスポットを巡り、謎を解き明かす「妖怪ナゾトキラリー」開催！",
@@ -126,9 +168,7 @@
         "source": "ライブドアニュース",
         "published_at": "2026-12-15 17:00"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -178,9 +218,16 @@
     "summary": "・ミキ昴生、和歌山公演前に食べた豚骨醤油ラーメンを絶賛⇒「うまいー！ニンニクが効いてる！」（ハフポスト日本版）。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 0,
-    "is_featured": false
+    "importance_score": 15,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "ミキ昴生、和歌山公演前に食べた豚骨醤油ラーメンを絶賛⇒「うまいー！ニンニクが効いてる！」（ハフポスト日本版）",
+        "url": "https://news.yahoo.co.jp/articles/b84a012de7bd9ed4ce9670e65aecf58c4e96fbbc",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-15 16:46"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -191,9 +238,9 @@
     "summary": "・和歌山市公式PRキャラクター「わかおしっ」グッズを販売開始！",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -242,6 +289,19 @@
   },
   {
     "article_date": "2026-12-15",
+    "title": "くしもとイルミネーション2026",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89192",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-15 16:18",
+    "summary": "・（１２／１５）串本町の橋杭海水浴場では、イルミネーションなどで周辺の夜を彩るイベントが行われています。\n・イベント初日となったこの日、串本町の橋杭海水浴場では、およそ１１万球のＬＥＤ電球を使ったイルミネーションが一斉に点灯し、全長およそ２５０メートルの松の並木道が青と白の光に照らされました。\n・くしもとイルミネーションは来年２月２８日まで行われます。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
     "title": "【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方",
     "url": "https://news.yahoo.co.jp/articles/fd063141f32ccfd124bf3bb6cd9c2d0a51bb1b5b/images/000",
     "source": "Yahoo!ニュース",
@@ -249,6 +309,8 @@
     "summary": "・【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【ヤフコメで話題】「高野山の精進料理を巡る異文化理解」「批判的な発言への反発も」 - 宿坊体験と食文化の受け止め方",
@@ -256,9 +318,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-15 15:14"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -387,9 +447,9 @@
     "summary": "・「浦神ロケット公園」に／公式見学場の旧小学校。\n・１月22日午後打ち上げ　小型ロケット「カイロス４号機」、和歌山・串本。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -400,6 +460,8 @@
     "summary": "・ルシア・ペレス・パラのXから（日刊スポーツ）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 48,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "高野山の精進料理を「吐きそう」と酷評 スペイン人選手、謝罪でさらなる批判招き再謝罪",
@@ -419,9 +481,20 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-15 12:40"
       }
-    ],
-    "importance_score": 48,
-    "is_featured": true
+    ]
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "「ベストツーリズムビレッジ」に上士幌町、山古志、越前市白山、野沢温泉村、北山村、小値賀町、与論町を認定",
+    "url": "https://www.travelnews.co.jp/news/kankou/2026121512452151564.html",
+    "source": "トラベルニュース",
+    "published_at": "2026-12-15 12:47",
+    "summary": "・世界観光機関（ＵＮ Ｔｏｕｒｉｓｍ）は12月10日、今年の「ベストツーリズムビレッジ（ＢＴＶ）」49地域を認定した。\n・日本からは北海道上士幌町、新潟県山古志、福井県越前市白山地区、長野県野沢温泉村、和歌山県北山村、長崎県小値賀町、鹿児島県与論町の７地域が選定。\n・ＢＴＶは、観光を通じた自然・文化遺産の保全などで持続可能な観光地域づくりに取り組む優良な地域を認定するもので、２０２１年にスタート。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-15",
@@ -491,9 +564,9 @@
     "summary": "・岩出市内にずっと行きたいと思っていたお店があった。\n・頭に浮かんだのが、中学時代に何度も通ったボリューム満点のクレープのお店だった。\n・「岩出にはない本格的な店を作りたい」と奮起し、約１年間、各地で食べ歩いて理想のクレープを研究。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -570,9 +643,9 @@
     "summary": "・【和歌山市】12/15 最高13℃、冷え込み、昼間もくもりの予想【朝版】。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -751,19 +824,6 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 23,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-15",
-    "title": "自衛隊や団体による「和歌山城クリーン作戦」実施",
-    "url": "https://news.wbs.co.jp/222463",
-    "source": "WBS和歌山放送ニュース",
-    "published_at": "2026-12-15 03:32",
-    "summary": "・和歌山市の和歌山城で、きょうとあすの２日間にわたり、自衛隊や各種団体による美化活動「和歌山城クリーン作戦」が行われました。\n・この取り組みは、普段は清掃が困難な石垣の除草や天守閣の屋根の掃除などを行い、和歌山城の美観を保とうと、和歌山市が主催するもので、今回で３４回目です。\n・また１５日は午前７時半から午前１１時まで清掃活動が行われ、このうち、午前１０時ごろからは、砂の丸広場で近隣の園児たちを対象とした自衛隊車両の試乗体験も予定されています。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 14,
     "is_featured": false,
     "related_articles": []
   },

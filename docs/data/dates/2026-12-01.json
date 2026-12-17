@@ -505,6 +505,8 @@
     "summary": "・「上富田町は住みやすい街・駅なのか？」を調べるため、安全性、便利さ、豊かさ、将来性で住みやすさを点数化およびランキングにしました。\n・上富田町は人口が15,683人と、都道府県内では18位（全30市区町村）で、都道府県内では中規模の自治体です。\n・⇧押し上げ要因：53.69点の「安全性」⇩押し下げ要因：46.82点の「豊かさ」。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 51,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "北山村は和歌山県において15位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
@@ -517,9 +519,33 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFdiTklwa2Z0dFpwbXJZTzlMTzJEeTBxVEVYRVhHZl83b09xWFRWOG0zcDZ4OXZza1dtbGJiRDd1Tk8xRDZfOVRNdmdZQ3k5Q01va0NxdnV5SkRCa1ROTnZqUkNTQWVfbXZldkVSMkZ3SDczVDVTNkQ4MWx3V3ZQNVZTT0JzekozYVZfMVUyenhER3F5bXRwVDZnOXhpZVQ2aXlleVBrZUxucGZ0ak1wSlI0MGJELS1mdUJ4SFVKZHIySDhPNHc?oc=5",
         "source": "ダイヤモンド不動産研究所",
         "published_at": "2026-12-01 00:00"
+      },
+      {
+        "title": "上北山村は奈良県において24位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
+        "url": "https://diamond-fudosan.jp/list/sumiyasuimachi-ranking/livable/%E5%A5%88%E8%89%AF%E7%9C%8C/%E4%B8%8A%E5%8C%97%E5%B1%B1%E6%9D%91",
+        "source": "ダイヤモンド不動産研究所",
+        "published_at": "2026-12-01 17:00"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-01",
+    "title": "上富田町学校給食センター調理等業務委託事業者の選定結果について",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXBtWXMtR3lBb2RlVnZsSk1rSUhuOXMtYjV5SnVIbTExVVNENzNVZzhnZ2lLMDN5SUlyOUE4ZXpMNmx6c2lGaEQydEZXZnJ0emhCbF9HM0RKWVpLdkhCWDk3MUxVVW5OcHNCRmRvZ3BxcW1QbkJrOTNnSjdlWllUX05uYlR6aUg1YUplVFRkZzI?oc=5",
+    "source": "上富田町",
+    "published_at": "2026-12-01 17:00",
+    "summary": "・上富田町学校給食センター調理等業務委託事業者の選定結果について",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "上富田町学校給食センター調理等業務委託事業者の選定結果について",
+        "url": "http://www.town.kamitonda.lg.jp/soshiki/kyoiku/kurashi/kyoiku_bunka/kyuusyoku/5464.html",
+        "source": "上富田町",
+        "published_at": "2026-12-01 14:03"
       }
     ],
-    "importance_score": 36,
+    "importance_score": 15,
     "is_featured": false
   },
   {
@@ -832,26 +858,6 @@
   },
   {
     "article_date": "2026-12-01",
-    "title": "上富田町学校給食センター調理等業務委託事業者の選定結果について",
-    "url": "http://www.town.kamitonda.lg.jp/soshiki/kyoiku/kurashi/kyoiku_bunka/kyuusyoku/5464.html",
-    "source": "上富田町",
-    "published_at": "2026-12-01 14:03",
-    "summary": "・上富田町では、上富田町学校給食センターの調理関連業務（調理、配送、洗浄、ゴミ・残渣処理、施設清掃等）について、効率的な事業運営を行うため、民間事業者へ委託します。\n・調理業務の衛生管理、安全性を確保するとともに、経営能力や技術能力等を求めるため、公募型プロポーザル方式により契約の相手方となる事業者の選定をおこないました。\n・上富田町学校給食センター〒649-2105和歌山県西牟婁郡上富田町朝来3871-16電話番号：0739-33-9490　ファックス：0739-33-9495。",
-    "summary_type": "auto",
-    "category": "地域・一般",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "上富田町学校給食センター調理等業務委託事業者の選定結果について",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXBtWXMtR3lBb2RlVnZsSk1rSUhuOXMtYjV5SnVIbTExVVNENzNVZzhnZ2lLMDN5SUlyOUE4ZXpMNmx6c2lGaEQydEZXZnJ0emhCbF9HM0RKWVpLdkhCWDk3MUxVVW5OcHNCRmRvZ3BxcW1QbkJrOTNnSjdlWllUX05uYlR6aUg1YUplVFRkZzI?oc=5",
-        "source": "上富田町",
-        "published_at": "2026-12-01 14:02"
-      }
-    ]
-  },
-  {
-    "article_date": "2026-12-01",
     "title": "扇ヶ浜海水浴場で清掃活動 自動車整備業界のメンバー 和歌山県田辺市（テレビ和歌山）",
     "url": "https://news.yahoo.co.jp/articles/e714cbdf4bb944993ff441eeb1824dca2e3169cb",
     "source": "Yahoo!ニュース",
@@ -963,7 +969,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 42,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "熊野古道紀伊路の魅力発信 広域周遊の語り部養成",

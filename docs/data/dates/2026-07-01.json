@@ -21,8 +21,15 @@
     "summary": "・昨年の平均所得1246万円 県議の資産など公開、和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 5,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 20,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "昨年の平均所得1246万円 県議の資産など公開、和歌山",
+        "url": "https://www.agara.co.jp/article/654719",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-07-01 16:00"
+      }
+    ]
   }
 ]

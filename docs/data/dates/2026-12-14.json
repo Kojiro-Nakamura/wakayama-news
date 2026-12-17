@@ -197,6 +197,19 @@
   },
   {
     "article_date": "2026-12-14",
+    "title": "第10回 和歌山県 WFA U-13サッカーリーグ2026（11人制/8人制）12/12結果更新！次戦12/19.20 未判明分の情報募集",
+    "url": "https://www.juniorsoccer-news.com/posts/post-1927976",
+    "source": "Green Card ニュース",
+    "published_at": "2026-12-14 18:59",
+    "summary": "・昨年度の出場チームおよび判明分の出場チームを元に暫定リーグ表を作成しました。\n・今年度のリーグ編成情報の提供お待ちしています。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-14",
     "title": "和歌山・白浜沖から流出の浮き漁礁、44㌔離れたすさみ沖の海上で回収 原因調査へ",
     "url": "https://www.sankei.com/article/20261214-32OT3KYR3RPC3EFA2TXILYJ7LA/?outputType=asynd",
     "source": "産経ニュース",
@@ -217,6 +230,8 @@
     "summary": "・㊗️10万再生！高野山の精進料理を酷評するスペイン人女性🇪🇸の末路。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 48,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【和歌山】高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",
@@ -236,9 +251,7 @@
         "source": "スペインプレス",
         "published_at": "2026-12-14 07:55"
       }
-    ],
-    "importance_score": 48,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -262,7 +275,7 @@
     "summary": "・南部リトルシニア優勝／中学硬式野球　由良町長杯。\n・【速報】広島が立命・西野（和歌山県出身）を２位指名　プロ野球ドラフト。\n・県代表で「甲子園」へ　ボートレース、和歌山県上富田出身の田上選手。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 77,
+    "importance_score": 92,
     "is_featured": true,
     "related_articles": [
       {
@@ -288,6 +301,12 @@
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ILU52QmhBd1hTNEROT3ZGQXFUVDVYVmstR2tHMUNjSW4tbnZJeFg2SmRwV1RsckZTYmk3Y1Y1NDdiSlUxNjdQU2hyR3hseUpQZ2RQM1NwTV9MZWc4aWRaY2hDdkxIakJfN013SmJoUmJPOFNLLWYtMGltd2VRY3M?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-14 16:25"
+      },
+      {
+        "title": "県ゆかりの選手紹介　プロ野球、和歌山市で企画展",
+        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow725208",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-14 14:30"
       }
     ]
   },
@@ -320,9 +339,9 @@
     "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-14",
@@ -567,9 +586,9 @@
     "summary": "・(BTV2026セレモニー時の写真(長野県野沢温泉村、鹿児島県与論町))。\n・日本からは、北海道上士幌町、新潟県山古志、福井県越前市白山地区、長野県野沢温泉村、和歌山県北山村、長崎県小値賀町、鹿児島県与論町の７地域が認定され、日本のベストツーリズムビレッジ認定地域は19地域となりました。\n・BTVは、持続可能な開発目標（SDGs）に沿って、観光を通じた自然・文化遺産の保全等により、持続可能な観光地域づくりに取り組む優良な地域を認定するUN Tourismのプロジェクトで、2021年から始まりました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-14",
