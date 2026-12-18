@@ -8,6 +8,8 @@
     "summary": "・表彰状を手にする「一般社団法人しろにし」代表理事の楠部睦美さん（左）と国土交通省近畿地方整備局の建政部長の山川修さん（和歌山経済新聞）。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 45,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "有田川町の「しろにし」が国交省「地域づくり表彰」に 地域課題をレスキュー",
@@ -20,10 +22,14 @@
         "url": "https://wakayama.keizai.biz/photoflash/8146/",
         "source": "和歌山経済新聞",
         "published_at": "2026-12-17 22:04"
+      },
+      {
+        "title": "有田川町の「しろにし」が国交省「地域づくり表彰」に 地域課題をレスキュー（みんなの経済新聞ネットワーク）",
+        "url": "https://news.yahoo.co.jp/articles/d426a208a2b2cbaec9aa71194451b35e73a434f3?source=rss",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-17 22:00"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-17",
@@ -34,9 +40,9 @@
     "summary": "・日本プロスポーツ協会は１７日、２０２６年度の内閣総理大臣杯日本プロスポーツ大賞に、フィギュアスケートのペアでミラノ・コルティナ五輪金メダルの「りくりゅう」こと三浦璃来さんと木原龍一さんを選出した＝都内　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -47,9 +53,9 @@
     "summary": "・小学生が新年の縁起物「宝来」づくり 和歌山 高野町。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -60,9 +66,9 @@
     "summary": "・和歌山電鉄「にゃんダーランドin和歌山」入り口を披露 和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -73,9 +79,9 @@
     "summary": "・第６回全日本マスボクシング選手権大会で優勝した和歌山市の小学１年の男子児童が、きょう（１７日）、尾﨑太郎(おざき・たろう)市長を表敬訪問し、活躍を報告しました。\n・大会は、今年（２０２６年）１０月に札幌市で開かれたもので、星選手は、「ゴールデンキッズ小学低学年男子の部１２５センチまで」の階級に初出場して、優勝しました。\n・この階級で、小学１年生が優勝するのは初めてで、和歌山市の小学生の優勝も初めてです。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -218,7 +224,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 32,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ペット火葬費三たび削除 「住民に理解されない」和歌山県白浜町議会（紀伊民報）",
@@ -360,6 +366,19 @@
   },
   {
     "article_date": "2026-12-17",
+    "title": "南海フェリー存続に向けて和歌山県や徳島県などの協議会初会合",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261217de93119",
+    "source": "NHKニュース",
+    "published_at": "2026-12-17 17:31",
+    "summary": "・南海フェリー存続に向けて和歌山県や徳島県などの協議会初会合。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 8,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-17",
     "title": "カモを放たれる愛子さま",
     "url": "https://wakayama.keizai.biz/gpnews/1779980/",
     "source": "和歌山経済新聞",
@@ -432,9 +451,9 @@
     "summary": "・【全文】和歌山市にモスク？ 秩序ある多文化共生のまちづくりについて（令和8年12月定例会 一般質問）。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -445,9 +464,9 @@
     "summary": "・に加え、執筆活動やテレビ出演など、幅広い分野で活躍されています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -562,9 +581,9 @@
     "summary": "・振り返る ２０２６年紙面から（１）／産業・経済／カイロス４号機打ち上げへ",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 8,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -575,6 +594,8 @@
     "summary": "・「温泉総選挙2026」で和歌山県内4つの温泉地・施設が上位ランクイン！歴史・泉質・絶景など多彩な温泉の魅力を紹介。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「温泉総選挙2026」で和歌山県内4つ...｜Release No.3139223｜eltha（エルザ）",
@@ -582,9 +603,7 @@
         "source": "eltha",
         "published_at": "2026-12-17 13:17"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-17",
@@ -621,9 +640,9 @@
     "summary": "・［和歌山県公式］和歌山県では、県立南紀熊野ジオパークセンターにおいて、2026年12月25日（金）から2027年1月11日（月・祝）まで、冬休み特別イベント「南紀熊野ジオパーククイズラリー」を開催します。\n・本イベントは、中学生以下を対象に、センター内に隠された5つのクイズに挑戦する企画です。\n・館内の展示をヒントに答えを考えながら、南紀熊野ジオパークについて楽しく学ぶことができます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -634,9 +653,9 @@
     "summary": "・犠牲者２６人へ、鎮魂の祈り。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",
@@ -667,9 +686,9 @@
     "summary": "・夏の甲子園、激闘を振り返る企画 智弁和歌山と健大高崎の選手ら。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",

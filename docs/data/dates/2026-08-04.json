@@ -60,6 +60,8 @@
     "summary": "・組み合わせ決まる 15日開幕の和歌山県高校野球新人戦。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 20,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "組み合わせ決まる 15日開幕の和歌山県高校野球新人戦",
@@ -67,8 +69,6 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-08-04 14:33"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": true
+    ]
   }
 ]

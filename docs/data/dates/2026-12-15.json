@@ -179,6 +179,19 @@
   },
   {
     "article_date": "2026-12-15",
+    "title": "大地踏みしめるゴキブリ像 過疎地に訪問客呼ぶ、奈良",
+    "url": "https://www.sanyonews.jp/photo/detail?article_id=1904881",
+    "source": "山陽新聞",
+    "published_at": "2026-12-15 17:00",
+    "summary": "・奈良県上北山村の林泉寺にある「護鬼佛理天」。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-15",
     "title": "化学者の宇恵誠さんら７人受賞 26年度県文化表彰",
     "url": "https://wakayamashimpo.co.jp/2026/12/20261215_140386.html",
     "source": "わかやま新報",
@@ -474,9 +487,9 @@
     "summary": "・和歌山県田辺市湊にある居酒屋「酒菜処　ｓｕｓｈｉｈｉｄｅ（すしひで）」（小西英旭店主）は２５日、「日本酒の会　クリスマス」を開く。\n・【お店情報】田辺市湊９の１５　営業：午後５時半〜１０時　日曜定休　電話０７３９・３４・２６１３。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -487,6 +500,8 @@
     "summary": "・アジア大会でも採用されたパデル競技のスペイン人選手ルシア・ペレス・パラが15日までに自身のXを更新。\n・観光で訪れた和歌山・高野山の精進料理を吐き出したり、不適切な動画をSNSにアップしたことなどを謝罪した。\n・精進料理に関する私の言動は、神聖な場所である高野山、何世紀にもわたって受け継がれてきた仏教の伝統、そして日本文化に対する、著しく敬意を欠くものでした」と記した。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 69,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "高野山の精進料理吐き出し動画で炎上…パデル競技スペイン人選手が謝罪「著しく敬意を欠くもの」 (日刊スポーツ)",
@@ -512,9 +527,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-15 12:40"
       }
-    ],
-    "importance_score": 69,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-15",

@@ -41,9 +41,9 @@
     "summary": "・今回、和歌山エリアでつけ麺がうまいと言われているお店のランキングをまとめてみました。\n・【店舗情報】住所：和歌山県岩出市中迫157最寄駅：岩出駅受賞・選出歴：ー。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-16",
@@ -54,6 +54,8 @@
     "summary": "・全国各地で相次ぐクマの被害を受け、和歌山県は、ツキノワグマの管理計画で人や農作物への被害を防ぐために設定されている捕獲数の上限を生息数の8％（約37頭）から14.5％（約68頭）へ引き上げる方針を示した。\n・昨年10月に策定された管理計画では、捕獲数は生息数の8％を上限とし、人の活動がほとんどなくクマが生息する「コア生息地」と、農林水産業など人の活動が盛んな「防除地域」を設定した。\n・人の生活圏に侵入しないよう積極的な対策を実施し、捕獲数の上限は「生息数の8％」から「生息数の14.5％」に引き上げる。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 27,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県、クマ捕獲上限を生息数の14.5%に引き上げ 被害増加受け来年4月から適用",
@@ -61,9 +63,7 @@
         "source": "産経ニュース",
         "published_at": "2026-12-16 19:10"
       }
-    ],
-    "importance_score": 27,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-16",
@@ -471,6 +471,19 @@
   },
   {
     "article_date": "2026-12-16",
+    "title": "日高川オランジェット完成！このお土産を通じて我々の町のこと知って下さい｜和歌山",
+    "url": "https://camp-fire.jp/projects/985876/view",
+    "source": "CAMPFIRE (キャンプファイヤー)",
+    "published_at": "2026-12-16 17:00",
+    "summary": "・私たちは和歌山県日高川町の日高川ブランド育成プロジェクトです。\n・このオランジェットを通じて、一人でも多くの和歌山の方が「地元にこんな良いお土産ができた」と誇りを持ってくれること、そして、県外の方に日高川に興味を持って頂き、中から外から日高川が盛り上がることが目標です。\n・私たちの住む日高川町は和歌山県中部を流れる日本一長い二級河川「日高川」に沿った東西約35kmの町で、総面積の9割が森林の自然豊かな場所であり、下流地域では柑橘栽培をはじめとする農業が盛んで、流域全体での紀州備長炭の生産などが行われています。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-16",
     "title": "紀州材 もっと利用を 4市町に要望書、和歌山県木材推進協（紀伊民報）",
     "url": "https://news.yahoo.co.jp/articles/ef2b2fa53813bfb3fba54ca66ab1f884752bf8b9",
     "source": "Yahoo!ニュース",
@@ -725,9 +738,9 @@
     "summary": "・親子で楽しめるイベント「すくすくフェスタ２０２６」（実行委員会主催）が２３日、和歌山県上富田町南紀の台の「よってって南紀の台ホール」で開かれる。\n・和歌山県南部のニュースをお届けします。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-16",
@@ -767,6 +780,19 @@
         "published_at": "2026-12-16 10:46"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-16",
+    "title": "ニトリ／岩手県「宮古マリンコープDORA店」和歌山県「御坊店」2店舗同時オープン",
+    "url": "https://www.ryutsuu.biz/store/s121644.html",
+    "source": "流通ニュース",
+    "published_at": "2026-12-16 13:32",
+    "summary": "・ニトリは12月18日、岩手県宮古市に「ニトリ 宮古マリンコープDORA店」を、和歌山県御坊市に「ニトリ 御坊店」をそれぞれオープンする。\n・また、12月17日にはフィリピン10店舗目となる「NITORI ロビンソン マグノリア店」をオープン。\n・さらに12月18日には、台湾79店舗目となる「NITORI ISS 万家福内湖店」もオープンする。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-16",
