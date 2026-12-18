@@ -317,6 +317,8 @@
     "summary": "・印南町は２１日、初めてとなる町文化賞の表彰式を同町印南の町公民館で開いた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 23,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "坂下さんら１３人を表彰／印南町文化賞",
@@ -324,9 +326,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-11-24 14:30"
       }
-    ],
-    "importance_score": 23,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-11-24",

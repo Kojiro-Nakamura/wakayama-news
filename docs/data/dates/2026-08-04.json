@@ -54,14 +54,21 @@
   {
     "article_date": "2026-08-04",
     "title": "組み合わせ決まる 15日開幕の和歌山県高校野球新人戦",
-    "url": "https://www.agara.co.jp/article/669390",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtcUxaVTJtQmZVOVdZLVZwMTcxQVZYNjdYYjl6Y2t1SkhQN3kzUjhhbHVMeXpzQnRYazNNY3phd1dVWXZqZGIyMkhkRkV5Z0k?oc=5",
     "source": "AGARA 紀伊民報",
-    "published_at": "2026-08-04 14:33",
-    "summary": "・和歌山県高校野球連盟は、１５日に開幕する県高校野球新人戦の組み合わせを発表した。\n・智弁和歌山が優勝　耐久破る、３年連続で甲子園、第１０８回全国高校野球選手権和歌山大会。\n・大会初！本校・分校対決　龍神が南部を打撃戦で制す　第１０８回全国高校野球選手権和歌山大会。",
+    "published_at": "2026-08-04 16:00",
+    "summary": "・組み合わせ決まる 15日開幕の和歌山県高校野球新人戦。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 23,
-    "is_featured": true,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "組み合わせ決まる 15日開幕の和歌山県高校野球新人戦",
+        "url": "https://www.agara.co.jp/article/669390",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-08-04 14:33"
+      }
+    ],
+    "importance_score": 20,
+    "is_featured": true
   }
 ]
