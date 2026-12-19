@@ -655,9 +655,9 @@
     "summary": "・橋本市公式LINEに拡張機能を導入し、令和5年3月23日からリニューアルしました。\n・※登録していただいた情報は、LINE以外には使用せず、安全に保護されますので、安心してご登録ください。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-11-16",
