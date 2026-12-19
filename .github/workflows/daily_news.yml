@@ -9,18 +9,23 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-news-publish
+  cancel-in-progress: false
+
 jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
       - name: リポジトリをチェックアウト
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Pythonのセットアップ
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
           cache: 'pip'
@@ -40,11 +45,27 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          git config --local http.lowSpeedLimit 1000
+          git config --local http.lowSpeedTime 60
           git add docs/
           if git diff --staged --quiet; then
             echo "変更はありませんでした（新着記事なし）"
           else
             git commit -m "chore: 和歌山デイリーニュース自動更新 [$(date +'%Y-%m-%d %H:%M')]"
-            git pull --rebase origin main
-            git push origin main
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push origin main; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "git pull/push failed after 3 attempts" >&2
+                exit 1
+              fi
+              if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then
+                echo "git rebase conflict detected; aborting retries" >&2
+                exit 1
+              fi
+              wait_sec=$((attempt * 15))
+              echo "git pull/push failed (attempt ${attempt}/3). Retrying in ${wait_sec}s..."
+              sleep "$wait_sec"
+            done
           fi
