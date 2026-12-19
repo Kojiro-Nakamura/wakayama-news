@@ -1,6 +1,414 @@
 [
   {
     "article_date": "2026-12-19",
+    "title": "産卵防止ネットを無償提供 クビアカツヤカミキリ対策で和歌山県田辺市",
+    "url": "https://www.agara.co.jp/article/728936",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・所有者不明の園地対策へ　クビアカ拡大防止で、和歌山県。\n・和歌山県が対策本部設置へ　全庁挙げて取り組み、クビアカツヤカミキリ。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "産卵防止ネット 無償提供 クビアカ対策で和歌山県田辺市",
+        "url": "https://www.47news.jp/15403161.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-19 14:30"
+      },
+      {
+        "title": "産卵防止ネット 無償提供　クビアカ対策で和歌山県田辺市",
+        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow728936",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-19 14:30"
+      }
+    ],
+    "importance_score": 41,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "記念書籍を刊行 「田辺・弁慶映画祭の20年」、和歌山",
+    "url": "https://www.agara.co.jp/article/728494",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・最高賞に百武監督作品／第２０回　田辺・弁慶映画祭。\n・和歌山の魅力に感動／映画「つりこまち」出演者ら知事訪問。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 14,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "ＪＲ紀伊田辺駅／大きなヒツジ登場／チェーンソー彫刻／迎春支度",
+    "url": "https://www.agara.co.jp/article/728933",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・乗客を津波から守れ　ＪＲ西・東がはしご設置訓練、和歌山・田辺。\n・Copyright (C); 1996, 株式会社紀伊民報.All Rights Reserved.。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "施設代表に禁錮１年求刑 田辺の託児所女児死亡、和歌山",
+    "url": "https://www.agara.co.jp/article/728498",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・「事故防止に最大限努力」　乳児死亡事案で知事、和歌山県田辺市の保育施設。\n・夜の「子ども食堂」準備中　プロの料理､学習支援も､和歌山県田辺で8月オープン。\n・基準違反が常態化　女児死亡で検証委報告、和歌山県田辺の保育施設。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "施設代表に禁錮１年求刑 田辺の託児所女児死亡、和歌山（紀伊民報）",
+        "url": "https://news.yahoo.co.jp/articles/e5d5fca4ca5abed28f93aa372768cfd86c582ed4",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-19 16:25"
+      }
+    ],
+    "importance_score": 32,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "無花粉スギ７品種開発／花粉症対策で県林業試験場",
+    "url": "https://www.agara.co.jp/article/728931",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・林業「中川」が受賞　グッドキャリア企業アワード、和歌山県田辺。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 8,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "小沢Ｇ、自由党結成を表明／羽田氏「新たな結集軸」 （14:30）",
+    "url": "https://www.agara.co.jp/article/728905",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・小沢Ｇ、自由党結成を表明／羽田氏「新たな結集軸」 （14:30）。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "逮捕隊員「動画撮影した」／周囲に説明、役割捜査／陸自３尉死亡 （14:30）",
+    "url": "https://www.agara.co.jp/article/728903",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・逮捕隊員「動画撮影した」／周囲に説明、役割捜査／陸自３尉死亡 （14:30）。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 8,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "避難「ＴＫＢＢ」４８時間で／防災庁目標、関連死を抑止 （14:30）",
+    "url": "https://www.agara.co.jp/article/728902",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・避難「ＴＫＢＢ」４８時間で／防災庁目標、関連死を抑止 （14:30）。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "介護報酬改定、実質５％台／２７年度、過去最高引き上げ （14:30）",
+    "url": "https://www.agara.co.jp/article/728900",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・介護報酬改定、実質５％台／２７年度、過去最高引き上げ （14:30）。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "３度目「後発地震情報」／北海道別海町で震度５強 （14:30）",
+    "url": "https://www.agara.co.jp/article/728901",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・１８日午後９時５５分ごろ、北海道別海町で震度５強の地震があった。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "陸上競技の結果／県中学秋季大会 （14:30）",
+    "url": "https://www.agara.co.jp/article/728892",
+    "source": "紀伊民報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・５９団体２０５人出場／串本　最南端Ｇゴルフ大会。\n・田辺が上位 近畿へ　和歌山県高校新人卓球大会。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 14,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "巨人の泉口選手 ふるさと御坊で電子申告ＰＲ",
+    "url": "https://hidakashimpo.co.jp/?p=109899",
+    "source": "日高新報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・巨人の泉口友汰選手（２７）＝御坊市出身＝が１８日、御坊市役所で行われた確定申告ＰＲイベントに出演し、スマートフォンで確定申告ができる「電子申告ｅ―Ｔａｘ」を模擬体験した。\n・主催は御坊税務署、公益社団法人御坊納税協会。\n・泉口選手はユニホーム姿で登場し、担当者から入力手順の説明を受け、「今まで確定申告は難しそうなイメージでしたが、スマホで簡単にできそうです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "27日だけですけど、来てくださいね",
+    "url": "https://hidakashimpo.co.jp/?p=109891",
+    "source": "日高新報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・御坊市湯川町富安の家吉瑞季さん（２５）が２７日、美浜町吉原の松てるわ広場「松カフェ」で、一日限定のカフェ「ＣＡＦＦＩ（カッフィ）」を開く。\n・１０月で仕事を辞めて来月からの再就職まで、「無職の間」に人生の夢を一つ叶える。\n・メニューは「プレーン」「さつまいも」「チョコ」のパウンドケーキと焙煎コーヒーなどドリンクで、プレーンは１切れ２００円（店内２５０円、１本１０００円）、さつまいもは１切れ２３０円（店内２８０円、１本１３００円）、チョコは１切れ２８０円（店内３３０円、１本１５００円）で提供する（店内は肉球型の生クリーム添え、１本は端っこを含めて約７切れ分）。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "日高町議選 元職芝氏が出馬表明",
+    "url": "https://hidakashimpo.co.jp/?p=109895",
+    "source": "日高新報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・来月２６日告示、３１日投開票の日高町議会議員選挙へ１８日、無所属で元職の芝充彦氏（５５）＝高家＝が立候補を表明した。\n・芝氏は４期目途中の昨年６月、県議選立候補のため辞職。\n・ほかの現職９人は現段階で不出馬の意向を示しておらず、これで定数ちょうどの状態。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "御坊の元保育士 津村さんに社会教育功労大臣表彰",
+    "url": "https://hidakashimpo.co.jp/?p=109903",
+    "source": "日高新報",
+    "published_at": "2026-12-19 17:54",
+    "summary": "・２０２６年度社会教育功労者表彰（文部科学大臣表彰）の受賞者が決まり、元保育士で現在も地域サロンの運営などで活躍している御坊市藤田町吉田の津村節子さん（８６）が県内で唯一、選ばれた。\n・津村さんは１９５９年３月に南部高校を卒業後、市職員として市立保育園で勤務し、７４年４月にしらゆり保育園長、９６年７月には当時の４保育園の総合園長となり、幼児の健全育成と保護者支援に情熱を注いだ。\n・退職後も社会教育と地域コミュニティの振興に身を捧げ、市公民館運営審議会委員、社会教育委員、市立図書館協議会委員など幅広く活躍。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "筒香選手ら小学生にスポーツ教室 ７０人参加、和歌山",
+    "url": "https://www.chunichi.co.jp/article/1355623",
+    "source": "中日新聞Web",
+    "published_at": "2026-12-19 16:57",
+    "summary": "・ロケット部品で工作体験、和歌山　串本町の展示施設。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "筒香選手ら小学生にスポーツ教室 ７０人参加、和歌山 | 全国のニュース",
+        "url": "https://www.fukuishimbun.co.jp/articles/-/2776632",
+        "source": "福井新聞社",
+        "published_at": "2026-12-19 16:57"
+      },
+      {
+        "title": "筒香選手ら小学生にスポーツ教室",
+        "url": "https://www.fukuishimbun.co.jp/articles/-/2776633",
+        "source": "福井新聞社",
+        "published_at": "2026-12-19 16:57"
+      }
+    ],
+    "importance_score": 36,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "にぎわう羽子板市",
+    "url": "https://wakayama.keizai.biz/gpnews/1780029/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-19 16:01",
+    "summary": "・１９日、東京都台東区の浅草寺境内で年末恒例の羽子板市が催され、多くの人でにぎわった。\n・露店では今年活躍したスポーツ選手を反映した羽子板などが所狭しと並び、訪れた人の目を楽しませた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "和歌山県の外国語口コミは20.0%・英語8.6%｜高野町66.7%・田辺市39.0%、白浜は9.8%と冬ADR",
+    "url": "https://hotelbank.jp/inbound/wakayama-review-language-share-koya-tanabe-shirahama-nachikatsuura-winter-adr-2026/",
+    "source": "HotelBank",
+    "published_at": "2026-12-19 15:12",
+    "summary": "・市町村別に見ると差はさらに大きく、高野町は66.7%、田辺市は39.0%が外国語であるのに対し、県内で最も口コミ件数の多い白浜町は9.8%にとどまる。\n・本稿では、和歌山県の主要5市町（高野町・田辺市・那智勝浦町・和歌山市・白浜町）について、口コミの言語構成と、言語ごとに語られる評価軸の違いを整理し、冬（12月〜2月）の単価とあわせて読み解く。\n・114,424件を言語別に集計すると高野町は66.7%（欧州5言語が半分）、田辺市39.0%、白浜町は9.8%だった。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 15,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "14金から金メッキに 和歌山県議のバッジ",
+    "url": "https://www.47news.jp/15403157.html",
+    "source": "47NEWS",
+    "published_at": "2026-12-19 14:30",
+    "summary": "・近年の金価格上昇に伴い、和歌山県議会は、議員バッジ（記章）を１４金製から真ちゅうの金メッキ製に変更した。\n・９月実施の補選和歌山市選挙区の当選者（３人）から交付している。\n・和歌山県南部のニュースをお届けします。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "14金から金メッキに　和歌山県議のバッジ",
+        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow728937?fm=latestnews",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-19 14:30"
+      },
+      {
+        "title": "14金から金メッキに 和歌山県議のバッジ",
+        "url": "https://www.agara.co.jp/article/728937",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-19 14:30"
+      }
+    ],
+    "importance_score": 39,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
+    "url": "http://www.excite.co.jp/news/article/ktv_1506890857360425503/",
+    "source": "Excite エキサイト",
+    "published_at": "2026-12-19 14:26",
+    "summary": "・ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
+        "url": "https://www.ktv.jp/news/articles/?id=31770",
+        "source": "ktv.jp",
+        "published_at": "2026-12-19 14:20"
+      }
+    ],
+    "importance_score": 18,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
+    "url": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1396037&pid=15882329",
+    "source": "北海道新聞デジタル",
+    "published_at": "2026-12-19 14:16",
+    "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら=24日夜、和歌山県広川町。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "ロケットの部品「メタルマウント」を加工して作ったキーホルダー＝19日午前、和歌山県串本町 - ロケット部品で工作体験、和歌山 串本町の展示施設 - 写真・画像(2/2)",
+    "url": "https://www.nishinippon.co.jp/image/1114843/",
+    "source": "西日本新聞me",
+    "published_at": "2026-12-19 14:12",
+    "summary": "・ロケットの部品「メタルマウント」を加工して作ったキーホルダー＝19日午前、和歌山県串本町｜西日本新聞meは、九州のニュースを中心に最新情報を伝えるニュースサイトです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "url": "https://www.47news.jp/15402927.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-19 13:42"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設 (2026年12月19日掲載)",
+        "url": "https://news.livedoor.com/topics/detail/33101613/",
+        "source": "ライブドアニュース",
+        "published_at": "2026-12-19 13:42"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山",
+        "url": "https://smart.shimotsuke.co.jp/articles/-/1480974",
+        "source": "下野新聞社",
+        "published_at": "2026-12-19 13:21"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山",
+        "url": "https://www.chugoku-np.co.jp/articles/-/942459",
+        "source": "中国新聞デジタル",
+        "published_at": "2026-12-19 13:17"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "url": "https://ryukyushimpo.jp/kyodo/entry-5644697.html",
+        "source": "琉球新報デジタル",
+        "published_at": "2026-12-19 13:17"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設 (共同通信)",
+        "url": "https://news.yahoo.co.jp/articles/1f04fc0496b56d450f530f03d651cc1d1680bd6e/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-19 13:17"
+      },
+      {
+        "title": "【写真】ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "url": "https://373news.com/news/national/photo/2026121901000616/",
+        "source": "南日本新聞",
+        "published_at": "2026-12-19 13:17"
+      }
+    ],
+    "importance_score": 111,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "多様な魚が生み出す「郷土料理」",
+    "url": "https://wakayamashimpo.co.jp/2026/12/20261219_140456.html",
+    "source": "わかやま新報",
+    "published_at": "2026-12-19 13:30",
+    "summary": "・さまざまな魚を使った郷土料理の数々。\n・一方で太平洋側では黒潮の影響を受け、マグロやカツオなどの回遊魚の漁獲が多く、変化に富んだ海岸の地形もまた、多様な水産資源を育む要因となっている。\n・多様な種類の魚たちが、多様な郷土料理を生み出している。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "思い出を抱きしめよう！糸で形に「吉田染工」",
+    "url": "https://wakayamashimpo.co.jp/2026/12/20261219_140450.html",
+    "source": "わかやま新報",
+    "published_at": "2026-12-19 10:00",
+    "summary": "・糸の染色やニット製品を手掛ける紀の川市貴志川町の吉田染工㈱が展開するオーダーニット「ソメカラ」は、お気に入りの写真やイラストをそのまま編み込むサービス。\n・吉田篤生社長は「暮らしの中でそっと寄り添えるのが魅力。\n・クッションやバッグを手に笑顔の吉田社長㊧と営業部の吉田杏さん大切な思い出を飾るだけでなく、ぎゅっと抱きしめられたら――。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "【統一地方選】県議選・紀の川市選挙区に立憲民主党公認で小羽根正代氏が立候補表明",
     "url": "https://news.wbs.co.jp/222545",
     "source": "WBS和歌山放送ニュース",
@@ -8,9 +416,22 @@
     "summary": "・来年（２０２７年）４月の和歌山県議会議員選挙・紀の川市選挙区に、立憲民主党県連副代表の小羽根正代(こばね・まさよ)氏が党公認で立候補することをきょう（１８日）夕方、記者会見で表明しました。\n・立憲民主党が来春の県議選で公認するのは、田辺市選挙区の現職に続き２人目です。\n・会見で小羽根氏は、「世代交代。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "夜１０時まで営業 脱毛サロン「ｃｈａｍｕ」",
+    "url": "https://wakayamashimpo.co.jp/2026/12/20261219_140452.html",
+    "source": "わかやま新報",
+    "published_at": "2026-12-19 09:59",
+    "summary": "・施術する大浦さん男女や世代を問わず利用できる脱毛サロン「ｃｈａｍｕ」が、１１月に岩出市中黒に移転オープンしました。\n・子どもから高齢者までが利用でき、「友達の家に来る感覚で気軽に通ってほしい」というコンセプトのもと、営業時間は午前１０時から午後１０時までと夜遅くまで対応しており、仕事帰りにも通いやすい環境を整えています。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 8,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",
@@ -21,9 +442,9 @@
     "summary": "・１００種類以上のつぼが集まる耳をほぐして、健康を得ながら、おしゃれも楽しんでもらおうと、耳つぼセラピストの岩橋由香さん、東田依子さん、大森百合子さんの３人が、第２土曜と第４木曜に、和歌山市鳴神のコミュニティ施設「なるコミ」で「耳ほぐし」と「耳つぼジュエリー」を施術しています。\n・耳つぼジュエリーは、おしゃれを楽しみながら、つぼを刺激する施術です。\n・また、３人はオリジナルのジュエリーシールも制作しており、豊富な種類から好みのジュエリーを選択できます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -34,9 +455,9 @@
     "summary": "・「北海道・三陸沖後発地震注意情報」の発表を受け、気象庁と防災庁が１９日未明、合同記者会見し、今後１週間は特別な備えとして「すぐに逃げられる態勢を維持し、非常持ち出し品を常時携帯してほしい」と呼び掛けた　【時事通信社】。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -47,9 +468,9 @@
     "summary": "・和歌山市 賃貸中 RC造。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -60,9 +481,9 @@
     "summary": "・和歌山県運営のゲームクリエイターコミュニティ「Game Grove X（ＧＧＸ）」は、ゲームコンテストや展示、ステージイベントを行う「ＧＧＸ Games Showcase 2nd」を１月24日㊐午前10時から午後５時まで、和歌山城ホール1階展示室で開催します。\n・「ＧＧＸ」は、昨年8月に和歌山県がDiscord上に開設した、ゲームクリエイターのためのオンラインコミュニティ。\n・（ニュース和歌山／2026年12月19日更新）。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -73,9 +494,9 @@
     "summary": "・橋本・伊都広域観光協議会が、高野山と山麓エリアのひとり旅に向けた観光リーフレット「おひとりマップ」を発行しました。\n・高野山エリアは、壇上伽藍や高野山霊宝館、奥之院など５カ所です。\n・山麓エリアでは、かつての旅館をカフェにした「ｃａｆｅ 葛城館」や、世界遺産の慈尊院、丹生酒殿神社など６カ所を紹介しています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": true
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -86,9 +507,9 @@
     "summary": "・地域におけるタレント発掘・育成を目的に、２０２４年度から実施している「和歌山県スポーツマッチングプロジェクト～やっChaる!!～」。\n・今年は、12月５日㊏に田辺スポーツパーク体育館と、同月19日㊏、20日㊐に和歌山市立市民体育館で開催。\n・今年度は、９月に和歌山市でラグビーカナダ代表（写真Ⓒ）と、田辺市でパラ陸上日本代表、11月には海南市でＷＢＳＣ Ｂａｓｅｂａｌｌ５日本代表がキャンプを実施。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -99,8 +520,21 @@
     "summary": "・和歌山地方気象台が12月19日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山14℃、潮岬15℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "全国高校駅伝：あす号砲 都大路へ調整余念なく ／和歌山",
+    "url": "https://mainichi.jp/articles/20261219/ddl/k30/050/203000c",
+    "source": "毎日新聞",
+    "published_at": "2026-12-19 05:02",
+    "summary": "・毎年12月に京都市で開催される全国高校駅伝競走大会（都大路）を中心とした高校駅伝に関するニュースサイトです。\n・男子第77回・女子第38回全国高校駅伝競走大会（毎日新聞社など主催）が20日、京都市のたけびしスタジアム京都を発着点とするコースで行われる。\n・3年生がおらず、2年生中心のチームを引っ張った主将の高橋利旺（3年）は「県予選で勝ったところがピークで都大路で返り討ちにされた」と振り返る。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 14,
     "is_featured": false
   },
   {
@@ -112,8 +546,8 @@
     "summary": "・高市早苗首相は１８日、物価高対策として実施しているガソリン補助金について、抑制目標である基準価格を「春先までは（１リットル当たり）１７５円に据え置く」と表明した。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

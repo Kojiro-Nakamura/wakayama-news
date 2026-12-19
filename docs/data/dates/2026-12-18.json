@@ -8,9 +8,9 @@
     "summary": "・三重交通株式会社は12月18日、クレジットカード等のタッチ決済サービスを12月24日から南紀エリアの一般路線バスに拡大すると発表しました。\n・これにより、同社が運行する路線バスの全エリアでタッチ決済の導入が完了します。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -21,16 +21,22 @@
     "summary": "・和歌山電鉄は17日、貴志川線の起点となる和歌山駅のホームで、沿線地域の活性化を目指して「建国」準備を進めている「にゃんダーランド王国in和歌山」への入り口を表す「ゲートウェイ」のお披露目を行った。\n・王国への入り口となる駅の改札付近に幅2.7メートル、縦約1メートルの幕を設置したほか、歴代のネコ駅長のイラストが描かれたタペストリーやフラッグなども掲げられた。\n・みんなで協力しながら楽しい地域づくりをして沿線や和歌山県を盛り上げていきたい」とあいさつした。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 36,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「にゃんダーランド王国」の建国前に和歌山駅にゲートウエイ完成/和歌山",
         "url": "https://news.wbs.co.jp/222517",
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-12-18 18:09"
+      },
+      {
+        "title": "「にゃんだダーランド王国」和歌山駅にゲートウェイ設置　来年1月に「建国」",
+        "url": "https://topics.smt.docomo.ne.jp/article/sankei/life/sankei-_life_travel_UNQOHA4PHVLDFPFZHPOS42OVLE",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-18 21:30"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-18",
@@ -41,9 +47,9 @@
     "summary": "・深夜の御坊駅1/9写真の続きを見る→この記事のポイント✓＠sin103nekoさんが、大阪環状線で寝過ごして深夜の和歌山県「御坊駅」に着いた様子をXに投稿しました✓「本日は終了しました」と表示された電光掲示板や人影のないホームに、「御坊行き、おそるべし」などの声が集まりました✓令和6年度の営業キロはJR東日本が7302.2キロで首位、JR北海道は2254.9キロで4位の長さです記事を読む→著者樋口 郁美WEBライター。\n・Xで注目の＠sin103nekoさんが投稿した駅をご紹介！大阪環状線に乗車中、うたた寝をしてしまった男性がたどり着いたのは和歌山県の御坊駅でした。\n・深夜の御坊駅の様子をご覧ください。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -54,9 +60,9 @@
     "summary": "・シュロをテーマにした講座が12月12日、旧上神野小学校（紀美野町鎌滝）の「棕櫚箒（シュロほうき）の歴史資料展示室」で行われた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -67,8 +73,28 @@
     "summary": "・ベア「１万５０００円以上」要求。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-18",
+    "title": "上友農園の有田みかんジュースが1位 「和歌山一番星 Selection」の月間売上金額・販売数量ランキング",
+    "url": "https://wakayama.keizai.biz/release/706110/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-18 19:26",
+    "summary": "・和歌山県公式オンラインショップ「和歌山一番星 Selection」の月間ランキング（集計期間：2026年11月15日～12月14日）で、株式会社上友農園（和歌山県有田市）の有田みかんジュース「Premium Taste uetomo」が、売上金額、販売数量の両方で1位となりました。\n・同商品は、第1回「和歌山一番星アワード」で審査委員特別賞を受賞し、2026年10月20日から同ショップで販売しています。\n・《有田みかんジュース「Premium Taste uetomo」》Premium Taste uetomo（プレミアムテイスト ウエトモ）製造・販売元： 株式会社上友農園（和歌山県有田市千田）。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [
+      {
+        "title": "上友農園の有田みかんジュースが1位 「和歌山一番星 Selection」の月間売上金額・販売数量ランキング",
+        "url": "https://news.infoseek.co.jp/article/prtimes_000000002_000193308/",
+        "source": "Infoseek",
+        "published_at": "2026-12-18 16:51"
+      }
+    ],
+    "importance_score": 21,
     "is_featured": false
   },
   {
@@ -80,9 +106,9 @@
     "summary": "・海南市で期限切れワクチンを接種。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -93,9 +119,9 @@
     "summary": "・新年を前に色紙で門松づくり 和歌山 かつらぎ町。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -107,7 +133,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 38,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "新そばで年越し 和歌山県白浜の手打ちそば店「悠卯庵」（紀伊民報）",
@@ -432,9 +458,9 @@
     "summary": "・和歌山県が開催する高校生向けのeスポーツ大会。\n・予選は2027年1月31日（日）にオンラインで開催し、本選は2月7日（日）にeスタジアムサテライトスタジオ和歌山で開催する。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -445,16 +471,22 @@
     "summary": "・社会南海フェリー存続　和歌山県知事らとともに24日に国へ要望【徳島】2026年12月18日 18:00県議会11月定例会は12月18日に最終日を迎え、一般会計補正予算案など、あわせて31の議案を可決・同意して閉会しました。\n・閉会の挨拶に立った後藤田知事は、2028年3月末での撤退を発表している南海フェリーについて、17日に和歌山、徳島の両県と市でつくる対策協議会を発足させ、国に対し、事業者への支援制度創設などを求めることを決定したとした上で、次のように述べました。\n・（後藤田  知事）「今月24日、和歌山県の宮﨑知事、尾﨑和歌山市長、遠藤徳島市長とともに（国に）要望活動を行うこととしている」「今後も当航路の維持存続に向け、しっかりと取り組んで参る」このほか18日は、国の物価高対策などに対応した、約7億4300万円追加の補正予算案が提出されました。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 51,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【南海フェリー】和歌山・徳島両首長が国に支援策創設を要望へ",
         "url": "https://news.wbs.co.jp/222522",
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-12-18 17:20"
+      },
+      {
+        "title": "南海フェリー存続 和歌山県知事らとともに24日に国へ要望【徳島】（2026年12月18日掲載）｜JRT NEWS NNN",
+        "url": "https://news.ntv.co.jp/category/society/jr159be9c1ff2c4777989f674ba7df4396",
+        "source": "日テレNEWS NNN",
+        "published_at": "2026-12-18 18:00"
       }
-    ],
-    "importance_score": 36,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-18",
@@ -465,6 +497,8 @@
     "summary": "・尾鷲市と紀北町の境にある馬越峠で16日、熊野古道を修繕する保全活動体験があり、尾鷲、熊野両市の店舗で働くイオンリテールの社員ら約30人が参加した。\n・2 参加回と人数を確認し、親子を席にご案内す...詳しく見るつくるたび、自信UP!/工場内の加工・製造補助スタッフ/20〜30代活躍中/学歴不問/完全週休2日制株式会社ERIC正社員東京都月給35万円～60万円【仕事内容】製造チームを支えるサポートスタッフ!",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "地域一丸で熊野古道保全活動 馬越峠でイオンリテール社員らが参加し修繕作業",
@@ -472,9 +506,7 @@
         "source": "中日新聞Web",
         "published_at": "2026-12-18 05:05"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-18",
@@ -491,19 +523,6 @@
   },
   {
     "article_date": "2026-12-18",
-    "title": "上友農園の有田みかんジュースが1位 「和歌山一番星 Selection」の月間売上金額・販売数量ランキング",
-    "url": "https://news.infoseek.co.jp/article/prtimes_000000002_000193308/",
-    "source": "Infoseek",
-    "published_at": "2026-12-18 16:51",
-    "summary": "・和歌山県公式オンラインショップ「和歌山一番星 Selection」で販売中。\n・和歌山県公式オンラインショップ「和歌山一番星 Selection」の月間ランキング（集計期間：2026年11月15日～12月14日）で、株式会社上友農園（和歌山県有田市）の有田みかんジュース「Premium Taste uetomo」が、売上金額、販売数量の両方で1位となりました。\n・同商品は、第1回「和歌山一番星アワード」で審査委員特別賞を受賞し、2026年10月20日から同ショップで販売しています。",
-    "summary_type": "auto",
-    "category": "経済・産業",
-    "importance_score": 6,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-18",
     "title": "メーいっぱい心を込めて、絵馬準備",
     "url": "https://wakayama.keizai.biz/gpnews/1780008/",
     "source": "和歌山経済新聞",
@@ -511,9 +530,9 @@
     "summary": "・学問の神様、菅原道真を祭る湯島天満宮では、新年に向けた絵馬の準備が大詰めを迎えている。\n・来年のえと「未（ひつじ）」が描かれた絵馬５万枚が用意され、一つ一つ欠けや汚れがないかを手作業で確認していく＝１８日　【時事通信社】。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -550,6 +569,8 @@
     "summary": "・若き日の弘法大師が歩いたとされる吉野山から高野山への道「弘法大師の道」を走り抜けるトレイルランニングレース、第12回「Kobo Trail 2027～弘法大師の道～」が、2027年5月15日（土）・16日（日）の2日間にわたり開催される。\n・弘法大師の弟子が編さんした詩集「性霊集（しょうりょうしゅう）」の中に、若き日の弘法大師が吉野から南に1日、西に2日歩き、高野を発見したとの記述がある。\n・「弘法大師の道」は、それをもとに現代によみがえらせた、「吉野山」から「高野山」をつなぐ道。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "吉野山から高野山へ駆ける 若き日の弘法大師が歩いた道のトレイルラン、募集スタート (オーヴォ)",
@@ -557,9 +578,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-18 15:17"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-18",
@@ -655,9 +674,9 @@
     "summary": "・あがらの日記㊴　人生に関わる地域　山田かな子。\n・あがらの日記㊳　最後まで南紀らしく　土永択也。\n・あがらの日記㉟　「住む」から「つくる」へ　奥川季花。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
@@ -717,6 +736,19 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-18",
+    "title": "鹿児島県鹿児島市桜島白浜町の天気予報(1時間・今日明日・週間)",
+    "url": "https://weathernews.jp/onebox/31.6255/130.6642/",
+    "source": "ウェザーニュース",
+    "published_at": "2026-12-18 11:13",
+    "summary": "・2週間天気の後半に表示されている「A〜E」の記号は、降水有無の予報に対する信頼度です（毎日10時頃更新）。\n・25日(金)は天気が下り坂となり、来週末以降は気温が下がって寒さが戻る見込みです。\n・【予報精度No.1】鹿児島県鹿児島市桜島白浜町の天気予報を5分毎・1時間毎・今日明日・週間(10日間)で掲載中！今知りたい現地の天気は、ウェザーニュースアプリから届く空の写真で確認。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-18",
@@ -890,9 +922,9 @@
     "summary": "・和歌山県の雨雲レーダー(実況)19日09:55発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",
