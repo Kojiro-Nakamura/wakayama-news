@@ -1,9 +1,41 @@
 {
-  "updated_at": "2026-12-19T23:53:14.107112+09:00",
+  "updated_at": "2026-12-20T08:44:35.563589+09:00",
   "total_accounts": 79,
   "total_feeds": 47,
   "total_posts": 200,
   "posts": [
+    {
+      "account_id": "mayor-30203",
+      "account_name": "平木 哲朗（橋本市市長）",
+      "account_role": "橋本市市長・橋本市公式",
+      "category": "mayor",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "platform": "youtube",
+      "feed_label": "橋本市公式YouTube",
+      "title": "杉村やすらぎ広場のライブ配信（駐車場）",
+      "url": "https://www.youtube.com/watch?v=_HRPyKO4E7E",
+      "summary": "",
+      "thumbnail": "https://i.ytimg.com/vi/_HRPyKO4E7E/mqdefault.jpg",
+      "published_at": "2026-12-20 06:38",
+      "post_date": "2026-12-20"
+    },
+    {
+      "account_id": "assembly-15",
+      "account_name": "玄素 彰人",
+      "account_role": "和歌山県議会議員（日高郡選挙区）",
+      "category": "assembly",
+      "area": "日高郡",
+      "region_group": "紀中",
+      "platform": "blog",
+      "feed_label": "玄素彰人県議 公式ブログ",
+      "title": "一つひとつ、着実に形に。～12月議会を終えて～",
+      "url": "http://blog.livedoor.jp/gensoakihito/archives/63674382.html",
+      "summary": "今年も残すところ、あとわずかとなりました。皆さんも、何かと気ぜわしい毎日をお過ごしのことと存じます。 さて、18日、今年最後となる12月県議会定例会が閉会しました。 今議会は、一般質問への登壇、農林水産委員会での議論、さらには自由民主党県議団の政務調...",
+      "thumbnail": "",
+      "published_at": "2026-12-20 05:22",
+      "post_date": "2026-12-20"
+    },
     {
       "account_id": "mayor-30201",
       "account_name": "尾崎 太郎（和歌山市市長）",
@@ -3170,38 +3202,6 @@
       "summary": "",
       "thumbnail": "",
       "published_at": "2026-12-07 09:00",
-      "post_date": "2026-12-07"
-    },
-    {
-      "account_id": "mayor-30203",
-      "account_name": "平木 哲朗（橋本市市長）",
-      "account_role": "橋本市市長・橋本市公式",
-      "category": "mayor",
-      "area": "橋本市",
-      "region_group": "紀北",
-      "platform": "web",
-      "feed_label": "橋本市公式新着情報",
-      "title": "【物品等】令和9年度 入札参加資格審査追加申請の受付について",
-      "url": "https://www.city.hashimoto.lg.jp/guide/somubu/somu/keiyakukensa/nyusatusankar45/2627buppin/23702.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-07 09:00",
-      "post_date": "2026-12-07"
-    },
-    {
-      "account_id": "mayor-30203",
-      "account_name": "平木 哲朗（橋本市市長）",
-      "account_role": "橋本市市長・橋本市公式",
-      "category": "mayor",
-      "area": "橋本市",
-      "region_group": "紀北",
-      "platform": "web",
-      "feed_label": "橋本市公式新着情報",
-      "title": "市内の交通状況について",
-      "url": "https://www.city.hashimoto.lg.jp/importantnotices/sinai_koutu.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-07 08:49",
       "post_date": "2026-12-07"
     }
   ]

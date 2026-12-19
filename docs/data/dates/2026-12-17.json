@@ -126,7 +126,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 41,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "江須之川の風景カレンダーに 四季折々の魅力知って、和歌山・すさみ（紀伊民報）",
@@ -223,12 +223,18 @@
     "summary": "・自分らしく生きる大切さ　山下さん和歌山県白浜で講演。\n・ペット火葬の事業費を再提案へ　町長「議論したい」、和歌山県白浜。\n・和歌山県白浜町議会は１５日、町一般会計補正予算案からペット火葬事業費を削った修正案を賛成多数で可決した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 32,
-    "is_featured": false,
+    "importance_score": 47,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "ペット火葬費三たび削除 「住民に理解されない」和歌山県白浜町議会（紀伊民報）",
         "url": "https://news.yahoo.co.jp/articles/a25340d0e57bb0b2dd43a3c8b782c84a9abb0efe",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-17 16:25"
+      },
+      {
+        "title": "ペット火葬費三たび削除 「住民に理解されない」和歌山県白浜町議会 (紀伊民報)",
+        "url": "https://news.yahoo.co.jp/articles/a25340d0e57bb0b2dd43a3c8b782c84a9abb0efe/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-17 16:25"
       }
