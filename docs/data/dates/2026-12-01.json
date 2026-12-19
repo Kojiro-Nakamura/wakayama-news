@@ -505,7 +505,7 @@
     "summary": "・「上富田町は住みやすい街・駅なのか？」を調べるため、安全性、便利さ、豊かさ、将来性で住みやすさを点数化およびランキングにしました。\n・上富田町は人口が15,683人と、都道府県内では18位（全30市区町村）で、都道府県内では中規模の自治体です。\n・⇧押し上げ要因：53.69点の「安全性」⇩押し下げ要因：46.82点の「豊かさ」。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 51,
+    "importance_score": 66,
     "is_featured": true,
     "related_articles": [
       {
@@ -523,6 +523,12 @@
       {
         "title": "上北山村は奈良県において24位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
         "url": "https://diamond-fudosan.jp/list/sumiyasuimachi-ranking/livable/%E5%A5%88%E8%89%AF%E7%9C%8C/%E4%B8%8A%E5%8C%97%E5%B1%B1%E6%9D%91",
+        "source": "ダイヤモンド不動産研究所",
+        "published_at": "2026-12-01 17:00"
+      },
+      {
+        "title": "新宮市は和歌山県において4位|住みやすさランキング2026年版|安全性、便利さ、豊かさ、将来性で街・駅を比較",
+        "url": "https://diamond-fudosan.jp/list/sumiyasuimachi-ranking/livable/%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C/%E6%96%B0%E5%AE%AE%E5%B8%82",
         "source": "ダイヤモンド不動産研究所",
         "published_at": "2026-12-01 17:00"
       }

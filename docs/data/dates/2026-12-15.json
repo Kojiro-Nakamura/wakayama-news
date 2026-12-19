@@ -186,9 +186,9 @@
     "summary": "・奈良県上北山村の林泉寺にある「護鬼佛理天」。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -617,9 +617,16 @@
     "summary": "・【和歌山県橋本市】1歳8か月児のむし歯0.0％を達成！親子の笑顔を守る食育・歯科指導で橋本市が「8020の里賞 優秀賞」を受賞。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【和歌山県橋本市】1歳8か月児のむし歯0.0％を達成！ 親子の笑顔を守る食育・歯科指導で 橋本市が「8020の里賞 優秀賞」を受賞",
+        "url": "https://newscast.jp/smart/news/9647961",
+        "source": "Newscast.jp",
+        "published_at": "2026-12-15 11:15"
+      }
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -977,5 +984,18 @@
     "importance_score": 3,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-15",
+    "title": "2026年度 サッカーカレンダー【和歌山】年間大会スケジュール一覧",
+    "url": "https://www.juniorsoccer-news.com/posts/post-1899009",
+    "source": "Green Card ニュース",
+    "published_at": "2026-12-15 00:16",
+    "summary": "・大学生（1種）：中田食品杯 第31回和歌山県サッカー選手権大会 兼 天皇杯 JFA 第106回全日本サッカー選手権大会和歌山県代表決定戦。\n・女子（一般）：第48回皇后杯全日本女子サッカー選手権大会和歌山県予選大会。\n・小学生（4種）：第50回和歌山小学生サッカー選手権大会。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
   }
 ]
