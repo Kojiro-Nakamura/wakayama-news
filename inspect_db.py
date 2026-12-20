@@ -4,6 +4,7 @@ import database
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 
+database.init_db()
 stats = database.get_stats()
 print("Stats:", stats)
 

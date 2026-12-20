@@ -11,11 +11,11 @@
   <meta name="theme-color" content="#ea580c">
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com" referrerpolicy="no-referrer"></script>
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js https://platform.twitter.com https://syndication.twitter.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https://i.ytimg.com https://syndication.twitter.com https://pbs.twimg.com data:; connect-src 'self' https://syndication.twitter.com https://cdn.syndication.twimg.com; frame-src https://platform.twitter.com https://syndication.twitter.com https://twitter.com https://x.com; object-src 'none'; base-uri 'self'; form-action 'self';">
   <!-- Lucide Icons (バージョン固定 + SRI改ざん検知ハッシュ) -->
-  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" integrity="sha384-hJnF5AwidE18GSWTAGHv3ByzzvfNZ1Tcx5y1UUV3WkauuMCEzBJBMSwSt/PUPXnM" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -161,7 +161,7 @@
         </p>
         <button
           type="button"
-          onclick="switchMainMode('sns')"
+          id="snsBannerOpenBtn"
           class="w-full py-2 px-3 rounded-xl bg-white text-orange-700 hover:bg-orange-50 font-bold text-xs shadow-xs transition-all flex items-center justify-center gap-1.5"
         >
           <i data-lucide="radio" class="w-3.5 h-3.5"></i>
@@ -488,7 +488,7 @@
           </div>
 
           <div id="xTimelineWidgetBox" class="rounded-xl border border-slate-100 bg-slate-50 overflow-hidden min-h-[280px] max-h-[420px] overflow-y-auto p-2">
-            <a class="twitter-timeline" data-lang="ja" data-height="380" data-theme="light" href="https://twitter.com/wakayamapref?ref_src=twsrc%5Etfw">
+            <a class="twitter-timeline" data-lang="ja" data-height="380" data-theme="light" href="https://twitter.com/wakayamapref?ref_src=twsrc%5Etfw" rel="noopener noreferrer">
               @wakayamapref のXタイムラインを読み込み中...
             </a>
           </div>

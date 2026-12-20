@@ -1,5 +1,8 @@
 // 和歌山デイリーニュース 静的サイト (GitHub Pages対応) フロントエンドJS
 
+(() => {
+  'use strict';
+
 let currentDate = null;
 let currentCategory = 'all';
 let currentSortMode = 'featured';
@@ -18,6 +21,7 @@ const statArticlesEl = document.getElementById('statArticles');
 const statDaysEl = document.getElementById('statDays');
 const statUpdatedEl = document.getElementById('statUpdated');
 const searchInput = document.getElementById('searchInput');
+const searchClearBtn = document.getElementById('searchClearBtn');
 const categoryFilterEl = document.getElementById('categoryFilter');
 
 // 日付ナビゲーション ＆ モバイルアコーディオン要素
@@ -66,7 +70,7 @@ let currentSnsAccountId = null;
 let snsSearchQuery = '';
 let twitterScriptLoaded = false;
 
-window.switchMainMode = async function(mode) {
+async function switchMainMode(mode) {
   currentMainMode = mode;
   const newsView = document.getElementById('newsViewContainer');
   const snsView = document.getElementById('snsViewContainer');
@@ -217,6 +221,24 @@ function setupSnsEventListeners() {
     });
   }
 
+  // サイドバーのSNSショートカットボタン
+  const snsBannerOpenBtn = document.getElementById('snsBannerOpenBtn');
+  if (snsBannerOpenBtn) {
+    snsBannerOpenBtn.addEventListener('click', () => {
+      switchMainMode('sns');
+    });
+  }
+
+  // 公式アカウント名鑑のアカウント絞り込みボタン（イベント委譲・インラインonclick排除）
+  const directoryContainer = document.getElementById('snsAccountsDirectoryContainer');
+  if (directoryContainer) {
+    directoryContainer.addEventListener('click', (e) => {
+      const btn = e.target.closest('.sns-account-filter-btn');
+      if (!btn) return;
+      filterSnsByAccount(btn.dataset.accountId || '', btn.dataset.xHandle || '');
+    });
+  }
+
   // Xタイムライン埋め込みアカウント選択
   const xSelect = document.getElementById('xTimelineAccountSelect');
   if (xSelect) {
@@ -233,12 +255,13 @@ function ensureTwitterWidgetScript() {
   s.src = 'https://platform.twitter.com/widgets.js';
   s.async = true;
   s.charset = 'utf-8';
+  s.referrerPolicy = 'no-referrer';
   document.body.appendChild(s);
 }
 
-window.updateXTimelineEmbed = function(handle) {
-  if (!handle) return;
-  const cleanHandle = handle.replace(/[^A-Za-z0-9_]/g, '');
+function updateXTimelineEmbed(handle) {
+  if (!handle || typeof handle !== 'string') return;
+  const cleanHandle = handle.replace(/[^A-Za-z0-9_]/g, '').slice(0, 15);
   if (!cleanHandle) return;
   const box = document.getElementById('xTimelineWidgetBox');
   const directLink = document.getElementById('xEmbedDirectLink');
@@ -258,19 +281,23 @@ window.updateXTimelineEmbed = function(handle) {
     directLink.href = `https://x.com/${cleanHandle}`;
   }
   if (box) {
-    box.innerHTML = `
-      <a class="twitter-timeline" data-lang="ja" data-height="380" data-theme="light" href="https://twitter.com/${cleanHandle}?ref_src=twsrc%5Etfw">
-        @${cleanHandle} のXタイムラインを読み込み中...（表示されない場合は右上の「Xで開く」をクリックしてください）
-      </a>
-    `;
+    const anchor = document.createElement('a');
+    anchor.className = 'twitter-timeline';
+    anchor.dataset.lang = 'ja';
+    anchor.dataset.height = '380';
+    anchor.dataset.theme = 'light';
+    anchor.rel = 'noopener noreferrer';
+    anchor.href = `https://twitter.com/${cleanHandle}?ref_src=twsrc%5Etfw`;
+    anchor.textContent = `@${cleanHandle} のXタイムラインを読み込み中...（表示されない場合は右上の「Xで開く」をクリックしてください）`;
+    box.replaceChildren(anchor);
     ensureTwitterWidgetScript();
     if (window.twttr && window.twttr.widgets) {
       window.twttr.widgets.load(box);
     }
   }
-};
+}
 
-window.filterSnsByAccount = function(accountId, xHandle) {
+function filterSnsByAccount(accountId, xHandle) {
   if (currentSnsAccountId === accountId) {
     currentSnsAccountId = null;
   } else {
@@ -280,7 +307,7 @@ window.filterSnsByAccount = function(accountId, xHandle) {
     }
   }
   renderSnsView();
-};
+}
 
 function renderSnsView() {
   const timelineEl = document.getElementById('snsTimelineContainer');
@@ -409,7 +436,7 @@ function renderSnsAccountCard(acc) {
     mayor: { label: '首長・市町村公式', cls: 'bg-emerald-50 text-emerald-700 border-emerald-200' },
     assembly: { label: '和歌山県議会議員', cls: 'bg-indigo-50 text-indigo-700 border-indigo-200' }
   };
-  const badge = catBadges[acc.category] || catBadges.pref;
+  const badge = hasOwn(catBadges, acc.category) ? catBadges[acc.category] : catBadges.pref;
   const feedCount = Array.isArray(acc.feeds) ? acc.feeds.length : 0;
   const xHandle = links.x_handle || '';
 
@@ -455,8 +482,9 @@ function renderSnsAccountCard(acc) {
           ${(feedCount > 0 || xHandle) ? `
             <button
               type="button"
-              onclick="filterSnsByAccount('${escapeHtml(acc.id)}', '${escapeHtml(xHandle)}')"
-              class="px-2 py-1 rounded-lg text-[10px] font-bold border transition-all ${isSelected ? 'bg-orange-600 text-white border-orange-600' : 'bg-white hover:bg-orange-50 text-orange-700 border-orange-200'}"
+              data-account-id="${escapeHtml(acc.id)}"
+              data-x-handle="${escapeHtml(xHandle)}"
+              class="sns-account-filter-btn px-2 py-1 rounded-lg text-[10px] font-bold border transition-all ${isSelected ? 'bg-orange-600 text-white border-orange-600' : 'bg-white hover:bg-orange-50 text-orange-700 border-orange-200'}"
             >
               ${isSelected ? '絞り込み中 ✓' : (feedCount > 0 ? '投稿を絞り込む' : 'Xタイムライン表示')}
             </button>
@@ -479,14 +507,15 @@ function renderSnsPostCard(p) {
     web: { label: '自治体・公式新着', badgeCls: 'bg-blue-50 text-blue-700 border-blue-200', icon: 'globe' },
     x: { label: 'X (旧Twitter)', badgeCls: 'bg-slate-900 text-white border-slate-900', icon: 'message-square' }
   };
-  const meta = platformMeta[p.platform] || platformMeta.web;
+  const meta = hasOwn(platformMeta, p.platform) ? platformMeta[p.platform] : platformMeta.web;
 
   const catLabels = {
     pref: '🏛️ 和歌山県・知事',
     mayor: '🏢 首長・市町村',
     assembly: '🎙️ 県議会議員'
   };
-  const catLabel = catLabels[p.category] || '公式発信';
+  const catLabel = hasOwn(catLabels, p.category) ? catLabels[p.category] : '公式発信';
+  const safeThumb = safeThumbnailUrl(p.thumbnail);
 
   return `
     <article class="bg-white rounded-2xl border border-slate-200/80 p-4 shadow-sm hover:shadow-md transition-all space-y-2.5">
@@ -533,9 +562,9 @@ function renderSnsPostCard(p) {
           </div>
         </div>
 
-        ${p.thumbnail ? `
+        ${safeThumb ? `
           <a href="${safeUrl(p.url)}" target="_blank" rel="noopener noreferrer" class="shrink-0 w-28 sm:w-36 rounded-xl overflow-hidden border border-slate-200 bg-slate-100 relative group/thumb">
-            <img src="${safeUrl(p.thumbnail)}" alt="${escapeHtml(p.title)}" loading="lazy" class="w-full h-16 sm:h-20 object-cover group-hover/thumb:scale-105 transition-transform duration-200">
+            <img src="${safeThumb}" alt="${escapeHtml(p.title)}" loading="lazy" referrerpolicy="no-referrer" class="w-full h-16 sm:h-20 object-cover group-hover/thumb:scale-105 transition-transform duration-200">
             <span class="absolute inset-0 flex items-center justify-center bg-black/25 group-hover/thumb:bg-black/10 transition-colors">
               <span class="w-7 h-7 rounded-full bg-rose-600 text-white flex items-center justify-center text-xs shadow">▶</span>
             </span>
@@ -563,7 +592,7 @@ function setupEventListeners() {
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       searchQuery = e.target.value.trim();
-      searchClearBtn.classList.toggle('hidden', searchQuery.length === 0);
+      if (searchClearBtn) searchClearBtn.classList.toggle('hidden', searchQuery.length === 0);
       document.querySelectorAll('.region-tag').forEach(b => {
         if (b.dataset.region === searchQuery) {
           b.classList.remove('bg-slate-100', 'text-slate-600');
@@ -579,16 +608,18 @@ function setupEventListeners() {
       }, 200);
     });
 
-    searchClearBtn.addEventListener('click', () => {
-      searchInput.value = '';
-      searchQuery = '';
-      searchClearBtn.classList.add('hidden');
-      document.querySelectorAll('.region-tag').forEach(b => {
-        b.classList.remove('bg-orange-500', 'text-white');
-        b.classList.add('bg-slate-100', 'text-slate-600');
+    if (searchClearBtn) {
+      searchClearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        searchQuery = '';
+        searchClearBtn.classList.add('hidden');
+        document.querySelectorAll('.region-tag').forEach(b => {
+          b.classList.remove('bg-orange-500', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-600');
+        });
+        loadArticles();
       });
-      loadArticles();
-    });
+    }
   }
 
   // 市町村・地域タグ選択
@@ -598,11 +629,11 @@ function setupEventListeners() {
       const btn = e.target.closest('.region-tag');
       if (!btn) return;
       const region = btn.dataset.region;
-      if (searchInput.value === region) {
+      if (searchInput && searchInput.value === region) {
         // 解除
         searchInput.value = '';
         searchQuery = '';
-        searchClearBtn.classList.add('hidden');
+        if (searchClearBtn) searchClearBtn.classList.add('hidden');
         btn.classList.remove('bg-orange-500', 'text-white');
         btn.classList.add('bg-slate-100', 'text-slate-600');
       } else {
@@ -612,11 +643,20 @@ function setupEventListeners() {
         });
         btn.classList.remove('bg-slate-100', 'text-slate-600');
         btn.classList.add('bg-orange-500', 'text-white');
-        searchInput.value = region;
+        if (searchInput) searchInput.value = region;
         searchQuery = region;
-        searchClearBtn.classList.remove('hidden');
+        if (searchClearBtn) searchClearBtn.classList.remove('hidden');
       }
       loadArticles();
+    });
+  }
+
+  // 関連報道アコーディオンの開閉（イベント委譲・インラインonclick排除）
+  if (articlesContainerEl) {
+    articlesContainerEl.addEventListener('click', (e) => {
+      const btn = e.target.closest('.related-toggle-btn');
+      if (!btn) return;
+      toggleRelated(btn);
     });
   }
 
@@ -692,8 +732,10 @@ async function loadInitialData() {
       }
     }
 
-    // 日付リスト
-    availableDates = data.dates || [];
+    // 日付リスト（厳密な YYYY-MM-DD のみ採用）
+    availableDates = (Array.isArray(data.dates) ? data.dates : []).filter(
+      item => item && isValidDateString(item.article_date)
+    );
     renderDateList();
 
     // 最新日付を選択
@@ -712,29 +754,47 @@ async function loadInitialData() {
   }
 }
 
-// 日付サイドバーの描画
+// 日付サイドバーの描画（innerHTML不使用でXSS防止）
 function renderDateList() {
-  dateListEl.innerHTML = '';
+  dateListEl.replaceChildren();
   if (availableDates.length === 0) {
-    dateListEl.innerHTML = '<div class="p-3 text-center text-xs text-slate-400">記事がまだありません。</div>';
+    const emptyEl = document.createElement('div');
+    emptyEl.className = 'p-3 text-center text-xs text-slate-400';
+    emptyEl.textContent = '記事がまだありません。';
+    dateListEl.appendChild(emptyEl);
     return;
   }
 
   availableDates.forEach((item, index) => {
+    if (!item || !isValidDateString(item.article_date)) return;
     const btn = document.createElement('button');
+    btn.type = 'button';
     const isActive = item.article_date === currentDate || (!currentDate && index === 0);
     btn.className = `date-item w-full flex items-center justify-between px-3 py-2 text-xs rounded-xl border border-transparent hover:bg-slate-100 transition-all text-left ${isActive ? 'active' : 'text-slate-700'}`;
-    
-    const formattedDate = formatDisplayDate(item.article_date);
-    const isToday = isTodayDate(item.article_date);
-    
-    btn.innerHTML = `
-      <div class="flex items-center gap-1.5">
-        <span class="font-medium">${formattedDate}</span>
-        ${isToday ? '<span class="text-[10px] px-1.5 py-0.2 bg-orange-200 text-orange-800 rounded font-bold">今日</span>' : ''}
-      </div>
-      <span class="text-[11px] px-2 py-0.5 rounded-full bg-slate-200/70 text-slate-600 font-semibold">${item.count}件</span>
-    `;
+    btn.dataset.date = item.article_date;
+
+    const leftWrap = document.createElement('div');
+    leftWrap.className = 'flex items-center gap-1.5';
+
+    const dateSpan = document.createElement('span');
+    dateSpan.className = 'font-medium';
+    dateSpan.textContent = formatDisplayDate(item.article_date);
+    leftWrap.appendChild(dateSpan);
+
+    if (isTodayDate(item.article_date)) {
+      const todayBadge = document.createElement('span');
+      todayBadge.className = 'text-[10px] px-1.5 py-0.2 bg-orange-200 text-orange-800 rounded font-bold';
+      todayBadge.textContent = '今日';
+      leftWrap.appendChild(todayBadge);
+    }
+
+    const countBadge = document.createElement('span');
+    countBadge.className = 'text-[11px] px-2 py-0.5 rounded-full bg-slate-200/70 text-slate-600 font-semibold';
+    const parsedCount = Number.parseInt(item.count, 10);
+    countBadge.textContent = `${Number.isFinite(parsedCount) && parsedCount >= 0 ? parsedCount : 0}件`;
+
+    btn.appendChild(leftWrap);
+    btn.appendChild(countBadge);
 
     btn.addEventListener('click', () => {
       selectDate(item.article_date);
@@ -746,6 +806,7 @@ function renderDateList() {
 
 // 日付選択
 function selectDate(dateStr) {
+  if (!isValidDateString(dateStr)) return;
   currentDate = dateStr;
   if (datePickerInput) datePickerInput.value = dateStr;
 
@@ -758,10 +819,8 @@ function selectDate(dateStr) {
 
   // 日付リストのアクティブ表示更新
   document.querySelectorAll('.date-item').forEach(el => {
-    el.classList.remove('active');
+    el.classList.toggle('active', el.dataset.date === dateStr);
   });
-  const match = [...document.querySelectorAll('.date-item')].find(el => el.textContent.includes(formatDisplayDate(dateStr)));
-  if (match) match.classList.add('active');
 
   loadArticles();
 }
@@ -785,12 +844,13 @@ async function loadArticles() {
         allArticlesSearchCache = await sRes.json();
       }
       articles = allArticlesSearchCache;
-    } else if (currentDate) {
-      // 特定日のJSONをキャッシュまたはfetch
-      if (!dateArticlesCache[currentDate]) {
-        const res = await fetch(`./data/dates/${currentDate}.json?v=` + Date.now());
+    } else if (currentDate && isValidDateString(currentDate)) {
+      // 特定日のJSONをキャッシュまたはfetch（YYYY-MM-DD 検証済み + encodeURIComponent）
+      if (!hasOwn(dateArticlesCache, currentDate)) {
+        const res = await fetch(`./data/dates/${encodeURIComponent(currentDate)}.json?v=` + Date.now());
         if (res.ok) {
-          dateArticlesCache[currentDate] = await res.json();
+          const data = await res.json();
+          dateArticlesCache[currentDate] = Array.isArray(data) ? data : [];
         } else {
           dateArticlesCache[currentDate] = [];
         }
@@ -926,7 +986,7 @@ function formatShortDate(dateStr) {
 
 // 記事カード1枚のHTML生成
 function renderArticleCard(a) {
-  const catClass = categoryBadgeClasses[a.category] || categoryBadgeClasses['地域・一般'];
+  const catClass = hasOwn(categoryBadgeClasses, a.category) ? categoryBadgeClasses[a.category] : categoryBadgeClasses['地域・一般'];
   
   const rawSummary = a.summary || '';
   const summaryPoints = rawSummary
@@ -1012,8 +1072,7 @@ function renderArticleCard(a) {
         <div class="pt-3 border-t border-slate-100">
           <button 
             type="button"
-            onclick="toggleRelated(this)" 
-            class="w-full flex items-center justify-between py-2 px-3.5 rounded-xl bg-orange-50/70 hover:bg-orange-100/80 border border-orange-200/70 text-xs text-orange-950 font-medium transition-all group"
+            class="related-toggle-btn w-full flex items-center justify-between py-2 px-3.5 rounded-xl bg-orange-50/70 hover:bg-orange-100/80 border border-orange-200/70 text-xs text-orange-950 font-medium transition-all group"
           >
             <span class="flex items-center gap-2">
               <span class="flex items-center justify-center w-5 h-5 rounded-md bg-orange-200 text-orange-800 text-[10px] font-bold font-en">
@@ -1073,22 +1132,36 @@ function renderArticleCard(a) {
 }
 
 // 関連報道アコーディオンの開閉
-window.toggleRelated = function(btn) {
+function toggleRelated(btn) {
   const container = btn.nextElementSibling;
   const chevron = btn.querySelector('.chevron-icon');
   const label = btn.querySelector('.toggle-label');
+  if (!container) return;
   const isHidden = container.classList.contains('hidden');
   
   if (isHidden) {
     container.classList.remove('hidden');
-    chevron.classList.add('rotate-180');
-    label.textContent = '閉じる';
+    if (chevron) chevron.classList.add('rotate-180');
+    if (label) label.textContent = '閉じる';
   } else {
     container.classList.add('hidden');
-    chevron.classList.remove('rotate-180');
-    label.textContent = '開く';
+    if (chevron) chevron.classList.remove('rotate-180');
+    if (label) label.textContent = '開く';
   }
-};
+}
+
+function hasOwn(obj, key) {
+  return obj !== null && obj !== undefined && Object.prototype.hasOwnProperty.call(obj, key);
+}
+
+function isValidDateString(dateStr) {
+  if (typeof dateStr !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) {
+    return false;
+  }
+  const [y, m, d] = dateStr.split('-').map(n => Number.parseInt(n, 10));
+  const dt = new Date(Date.UTC(y, m - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === m - 1 && dt.getUTCDate() === d;
+}
 
 function formatDisplayDate(dateStr) {
   if (!dateStr) return '';
@@ -1107,18 +1180,34 @@ function isTodayDate(dateStr) {
   return dateStr === `${y}-${m}-${d}`;
 }
 
-function safeUrl(url) {
-  if (!url || typeof url !== 'string') return '#';
+function normalizeHttpUrl(url, opts = {}) {
+  const { httpsOnly = false, allowedHosts = null } = opts;
+  if (!url || typeof url !== 'string') return null;
   const trimmed = url.trim();
+  if (!trimmed || trimmed.length > 2048) return null;
+  if (/[\x00-\x1f\x7f\s]/.test(trimmed)) return null;
   try {
     const parsed = new URL(trimmed);
-    if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {
-      return escapeHtml(trimmed);
+    const allowedProtocols = httpsOnly ? ['https:'] : ['http:', 'https:'];
+    if (!allowedProtocols.includes(parsed.protocol)) return null;
+    if (parsed.username || parsed.password) return null;
+    if (Array.isArray(allowedHosts) && !allowedHosts.includes(parsed.hostname.toLowerCase())) {
+      return null;
     }
+    return parsed.href;
   } catch (e) {
-    // 不正なURL形式は拒否
+    return null;
   }
-  return '#';
+}
+
+function safeUrl(url) {
+  const normalized = normalizeHttpUrl(url);
+  return normalized ? escapeHtml(normalized) : '#';
+}
+
+function safeThumbnailUrl(url) {
+  const normalized = normalizeHttpUrl(url, { httpsOnly: true, allowedHosts: ['i.ytimg.com'] });
+  return normalized ? escapeHtml(normalized) : '';
 }
 
 function escapeHtml(str) {
@@ -1128,5 +1217,8 @@ function escapeHtml(str) {
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#039;');
+    .replace(/'/g, '&#039;')
+    .replace(/`/g, '&#96;');
 }
+
+})();

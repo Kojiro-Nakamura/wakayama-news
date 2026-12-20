@@ -6,29 +6,37 @@ on:
     - cron: '0 21,3,9 * * *'
   workflow_dispatch: # GitHub上のボタンからいつでも手動実行可能
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: daily-news-update
+  cancel-in-progress: false
 
 jobs:
   collect-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
 
     steps:
       - name: リポジトリをチェックアウト
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: Pythonのセットアップ
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
           cache: 'pip'
+          cache-dependency-path: 'requirements-ci.txt'
 
       - name: 依存パッケージのインストール
         run: |
           python -m pip install --upgrade pip
-          pip install feedparser requests beautifulsoup4 google-genai
+          pip install -r requirements-ci.txt
 
       - name: 和歌山ニュース収集＆静的サイトビルド
         env:
@@ -37,14 +45,20 @@ jobs:
           python build_site.py
 
       - name: 変更をコミットしてGitHub Pagesへ自動反映
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add docs/
+          git add docs/data/
           if git diff --staged --quiet; then
             echo "変更はありませんでした（新着記事なし）"
           else
             git commit -m "chore: 和歌山デイリーニュース自動更新 [$(date +'%Y-%m-%d %H:%M')]"
-            git pull --rebase origin main
-            git push origin main
+            AUTH_B64="$(printf 'x-access-token:%s' "${GITHUB_TOKEN}" | base64 -w0)"
+            echo "::add-mask::${AUTH_B64}"
+            git -c http.https://github.com/.extraheader="AUTHORIZATION: basic ${AUTH_B64}" pull --rebase origin main
+            git -c http.https://github.com/.extraheader="AUTHORIZATION: basic ${AUTH_B64}" push origin main
+            unset AUTH_B64
           fi

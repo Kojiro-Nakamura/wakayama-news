@@ -6,11 +6,21 @@ import urllib.parse
 from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import feedparser
-import requests
 from bs4 import BeautifulSoup
 from typing import List, Dict, Optional, Tuple, Any
 
 import database
+from security import (
+    FEED_CONTENT_TYPES,
+    HTML_CONTENT_TYPES,
+    JSON_OR_TEXT_CONTENT_TYPES,
+    assert_safe_xml_bytes,
+    generate_safe_gemini_summary,
+    is_safe_http_url,
+    is_valid_date_str,
+    safe_http_get,
+    safe_http_post,
+)
 
 # JST タイムゾーン
 JST = timezone(timedelta(hours=9))
@@ -80,11 +90,21 @@ def is_wakayama_relevant(title: str, text: str) -> bool:
 
 def decode_google_news_url(google_rss_url: str) -> str:
     """Google News RSSの暗号化URLから実際の記事URLを復元"""
+    if not is_safe_http_url(google_rss_url, allow_http=False, allowed_hosts={"news.google.com"}):
+        return ""
     try:
         headers = {
             "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
         }
-        resp = requests.get(google_rss_url, headers=headers, timeout=6)
+        resp = safe_http_get(
+            google_rss_url,
+            headers=headers,
+            timeout=(5, 6),
+            allow_http=False,
+            allowed_hosts={"news.google.com"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
         resp.raise_for_status()
 
         soup = BeautifulSoup(resp.text, 'html.parser')
@@ -107,7 +127,16 @@ def decode_google_news_url(google_rss_url: str) -> str:
             'user-agent': headers['user-agent']
         }
 
-        response = requests.post(api_url, headers=api_headers, data=payload, timeout=6)
+        response = safe_http_post(
+            api_url,
+            headers=api_headers,
+            data=payload,
+            timeout=(5, 6),
+            allow_http=False,
+            allowed_hosts={"news.google.com"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=JSON_OR_TEXT_CONTENT_TYPES,
+        )
         response.raise_for_status()
 
         raw_text = response.text.replace(")]}'", "")
@@ -115,17 +144,27 @@ def decode_google_news_url(google_rss_url: str) -> str:
         
         array_string = response_json[0][2]
         article_url = json.loads(array_string)[1]
-        return article_url
+        if is_safe_http_url(article_url):
+            return article_url
+        return google_rss_url
     except Exception:
         return google_rss_url
 
 def fetch_article_content(url: str) -> Tuple[str, str]:
     """元記事のメタディスクリプションと本文テキストを取得"""
+    if not is_safe_http_url(url):
+        return "", ""
     headers = {
         "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
     }
     try:
-        resp = requests.get(url, headers=headers, timeout=6)
+        resp = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 6),
+            max_bytes=2 * 1024 * 1024,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
         resp.raise_for_status()
         soup = BeautifulSoup(resp.text, 'html.parser')
         
@@ -168,31 +207,8 @@ def classify_category(title: str, text: str) -> str:
     return "地域・一般"
 
 def generate_summary_with_gemini(title: str, body: str, api_key: str) -> Optional[str]:
-    """Gemini APIを使用して3行箇条書き要約を生成"""
-    try:
-        from google import genai
-        client = genai.Client(api_key=api_key)
-        
-        prompt = f"""以下の和歌山県に関するニュース記事を、読者が30秒で理解できるように「3つの要点」に要約してください。
-必ず以下のフォーマットで出力してください。挨拶や前置き、解説は一切不要です。
-
-【タイトル】{title}
-【内容】{body}
-
-出力形式：
-・（要点1：50字以内）
-・（要点2：50字以内）
-・（要点3：50字以内）"""
-
-        response = client.models.generate_content(
-            model='gemini-2.5-flash',
-            contents=prompt
-        )
-        if response and response.text:
-            return response.text.strip()
-    except Exception as e:
-        print(f"Gemini API Error: {e}")
-    return None
+    """Gemini APIを使用して3行箇条書き要約を生成（プロンプトインジェクション対策済み）"""
+    return generate_safe_gemini_summary(title, body, api_key)
 
 def create_auto_summary(title: str, desc: str, body: str) -> str:
     """API不要の自動要約（メタディスクリプションやリード文を整形）"""
@@ -217,8 +233,8 @@ def create_auto_summary(title: str, desc: str, body: str) -> str:
 
 def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]]:
     """1つのRSSエントリを処理して記事データを構築"""
-    google_url = entry.get('link', '')
-    if not google_url:
+    google_url = (entry.get('link', '') or '').strip()
+    if not google_url or not is_safe_http_url(google_url, allow_http=False, allowed_hosts={"news.google.com"}):
         return None
         
     # 日時
@@ -231,6 +247,9 @@ def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]
         now_jst = datetime.now(JST)
         article_date = now_jst.strftime('%Y-%m-%d')
         published_str = now_jst.strftime('%Y-%m-%d %H:%M')
+
+    if not is_valid_date_str(article_date):
+        return None
         
     raw_title = entry.get('title', '').strip()
     source = entry.get('source', {}).get('title', 'ニュース配信元')
@@ -238,6 +257,8 @@ def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]
     
     # 元記事URLの復元
     real_url = decode_google_news_url(google_url)
+    if not is_safe_http_url(real_url):
+        return None
     
     # 本文と説明文を取得
     desc, body = fetch_article_content(real_url)
@@ -277,6 +298,7 @@ def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]
 
 def collect_news(max_items: int = 25) -> Dict[str, Any]:
     """Google News RSSから和歌山ニュースを並列取得してDBに保存"""
+    clamped_max = max(1, min(int(max_items), 50))
     database.init_db()
     gemini_key = database.get_setting("gemini_api_key") or os.environ.get("GEMINI_API_KEY", "")
     
@@ -295,14 +317,33 @@ def collect_news(max_items: int = 25) -> Dict[str, Any]:
     ]
     seen_links = set()
     raw_entries = []
+    rss_headers = {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
+    }
     
     for query in queries:
         encoded = urllib.parse.quote(query)
         rss_url = f"https://news.google.com/rss/search?q={encoded}&hl=ja&gl=JP&ceid=JP:ja"
-        feed = feedparser.parse(rss_url)
-        for e in feed.entries[:max_items]:
-            link = e.get('link')
-            if link and link not in seen_links:
+        try:
+            resp = safe_http_get(
+                rss_url,
+                headers=rss_headers,
+                timeout=(5, 8),
+                max_bytes=2 * 1024 * 1024,
+                allow_http=False,
+                allowed_hosts={"news.google.com"},
+                enforce_hosts_on_redirects=True,
+                allowed_content_types=FEED_CONTENT_TYPES,
+            )
+            resp.raise_for_status()
+            assert_safe_xml_bytes(resp.content)
+            feed = feedparser.parse(resp.text)
+        except Exception as ex:
+            print(f"RSS fetch warning ({query}): {ex}")
+            continue
+        for e in feed.entries[:clamped_max]:
+            link = (e.get('link') or '').strip()
+            if link and link not in seen_links and is_safe_http_url(link, allow_http=False, allowed_hosts={"news.google.com"}):
                 seen_links.add(link)
                 raw_entries.append(e)
                 

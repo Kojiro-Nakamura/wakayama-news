@@ -11,6 +11,11 @@ __pycache__/
 
 # Local data (SQLite is local cache; docs/data is published to GitHub Pages)
 data/*.log
+data/*.db
+data/*.db-*
+data/*.sqlite*
+data/.secrets.json
 
 # Environment variables
 .env
+.env.*

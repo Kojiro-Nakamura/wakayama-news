@@ -8,10 +8,24 @@ from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import List, Dict, Optional, Tuple, Any
 
+import contextlib
 from difflib import SequenceMatcher
 import feedparser
-import requests
 from bs4 import BeautifulSoup
+
+from security import (
+    FEED_CONTENT_TYPES,
+    HTML_CONTENT_TYPES,
+    JSON_OR_TEXT_CONTENT_TYPES,
+    assert_safe_xml_bytes,
+    extract_youtube_thumbnail,
+    generate_safe_gemini_summary,
+    is_safe_http_url,
+    is_valid_date_str,
+    safe_http_get,
+    safe_http_post,
+    safe_join_under,
+)
 
 JST = timezone(timedelta(hours=9))
 
@@ -83,11 +97,21 @@ def is_wakayama_relevant(title: str, text: str) -> bool:
     return True
 
 def decode_google_news_url(google_rss_url: str) -> str:
+    if not is_safe_http_url(google_rss_url, allow_http=False, allowed_hosts={"news.google.com"}):
+        return ""
     try:
         headers = {
             "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
         }
-        resp = requests.get(google_rss_url, headers=headers, timeout=6)
+        resp = safe_http_get(
+            google_rss_url,
+            headers=headers,
+            timeout=(5, 6),
+            allow_http=False,
+            allowed_hosts={"news.google.com"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
         resp.raise_for_status()
 
         soup = BeautifulSoup(resp.text, 'html.parser')
@@ -110,7 +134,16 @@ def decode_google_news_url(google_rss_url: str) -> str:
             'user-agent': headers['user-agent']
         }
 
-        response = requests.post(api_url, headers=api_headers, data=payload, timeout=6)
+        response = safe_http_post(
+            api_url,
+            headers=api_headers,
+            data=payload,
+            timeout=(5, 6),
+            allow_http=False,
+            allowed_hosts={"news.google.com"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=JSON_OR_TEXT_CONTENT_TYPES,
+        )
         response.raise_for_status()
 
         raw_text = response.text.replace(")]}'", "")
@@ -118,7 +151,9 @@ def decode_google_news_url(google_rss_url: str) -> str:
         
         array_string = response_json[0][2]
         article_url = json.loads(array_string)[1]
-        return article_url
+        if is_safe_http_url(article_url):
+            return article_url
+        return google_rss_url
     except Exception:
         return google_rss_url
 
@@ -228,16 +263,20 @@ def is_relevant_to_title(title: str, sentence: str) -> bool:
     return len(common) >= 1
 
 def fetch_article_content(url: str) -> Tuple[str, str]:
+    if not is_safe_http_url(url):
+        return "", ""
     headers = {
         "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
     }
     try:
-        resp = requests.get(url, headers=headers, timeout=6)
+        resp = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 6),
+            max_bytes=2 * 1024 * 1024,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
         resp.raise_for_status()
-
-        # requestsのISO-8859-1誤認による文字化けを防止
-        if not resp.encoding or resp.encoding.lower() in ('iso-8859-1', 'latin1', 'us-ascii'):
-            resp.encoding = resp.apparent_encoding or 'utf-8'
 
         soup = BeautifulSoup(resp.text, 'html.parser')
         
@@ -319,29 +358,7 @@ def classify_category(title: str, text: str) -> str:
     return "地域・一般"
 
 def generate_summary_with_gemini(title: str, body: str, api_key: str) -> Optional[str]:
-    try:
-        from google import genai
-        client = genai.Client(api_key=api_key)
-        prompt = f"""以下の和歌山県に関するニュース記事を、読者が30秒で理解できるように「3つの要点」に要約してください。
-必ず以下のフォーマットで出力してください。挨拶や前置き、解説は一切不要です。
-
-【タイトル】{title}
-【内容】{body}
-
-出力形式：
-・（要点1：50字以内）
-・（要点2：50字以内）
-・（要点3：50字以内）"""
-
-        response = client.models.generate_content(
-            model='gemini-2.5-flash',
-            contents=prompt
-        )
-        if response and response.text:
-            return response.text.strip()
-    except Exception as e:
-        print(f"Gemini API Error: {e}")
-    return None
+    return generate_safe_gemini_summary(title, body, api_key)
 
 def score_sentence_importance(title: str, sentence: str, index: int) -> float:
     """文の重要度スコアを算出（キーワード密度・数値ファクト・結論表現・位置ボーナス）"""
@@ -454,6 +471,8 @@ def sanitize_existing_summary(title: str, summary: str) -> str:
 
 def process_article_item(real_url: str, title: str, source: str, article_date: str, published_str: str, gemini_key: str, require_relevance_check: bool = True) -> Optional[Dict[str, Any]]:
     """単一記事URLの本文取得・要約・カテゴリ分類を実行"""
+    if not is_safe_http_url(real_url) or not is_valid_date_str(article_date):
+        return None
     desc, body = fetch_article_content(real_url)
     
     if require_relevance_check and not is_wakayama_relevant(title, desc + " " + body):
@@ -485,8 +504,8 @@ def process_article_item(real_url: str, title: str, source: str, article_date: s
     }
 
 def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]]:
-    google_url = entry.get('link', '')
-    if not google_url:
+    google_url = (entry.get('link', '') or '').strip()
+    if not google_url or not is_safe_http_url(google_url, allow_http=False, allowed_hosts={"news.google.com"}):
         return None
     if hasattr(entry, 'published_parsed') and entry.published_parsed:
         dt_utc = datetime(*entry.published_parsed[:6], tzinfo=timezone.utc)
@@ -497,12 +516,16 @@ def process_single_entry(entry: Any, gemini_key: str) -> Optional[Dict[str, Any]
         now_jst = datetime.now(JST)
         article_date = now_jst.strftime('%Y-%m-%d')
         published_str = now_jst.strftime('%Y-%m-%d %H:%M')
+    if not is_valid_date_str(article_date):
+        return None
         
     raw_title = entry.get('title', '').strip()
     source = entry.get('source', {}).get('title', 'ニュース配信元')
     clean_title = re.sub(r' - [^-]+$', '', raw_title)
     
     real_url = decode_google_news_url(google_url)
+    if not is_safe_http_url(real_url):
+        return None
     return process_article_item(real_url, clean_title, source, article_date, published_str, gemini_key, require_relevance_check=True)
 
 def fetch_agara_items() -> List[Dict[str, Any]]:
@@ -511,16 +534,25 @@ def fetch_agara_items() -> List[Dict[str, Any]]:
     headers = {"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     print(f"紀伊民報 (AGARA) から記事取得中: {url}")
     try:
-        r = requests.get(url, headers=headers, timeout=10)
-        r.encoding = r.apparent_encoding or 'utf-8'
+        r = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 10),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=False,
+            allowed_hosts={"www.agara.co.jp"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
+        r.raise_for_status()
         soup = BeautifulSoup(r.text, 'html.parser')
         items = []
         seen = set()
         now_str = datetime.now(JST).strftime('%Y-%m-%d')
         now_pub = datetime.now(JST).strftime('%Y-%m-%d %H:%M')
-        for a in soup.find_all('a', href=re.compile(r'^/article/\d+')):
+        for a in soup.find_all('a', href=re.compile(r'^/article/\d+$')):
             href = "https://www.agara.co.jp" + a['href']
-            if href in seen:
+            if not is_safe_http_url(href, allow_http=False, allowed_hosts={"www.agara.co.jp"}) or href in seen:
                 continue
             title = re.sub(r'\s+', ' ', a.get_text()).strip()
             # 日付・時刻表記がタイトル末尾等に入っている場合は整形
@@ -549,16 +581,25 @@ def fetch_wbs_items() -> List[Dict[str, Any]]:
     headers = {"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     print(f"WBS和歌山放送ニュース から記事取得中: {url}")
     try:
-        r = requests.get(url, headers=headers, timeout=10)
-        r.encoding = r.apparent_encoding or 'utf-8'
+        r = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 10),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=False,
+            allowed_hosts={"news.wbs.co.jp"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
+        r.raise_for_status()
         soup = BeautifulSoup(r.text, 'html.parser')
         items = []
         seen = set()
         now_str = datetime.now(JST).strftime('%Y-%m-%d')
         now_pub = datetime.now(JST).strftime('%Y-%m-%d %H:%M')
-        for a in soup.find_all('a', href=re.compile(r'https://news\.wbs\.co\.jp/\d+')):
+        for a in soup.find_all('a', href=re.compile(r'^https://news\.wbs\.co\.jp/\d+/?$')):
             href = a['href']
-            if href in seen:
+            if not is_safe_http_url(href, allow_http=False, allowed_hosts={"news.wbs.co.jp"}) or href in seen:
                 continue
             title = re.sub(r'\s+', ' ', a.get_text()).strip()
             if len(title) < 8:
@@ -582,13 +623,28 @@ def fetch_wbs_items() -> List[Dict[str, Any]]:
 def fetch_wakayama_shimpo_items() -> List[Dict[str, Any]]:
     """わかやま新報（https://www.wakayamashimpo.co.jp/feed/）から最新記事を取得"""
     feed_url = "https://www.wakayamashimpo.co.jp/feed/"
+    headers = {"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     print(f"わかやま新報 からフィード取得中: {feed_url}")
     try:
-        f = feedparser.parse(feed_url)
+        r = safe_http_get(
+            feed_url,
+            headers=headers,
+            timeout=(5, 10),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=False,
+            allowed_hosts={"www.wakayamashimpo.co.jp"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=FEED_CONTENT_TYPES,
+        )
+        r.raise_for_status()
+        assert_safe_xml_bytes(r.content)
+        f = feedparser.parse(r.text)
         items = []
         for e in f.entries[:15]:
-            href = e.link
-            title = e.title.strip()
+            href = (e.get("link") or "").strip()
+            title = (e.get("title") or "").strip()
+            if not is_safe_http_url(href) or not title:
+                continue
             if hasattr(e, 'published_parsed') and e.published_parsed:
                 dt_utc = datetime(*e.published_parsed[:6], tzinfo=timezone.utc)
                 dt_jst = dt_utc.astimezone(JST)
@@ -616,16 +672,25 @@ def fetch_hidaka_shimpo_items() -> List[Dict[str, Any]]:
     headers = {"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     print(f"日高新報 から記事取得中: {url}")
     try:
-        r = requests.get(url, headers=headers, timeout=10)
-        r.encoding = r.apparent_encoding or 'utf-8'
+        r = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 10),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=False,
+            allowed_hosts={"hidakashimpo.co.jp"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
+        r.raise_for_status()
         soup = BeautifulSoup(r.text, 'html.parser')
         items = []
         seen = set()
         now_str = datetime.now(JST).strftime('%Y-%m-%d')
         now_pub = datetime.now(JST).strftime('%Y-%m-%d %H:%M')
-        for a in soup.find_all('a', href=re.compile(r'https://hidakashimpo\.co\.jp/\?p=\d+')):
+        for a in soup.find_all('a', href=re.compile(r'^https://hidakashimpo\.co\.jp/\?p=\d+$')):
             href = a['href']
-            if href in seen:
+            if not is_safe_http_url(href, allow_http=False, allowed_hosts={"hidakashimpo.co.jp"}) or href in seen:
                 continue
             title = re.sub(r'\s+', ' ', a.get_text()).strip()
             if len(title) < 8 or '続きを読む' in title:
@@ -652,16 +717,25 @@ def fetch_wakayama_pref_items() -> List[Dict[str, Any]]:
     headers = {"user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
     print(f"和歌山県庁 県政ニュース から取得中: {url}")
     try:
-        r = requests.get(url, headers=headers, timeout=10)
-        r.encoding = r.apparent_encoding or 'utf-8'
+        r = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 10),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=True,
+            allowed_hosts={"wave.pref.wakayama.lg.jp"},
+            enforce_hosts_on_redirects=True,
+            allowed_content_types=HTML_CONTENT_TYPES,
+        )
+        r.raise_for_status()
         soup = BeautifulSoup(r.text, 'html.parser')
         items = []
         seen = set()
         now_str = datetime.now(JST).strftime('%Y-%m-%d')
         now_pub = datetime.now(JST).strftime('%Y-%m-%d 10:00')
-        for a in soup.find_all('a', href=re.compile(r'shiryo\.php\?sid=\d+')):
-            href = "http://wave.pref.wakayama.lg.jp/news/kensei/" + a['href'].lstrip('/')
-            if href in seen:
+        for a in soup.find_all('a', href=re.compile(r'^(?:\./)?shiryo\.php\?sid=\d+$')):
+            href = urllib.parse.urljoin(url, a['href'])
+            if not is_safe_http_url(href, allow_http=True, allowed_hosts={"wave.pref.wakayama.lg.jp"}) or href in seen:
                 continue
             raw_t = re.sub(r'\s+', ' ', a.get_text()).strip()
             # 末尾の担当課表記 ( 〇〇課 ) を整理
@@ -758,16 +832,6 @@ def compute_article_importance(item: Dict[str, Any]) -> int:
 
     return score
 
-def is_safe_http_url(url: str) -> bool:
-    if not url or not isinstance(url, str):
-        return False
-    u = url.strip()
-    try:
-        parsed = urllib.parse.urlparse(u)
-        return parsed.scheme in ('http', 'https') and bool(parsed.netloc)
-    except Exception:
-        return False
-
 def cluster_articles(articles: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
     """同じトピックの記事を1つの代表記事にまとめ、重要度スコアと注目フラグを付与"""
     clusters: List[Dict[str, Any]] = []
@@ -820,26 +884,28 @@ def import_sqlite_data():
     import sqlite3
     articles_by_date = {}
     try:
-        conn = sqlite3.connect(sqlite_path)
-        conn.row_factory = sqlite3.Row
-        cursor = conn.cursor()
-        cursor.execute("SELECT * FROM articles")
-        rows = cursor.fetchall()
-        for r in rows:
-            d = r["article_date"]
-            if d not in articles_by_date:
-                articles_by_date[d] = []
-            articles_by_date[d].append({
-                "article_date": r["article_date"],
-                "title": r["title"],
-                "url": r["url"],
-                "source": r["source"],
-                "published_at": r["published_at"],
-                "summary": r["summary"],
-                "summary_type": r["summary_type"],
-                "category": r["category"]
-            })
-        conn.close()
+        with contextlib.closing(sqlite3.connect(sqlite_path, timeout=10.0)) as conn:
+            conn.row_factory = sqlite3.Row
+            cursor = conn.cursor()
+            cursor.execute("SELECT * FROM articles")
+            rows = cursor.fetchall()
+            for r in rows:
+                d = r["article_date"]
+                u = r["url"]
+                if not is_valid_date_str(d) or not is_safe_http_url(u):
+                    continue
+                if d not in articles_by_date:
+                    articles_by_date[d] = []
+                articles_by_date[d].append({
+                    "article_date": d,
+                    "title": r["title"],
+                    "url": u,
+                    "source": r["source"],
+                    "published_at": r["published_at"],
+                    "summary": r["summary"],
+                    "summary_type": r["summary_type"],
+                    "category": r["category"]
+                })
     except Exception as e:
         print(f"SQLite import warning: {e}")
     return articles_by_date
@@ -857,22 +923,31 @@ def build_static_site():
     # 既存のdocs/data/dates/*.jsonがあればそれもロード
     for fn in os.listdir(DATES_DIR):
         if fn.endswith(".json"):
-            date_str = fn.replace(".json", "")
-            fpath = os.path.join(DATES_DIR, fn)
+            date_str = fn[:-5]
+            if not is_valid_date_str(date_str):
+                print(f"Skipping invalid date filename: {fn}")
+                continue
             try:
+                fpath = safe_join_under(DATES_DIR, fn)
                 with open(fpath, "r", encoding="utf-8") as f:
                     existing = json.load(f)
+                    if not isinstance(existing, list):
+                        continue
                     if date_str not in articles_by_date:
                         articles_by_date[date_str] = []
                     seen_urls = {a["url"] for a in articles_by_date[date_str]}
                     for item in existing:
+                        if not isinstance(item, dict):
+                            continue
                         u = item.get("url")
-                        if u:
+                        if u and is_safe_http_url(u):
                             known_urls.add(u)
                         for rel in item.get("related_articles", []):
-                            if rel.get("url"):
-                                known_urls.add(rel.get("url"))
-                        if u and u not in seen_urls:
+                            if isinstance(rel, dict):
+                                ru = rel.get("url")
+                                if ru and is_safe_http_url(ru):
+                                    known_urls.add(ru)
+                        if u and is_safe_http_url(u) and u not in seen_urls:
                             articles_by_date[date_str].append(item)
                             seen_urls.add(u)
             except Exception as e:
@@ -893,14 +968,33 @@ def build_static_site():
     ]
     seen_links = set()
     raw_entries = []
+    rss_headers = {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
+    }
     
     for q in queries:
         encoded = urllib.parse.quote(q)
         rss_url = f"https://news.google.com/rss/search?q={encoded}&hl=ja&gl=JP&ceid=JP:ja"
-        feed = feedparser.parse(rss_url)
+        try:
+            resp = safe_http_get(
+                rss_url,
+                headers=rss_headers,
+                timeout=(5, 8),
+                max_bytes=2 * 1024 * 1024,
+                allow_http=False,
+                allowed_hosts={"news.google.com"},
+                enforce_hosts_on_redirects=True,
+                allowed_content_types=FEED_CONTENT_TYPES,
+            )
+            resp.raise_for_status()
+            assert_safe_xml_bytes(resp.content)
+            feed = feedparser.parse(resp.text)
+        except Exception as ex:
+            print(f"RSS fetch warning ({q}): {ex}")
+            continue
         for e in feed.entries[:25]:
-            link = e.get('link')
-            if link and link not in seen_links:
+            link = (e.get('link') or '').strip()
+            if link and link not in seen_links and is_safe_http_url(link, allow_http=False, allowed_hosts={"news.google.com"}):
                 seen_links.add(link)
                 raw_entries.append(e)
 
@@ -912,7 +1006,7 @@ def build_static_site():
     local_media_items.extend(fetch_hidaka_shimpo_items())
     local_media_items.extend(fetch_wakayama_pref_items())
 
-    new_local_items = [it for it in local_media_items if it.get('url') not in known_urls]
+    new_local_items = [it for it in local_media_items if it.get('url') not in known_urls and is_safe_http_url(it.get('url'))]
 
     print(f"情報ソース取得完了: Google News {len(raw_entries)} 件, 地元専門メディア/県政 {len(new_local_items)} 件（新規）")
     print("並列解析および高度要約生成を開始...")
@@ -945,6 +1039,8 @@ def build_static_site():
     new_added_count = 0
     for a in new_articles:
         d = a["article_date"]
+        if not is_valid_date_str(d) or not is_safe_http_url(a.get("url", "")):
+            continue
         if d not in articles_by_date:
             articles_by_date[d] = []
         # URL重複チェック
@@ -961,12 +1057,15 @@ def build_static_site():
     all_articles_index = []
 
     for d in sorted(articles_by_date.keys(), reverse=True):
+        if not is_valid_date_str(d):
+            print(f"Skipping invalid date key on write: {d!r}")
+            continue
         raw_items = articles_by_date[d]
         raw_items.sort(key=lambda x: x.get("published_at", ""), reverse=True)
         # 同一トピックの記事をグルーピング
         items = cluster_articles(raw_items)
         
-        date_file = os.path.join(DATES_DIR, f"{d}.json")
+        date_file = safe_join_under(DATES_DIR, f"{d}.json")
         with open(date_file, "w", encoding="utf-8") as f:
             json.dump(items, f, ensure_ascii=False, indent=2)
             
@@ -1005,19 +1104,26 @@ def build_static_site():
 
 def fetch_single_sns_feed(acc: Dict[str, Any], fd: Dict[str, Any]) -> List[Dict[str, Any]]:
     """単一の公式SNS/YouTube/ブログ/自治体RSSフィードから最新投稿を取得"""
-    url = fd.get("url", "")
+    url = (fd.get("url", "") or "").strip()
     platform = fd.get("platform", "web")
     label = fd.get("label", acc.get("name", ""))
     items: List[Dict[str, Any]] = []
-    if not url:
+    if not url or not is_safe_http_url(url, allow_http=True):
         return items
     try:
         headers = {
             "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/132.0.0.0 Safari/537.36"
         }
-        resp = requests.get(url, headers=headers, timeout=8)
-        if not resp.encoding or resp.encoding.lower() in ('iso-8859-1', 'latin1', 'us-ascii'):
-            resp.encoding = resp.apparent_encoding or 'utf-8'
+        resp = safe_http_get(
+            url,
+            headers=headers,
+            timeout=(5, 8),
+            max_bytes=2 * 1024 * 1024,
+            allow_http=True,
+            allowed_content_types=FEED_CONTENT_TYPES,
+        )
+        resp.raise_for_status()
+        assert_safe_xml_bytes(resp.content)
         parsed = feedparser.parse(resp.text)
         now_jst = datetime.now(JST)
 
@@ -1059,10 +1165,7 @@ def fetch_single_sns_feed(acc: Dict[str, Any], fd: Dict[str, Any]) -> List[Dict[
                 elif len(clean_desc) > 140:
                     clean_desc = clean_desc[:140] + "…"
 
-            thumb = ""
-            m_yt = re.search(r"(?:v=|youtu\.be/|shorts/)([A-Za-z0-9_-]{11})", link)
-            if m_yt:
-                thumb = f"https://i.ytimg.com/vi/{m_yt.group(1)}/mqdefault.jpg"
+            thumb = extract_youtube_thumbnail(link)
 
             items.append({
                 "account_id": acc.get("id", ""),
@@ -1115,6 +1218,9 @@ def build_sns_feeds():
                 for p in old_data.get("posts", []):
                     u = p.get("url")
                     if u and is_safe_http_url(u):
+                        thumb = p.get("thumbnail", "")
+                        if thumb and not is_safe_http_url(thumb, allow_http=False, allowed_hosts={"i.ytimg.com"}):
+                            p["thumbnail"] = ""
                         existing_posts_by_url[u] = p
         except Exception:
             pass
@@ -1132,7 +1238,7 @@ def build_sns_feeds():
 
     for p in fetched_posts:
         u = p.get("url")
-        if u:
+        if u and is_safe_http_url(u):
             existing_posts_by_url[u] = p
 
     merged_posts = list(existing_posts_by_url.values())

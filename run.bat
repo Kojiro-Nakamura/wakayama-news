@@ -12,7 +12,7 @@ echo ブラウザで http://localhost:8000 が開きます。
 echo 終了するときはこの黒い画面（コマンドプロンプト）を閉じるか Ctrl+C を押してください。
 echo.
 
-cd /d %~dp0
+cd /d "%~dp0"
 
 if not exist ".venv\Scripts\python.exe" (
     echo [エラー] 仮想環境が見つかりません。セットアップを実行してください。
