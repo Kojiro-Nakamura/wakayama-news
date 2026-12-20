@@ -21,7 +21,7 @@
     "summary": "・橋本市出身の、プロ野球・ＤｅＮＡ（ディー・エヌ・エー）の筒香嘉智（つつごう・よしとも）選手らが子どもたちと一緒に汗を流すスポーツ教室がきょう（１９日）地元・橋本市で開かれました。\n・「スポーツの垣根を超える」がテーマのこのスポーツ教室は、筒香さんの兄、裕史（ひろし）さんが代表を務める財団が日本陸上競技連盟とともに開き、小学生７０人が参加しました。\n・橋本市の小学４年生、赤坂樹生（あかさか・いつき）さんは「九鬼先生の走る速さにびっくりです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 101,
+    "importance_score": 131,
     "is_featured": true,
     "related_articles": [
       {
@@ -58,6 +58,18 @@
         "title": "筒香選手ら小学生にスポーツ教室 ７０人参加、和歌山",
         "url": "https://www.sakigake.jp/news/article/20261219CO0079/",
         "source": "秋田魁新報電子版",
+        "published_at": "2026-12-19 16:57"
+      },
+      {
+        "title": "スポーツ教室を見守るプロ野球の筒香嘉智選手（左奥）＝19日午前、和歌山県橋本市 - 筒香選手ら小学生にスポーツ教室 70人参加、和歌山 - 写真・画像(1/1)",
+        "url": "https://www.nishinippon.co.jp/image/1114884/",
+        "source": "西日本新聞me",
+        "published_at": "2026-12-19 18:07"
+      },
+      {
+        "title": "筒香選手ら小学生にスポーツ教室 70人参加、和歌山",
+        "url": "https://www.shinmai.co.jp/news/article/gfkn2026121901000806",
+        "source": "信濃毎日新聞デジタル",
         "published_at": "2026-12-19 16:57"
       }
     ]
@@ -175,9 +187,9 @@
     "summary": "・北海道東方沖で起きた地震について会見する地震調査委員会の小原一成委員長。\n・「余震活動はかなり低調だが、その周辺は規模の近い地震が短期間で続発しやすいことが知られているので、備えてほしい」と話した＝１９日　【時事通信社】。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -214,6 +226,26 @@
   },
   {
     "article_date": "2026-12-19",
+    "title": "小型ロケット「カイロス」打ち上げ前に応援イベント 和歌山",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261219de94378",
+    "source": "NHKニュース",
+    "published_at": "2026-12-19 19:13",
+    "summary": "・小型ロケット「カイロス」打ち上げ前に応援イベント 和歌山。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "「カイロス4号機」打ち上げまで約1カ月 国内初の民間ロケット発射場に隣接する町で応援まつり 和歌山・那智勝浦町",
+        "url": "https://www.fnn.jp/articles/-/1174931",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-19 18:17"
+      }
+    ],
+    "importance_score": 26,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-19",
     "title": "闇に浮かぶ那智の滝と三重塔 和歌山の世界遺産で試験点灯",
     "url": "https://www.okinawatimes.co.jp/articles/-/1992498",
     "source": "沖縄タイムス社",
@@ -221,9 +253,9 @@
     "summary": "・和歌山県那智勝浦町の世界遺産・熊野那智大社のご神体「那智の滝」と近くの青岸渡寺の「三重塔」で１９日、大みそかのライトアップに備えた試験点灯が行われた。\n・日没に合わせて水銀灯がともされると、朱色の三重塔が輝くように闇の中に姿を現し、その横に那智の滝が青白く神秘的に浮かび上がった。\n・年末は３１日の夕方から元日の夜明けまで点灯し、訪れる初詣客を迎える。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 18,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -235,19 +267,6 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 14,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-19",
-    "title": "「カイロス4号機」打ち上げまで約1カ月 国内初の民間ロケット発射場に隣接する町で応援まつり 和歌山・那智勝浦町",
-    "url": "https://www.fnn.jp/articles/-/1174931",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-19 18:17",
-    "summary": "・国内初の民間ロケット「カイロス4号機」の打ち上げを盛り上げようと、和歌山県・那智勝浦町では応援まつりが行われました。\n・那智勝浦町は国内初の民間ロケット発射場「スペースポート紀伊」に隣接し、これまでさまざまなかたちでロケットの打ち上げを盛り上げています。\n・「カイロス4号機」は来月22日打ち上げ予定です。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 15,
     "is_featured": false,
     "related_articles": []
   },
@@ -287,7 +306,7 @@
     "summary_type": "auto",
     "category": "地域・一般",
     "importance_score": 56,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "産卵防止ネット 無償提供 クビアカ対策で和歌山県田辺市",
@@ -507,9 +526,9 @@
     "summary": "・私たちは和歌山県日高川町の日高川ブランド育成プロジェクトです。\n・このオランジェットを通じて、一人でも多くの和歌山の方が「地元にこんな良いお土産ができた」と誇りを持ってくれること、そして、県外の方に日高川に興味を持って頂き、中から外から日高川が盛り上がることが目標です。\n・私たちの住む日高川町は和歌山県中部を流れる日本一長い二級河川「日高川」に沿った東西約35kmの町で、総面積の9割が森林の自然豊かな場所であり、下流地域では柑橘栽培をはじめとする農業が盛んで、流域全体での紀州備長炭の生産などが行われています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
@@ -559,7 +578,7 @@
     "summary": "・近年の金価格上昇に伴い、和歌山県議会は、議員バッジ（記章）を１４金製から真ちゅうの金メッキ製に変更した。\n・９月実施の補選和歌山市選挙区の当選者（３人）から交付している。\n・和歌山県南部のニュースをお届けします。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": false,
     "related_articles": [
       {
@@ -571,6 +590,12 @@
       {
         "title": "14金から金メッキに 和歌山県議のバッジ",
         "url": "https://www.agara.co.jp/article/728937",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-19 14:30"
+      },
+      {
+        "title": "14金から金メッキに 和歌山県議のバッジ",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YcVA4UjBzOGZ1b1ZQa2xZdmNKUFBRQzV6eDdtdEtuN2lEM3UtRmhNTEJ4MUQ5eHhJY3ZocFVEX0wtNVZfYzFJT001QUZicUE?oc=5",
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-19 14:30"
       }
@@ -598,8 +623,8 @@
     "summary": "・ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 33,
-    "is_featured": false,
+    "importance_score": 63,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
@@ -611,6 +636,18 @@
         "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ（関西テレビ）",
         "url": "https://news.yahoo.co.jp/articles/6fab6c16645a8be2f6777663cc1cfe4dd98e1613",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-19 14:21"
+      },
+      {
+        "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
+        "url": "https://article.auone.jp/f499d74d-5365-40e2-a2b6-f4863d5b8e0b",
+        "source": "au Webポータル",
+        "published_at": "2026-12-19 14:26"
+      },
+      {
+        "title": "ハッサクの一大産地・和歌山県紀の川市で収穫始まる 生産者も味に自信 来年1月中旬から全国へ",
+        "url": "https://www.fnn.jp/articles/-/1174825",
+        "source": "FNNプライムオンライン",
         "published_at": "2026-12-19 14:21"
       }
     ]
@@ -640,6 +677,19 @@
     "importance_score": 11,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "JR和歌山駅ビルで「クリスマスナイトマーケット」 屋上活用の一環で（みんなの経済新聞ネットワーク）",
+    "url": "https://news.yahoo.co.jp/articles/770e3f02cd0a9e4faa2952e94996082925e1465d",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-19 12:58",
+    "summary": "・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。\n・（和歌山経済新聞）【写真】和歌山ミオ屋上から東口側の眺望　1968（昭和43）年の同施設開業当時、屋上では遊園地やビアガーデンなどを運営していた。\n・屋上からはJR和歌山駅東口側、西口側のそれぞれの街並みが望め、西口側は現在開催中のイルミネーションイベント「けやきライトパレード」も見られる。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",

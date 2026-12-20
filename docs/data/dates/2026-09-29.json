@@ -29,7 +29,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 18,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "海外から和歌山・有田川町での金庫窃盗を指示か、容疑で26歳男を逮捕フィリピンから帰国",
@@ -74,9 +74,16 @@
     "summary": "・県は２８日、ウメやサクラなどの樹木の内部を食い荒らす特定外来生物のクビアカツヤカミキリの被害が、みなべ町の梅園で初めて確認されたと発表した。\n・日本一の梅の産地で見つかったことに農家らは不安を募らせており、県や町では早期の対応のため他にも被害が出ていないか確認を呼びかけている。\n・日本一の産地を守っていくため、できる対策をしていきたい」と危機感を募らせた。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 17,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 32,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "外来カミキリ被害 日本一の梅産地みなべ町で初確認",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Od25Rdm9rQVJoYklCcG44d2VaeV9hTWwtS241SlZwNlhxVmVjWnFIWUlxUW51bk56X2F2amN5N2ZFZ2VBUUh0N1c5ZXI?oc=5",
+        "source": "日高新報",
+        "published_at": "2026-09-29 16:00"
+      }
+    ]
   },
   {
     "article_date": "2026-09-29",

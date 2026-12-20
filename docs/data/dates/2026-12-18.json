@@ -22,7 +22,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 51,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「にゃんダーランド王国」の建国前に和歌山駅にゲートウエイ完成/和歌山",
@@ -128,6 +128,19 @@
     "importance_score": 5,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-18",
+    "title": "人権作文コンテスト 表彰式",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89207",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-18 18:29",
+    "summary": "・（１２／１８）中学生に人権についての関心と理解を深めてもらうことを目的とした人権作文コンテストの県大会の表彰式が、このほど田辺市で行われました。\n・第４５回全国中学生人権作文コンテスト県大会の表彰式は、このほど、田辺市新庄町の県立情報交流センターＢｉｇ・Ｕで開かれた「人権のつどい」の中で行われました。\n・式では、最優秀賞に選ばれた日高川町立央和中学校１年の藤内ウォルシュ和寿さんと、有田市立有和中学校３年の清水莉緒さん、テレビ和歌山賞を受賞した有田川町立吉備中学校３年の鳥淵新菜さんらに表彰状が贈られました。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-18",
@@ -614,8 +627,8 @@
     "summary": "・僧侶を目指す高野山専修学院尼僧部の修行生たちだ。\n・尼僧部は「尼僧学院」を前身に１９８５年から続く。\n・今月時点で高野山真言宗の寺は全国に３５８４あり、住職が不在となり兼務で維持されているのは４分の１を占める。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 47,
-    "is_featured": false,
+    "importance_score": 62,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "剃髪しなくてもＯＫ、雑談・スマホは禁止「高野山専修学院尼僧部」…起床は午前３時台（読売新聞オンライン）",
@@ -627,6 +640,12 @@
         "title": "剃髪しなくてもＯＫ、雑談・スマホは禁止「高野山専修学院尼僧部」…起床は午前３時台 (読売新聞オンライン)",
         "url": "https://news.yahoo.co.jp/articles/a5ffc10a7561caa153150ece50f908486774e676/images/000",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-18 15:05"
+      },
+      {
+        "title": "和歌山県高野町 剃髪しなくてもOK、雑談・スマホは禁止「高野山専修学院尼僧部」…起床は午前3時台",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJcmJBQWRVWklsZDJ4T3h4Z0poVXJNQVZxaGNyWjRudzg4RENpaGExbGRtU0lpa2huWE04Z2R4cFlyOF9kY211STZidkFtNk5OY1N5ejI3X2xsNENqU09yVEo4X1JZaUxGX1lDMnBJY29mUQ?oc=5",
+        "source": "読売新聞",
         "published_at": "2026-12-18 15:05"
       }
     ]
@@ -830,9 +849,16 @@
     "summary": "・和歌山県串本町は15日、NHKのEテレ「おかあさんといっしょ」の第10代体操のお兄さんを務めた佐藤弘道さんを「串本ふるさと大使」に委嘱すると発表した。\n・串本町に発射場があるカイロスロケットをテーマに、今年4月に誕生した「串本カイロスロケット体操」を監修。\n・串本ふるさと大使は11年2月に創設。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "串本町、体操のお兄さんを「ふるさと大使」に委嘱 [和歌山県]",
+        "url": "https://www.asahi.com/articles/ASVDK3S38VDKPXLB00TM.html",
+        "source": "朝日新聞",
+        "published_at": "2026-12-18 10:45"
+      }
+    ]
   },
   {
     "article_date": "2026-12-18",

@@ -9,7 +9,7 @@
     "summary_type": "auto",
     "category": "政治・行政",
     "importance_score": 33,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山弁LINEスタンプ発売　地元イラストレーター制作、全80種",
@@ -414,9 +414,16 @@
     "summary": "・12月8日、国土交通省より「一般国道42号すさみ串本道路」が令和9年8月に開通予定であること、そして、インターチェンジの名称が発表されました。\n・開通により地域間の移動が円滑になることで、地域振興、救急医療への対応、災害時の交通確保など、地域の活性化と安全・安心に大きく寄与するものと期待しております。\n・開通まで引き続き、国や関係機関と連携しながら準備を進めるとともに、開通後の地域の新たな発展につなげるため、観光や地域産業の振興、民間ロケット射場を中心とした宇宙産業の集積など、道路を生かしたまちづくりに、より一層取り組んでまいります。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 21,
-    "is_featured": false,
-    "related_articles": []
+    "importance_score": 36,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "一般国道42号すさみ串本道路の開通見通し及びIC 名称の決定に係る町長コメント",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGp1alpidlo2QUFVal9qZXNMdThRR1lFb3dyRHlOQlBsWXNoZy01YmJ2SEJ5dzBxWHB5bkxGMjZCM0dJYjVKNHpaZnAwQUs4LXNZODZHTnN4ejdLVmZKZ0lLZTZvRnB2TU85Nkp2NVlNc1JnVTlwX3VVc0ZzOG93Q05nQVJSelpwMzNtWW8tLU9udw?oc=5",
+        "source": "串本町",
+        "published_at": "2026-12-09 14:22"
+      }
+    ]
   },
   {
     "article_date": "2026-12-09",

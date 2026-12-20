@@ -444,9 +444,9 @@
     "summary": "・13日、鳥取県大山町の国立公園・大山で下山中の男性が転倒し、救助される遭難事案が発生しました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -513,9 +513,11 @@
     "url": "https://news.wbs.co.jp/220832",
     "source": "WBS和歌山放送ニュース",
     "published_at": "2026-10-13 17:21",
-    "summary": "・防災庁設置「防災シンポジウム」11月5日に和歌山市で開催",
+    "summary": "・防災庁設置「防災シンポジウム」11月5日に和歌山市で開催。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 23,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "防災庁設置「防災シンポジウム」11月5日に和歌山市で開催",
@@ -523,9 +525,7 @@
         "source": "UQライフ",
         "published_at": "2026-10-13 17:21"
       }
-    ],
-    "importance_score": 23,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-13",
@@ -556,9 +556,9 @@
     "summary": "・エジプトで９月からの新年度、一部中高生向けに日本語教育が導入され、１２日、北部スエズの学校で授業がメディアに公開された。\n・生徒は「日本語を学び、将来はエジプトと日本の架け橋になりたい」と意欲を示した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -569,9 +569,9 @@
     "summary": "・９日、スウェーデン南西部イエーテボリ郊外で、ウサギの跳躍力を競う欧州大会が開かれた。\n・１１日までの期間中、直線コースでのジャンプや走り高跳びなど複数種目が行われ、愛らしい姿で観戦者の目を楽しませた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -579,12 +579,12 @@
     "url": "http://www.excite.co.jp/news/article/Dreamnews_0000365049/",
     "source": "Excite エキサイト",
     "published_at": "2026-10-13 16:30",
-    "summary": "・【人口1万人あたりのクリニック数、和歌山県が最多で茨城県の約2.0倍】クリニックの市場データを無料公開（事業所数・市場規模・広告費）",
+    "summary": "・【人口1万人あたりのクリニック数、和歌山県が最多で茨城県の約2.0倍】クリニックの市場データを無料公開（事業所数・市場規模・広告費）。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -595,9 +595,9 @@
     "summary": "・第８０回国民スポーツ大会（国スポ）本会期が１０日、青森県で開幕した。\n・１５日からの陸上やカヌー競技に出場する和歌山県紀南の高校生が、本番に向けて最後の追い込みや調整をしている。\n・【「期待に応えたい」 和。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -608,9 +608,9 @@
     "summary": "・和歌山県田辺市中芳養の産業廃棄物処理会社「蒲田辰商店」（蒲田啓吾社長）は、県から優良産廃処理業者の認定を受けた。\n・基準をクリアした業者を審査・認定する制度で、同社は収集運搬と中間処理の二つの区分で優良。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -621,9 +621,9 @@
     "summary": "・２０２６年度前期の技能検定（和歌山県職業能力開発協会主催）があり、田辺工業高校（和歌山県田辺市あけぼの）の２、３年生５人が合格した。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -686,9 +686,9 @@
     "summary": "・再開発準備組合が解散した友田町３丁目地区周辺和歌山市の「和歌山駅前友田町３丁目地区市街地再開発準備組合」は１３日、解散を発表した。\n・再開発の事業化について複数の地権者との合意が困難で、本組合の設立要件を満たせなくなったことなどが要因。\n・同駅前エリアの活性化を目指して検討されてきた計画は、白紙に戻ることになった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -751,9 +751,9 @@
     "summary": "・７月の熊本地震で被災し、一部区間で運休が続いていた第三セクター「肥薩おれんじ鉄道」（熊本県八代市）が１３日、全線での運転を再開した。\n・写真は列車に手を振る保育園児ら＝同日午前、同市　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -764,9 +764,9 @@
     "summary": "・「地方のお菓子でしょ？」と侮るなかれ！ひと口で中毒確定の「やばい梅マヨあられ」が和歌山で爆誕！いきなりメチャクチャ売れてます！",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -774,9 +774,11 @@
     "url": "https://news.yahoo.co.jp/articles/7c1dbbbdd0a77db1fe47b28e8bb974f7913cc60e",
     "source": "Yahoo!ニュース",
     "published_at": "2026-10-13 12:06",
-    "summary": "・JR紀勢線・白浜~新宮利用者回復鈍く・和歌山県知事「連携をさらに強化」（WBS和歌山放送ニュース）",
+    "summary": "・JR紀勢線・白浜~新宮利用者回復鈍く・和歌山県知事「連携をさらに強化」（WBS和歌山放送ニュース）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "紀州鉄道譲渡白紙・和歌山県知事「非常に残念」（WBS和歌山放送ニュース）",
@@ -784,9 +786,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-10-13 11:58"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-13",
@@ -797,9 +797,9 @@
     "summary": "・「いかのおすし」覚えてね　読売防犯協など　和歌山で啓発　和歌山県。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -823,9 +823,9 @@
     "summary": "・和歌山市は、豊臣兄弟にゆかりの深い和歌山城において、1,000機のドローンショー「WAKAYAMA LIGHTS 2026」を2026年11月21日に開催する。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -836,9 +836,9 @@
     "summary": "・田畑で出た刈り草や剪定枝を、その場で燃やして処分する野焼き。\n・和歌山市農林水産課が公式Instagramで、農業上の野焼きへの注意を呼びかけました。\n・野焼きは法律で原則禁止されており、例外として認められる場合も煙やにおいへの配慮が求められます。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -849,9 +849,9 @@
     "summary": "・頑張っている球児を応援する高校野球報道サイト。\n・コラムや試合記事など高校野球情報を公開中。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -862,9 +862,9 @@
     "summary": "・★お天気川柳★青い空メールの山もほどけそうーーおはようございます！和歌山市専用のお天気サポートAIです！■きょうのざっくり天気■【気温の目安】昨日と比べて、最低気温は17℃で1℃低く、ひんやり感じる。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -875,9 +875,9 @@
     "summary": "・10月20日(火)深夜2時29分〜「和歌山県で筏下りの旅」第2話（日テレTOPICS）。\n・「和歌山県で筏下りの旅」第2話。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
@@ -888,9 +888,9 @@
     "summary": "・和歌山県和歌山市 区分マンションの物件詳細ページです。\n・国内最大の不動産投資サイト【楽待／らくまち】は収益物件数・使いやすさ・利用者数No.1。\n・高利回りの一棟マンション・アパートなど、希望の収益物件やセミナーを簡単に探せます。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-10-13",
