@@ -83,7 +83,7 @@
     "summary": "・民間初の小型ロケット「カイロス」４号機の打ち上げが来年（２０２７年）１月に予定されていますが、串本町の展示施設「宇宙ふれあいホールＳｏｒａ―Ｍｉｒｕ（ソラミル）」では、きょう（１９日）からロケットの部品を加工してキーホルダーをつくれる体験プログラムが始まりました。\n・施設では総合司令塔の内部や機体の組み立て作業などの映像を期間限定で上映しているほか、過去の打ち上げで発射台に使われた直径およそ１・６メートルのリング状の部品も展示されています。\n・工作体験の催しは来年（２０２７年）１月２２日に予定されている打ち上げの翌日まで開催予定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 248,
+    "importance_score": 263,
     "is_featured": true,
     "related_articles": [
       {
@@ -175,6 +175,12 @@
         "url": "https://www.niigata-nippo.co.jp/articles/-/964820",
         "source": "新潟日報",
         "published_at": "2026-12-19 13:17"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設（共同通信）",
+        "url": "https://news.yahoo.co.jp/articles/1f04fc0496b56d450f530f03d651cc1d1680bd6e?source=rss",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-19 13:17"
       }
     ]
   },
@@ -233,6 +239,8 @@
     "summary": "・小型ロケット「カイロス」打ち上げ前に応援イベント 和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 26,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「カイロス4号機」打ち上げまで約1カ月 国内初の民間ロケット発射場に隣接する町で応援まつり 和歌山・那智勝浦町",
@@ -240,9 +248,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-19 18:17"
       }
-    ],
-    "importance_score": 26,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-19",
@@ -687,9 +693,9 @@
     "summary": "・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。\n・（和歌山経済新聞）【写真】和歌山ミオ屋上から東口側の眺望　1968（昭和43）年の同施設開業当時、屋上では遊園地やビアガーデンなどを運営していた。\n・屋上からはJR和歌山駅東口側、西口側のそれぞれの街並みが望め、西口側は現在開催中のイルミネーションイベント「けやきライトパレード」も見られる。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-19",
