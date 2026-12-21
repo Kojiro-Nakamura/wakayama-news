@@ -8,6 +8,8 @@
     "summary": "・ラケット競技パデルのスペイン人女子プロ選手が、歴史ある日本の寺院で伝統的な仏教の料理を嘲笑した動画を巡り、インターネット上で広範な批判を引き起こしたことを受けて謝罪した。\n・スペイン・セビリア出身のルシア・ペレス・パラ選手（25）は、日本の高野山を訪れた際、伝統的な菜食料理に対して嫌悪感を示す自身の姿を捉えた動画を共有したことで強い反発を受けることになった。\n・12月に入ってから投稿された動画には、パラ選手（世界ランキング85位）が、伝統的に仏教の僧侶が調理し食べてきた菜食料理の一種である「精進料理」を口にする様子が映っている。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "高野山の精進料理を嘲笑したスペインの女子選手が謝罪　批判殺到で",
@@ -15,9 +17,7 @@
         "source": "Infoseek",
         "published_at": "2026-12-20 21:37"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-20",
@@ -28,9 +28,9 @@
     "summary": "・南紀白浜には、思わず声を上げたくなるようなダイナミックな景色が広がっています。\n・温泉やグルメを楽しむ旅に、ちょっぴり冒険気分を味わえる体験を取り入れてみるのも楽しいものです。\n・海辺は風が強いこともあるので、さっと羽織れる上着が1枚あると便利です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -41,6 +41,8 @@
     "summary": "・新宮市熊野川町の小口(こぐち)自然の家で、昨夜（１９日）、ジャンボクリスマスツリーの点灯式が行われ、およそ８００人が、一足早いクリスマスを楽しみました。\n・この日は、小口文化振興会議主催のイベント「小口おもしろプレイランド」が開かれ賑わう中、午後５時すぎ、観客のカウントダウンでジャンボツリーが点灯されると、那智勝浦吹奏楽団によるファンファーレが響き渡り、花火が打ち上げられました。\n・ジャンボツリーは、来年（２０２７年）１月中旬頃まで毎日、午後５時から午後９時まで点灯されます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 35,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "小口のジャンボツリー点灯、８００人が一足早いクリスマス／和歌山・新宮市",
@@ -48,9 +50,7 @@
         "source": "au Webポータル",
         "published_at": "2026-12-20 19:54"
       }
-    ],
-    "importance_score": 35,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-20",
@@ -61,27 +61,39 @@
     "summary": "・和歌山地方気象台が12月20日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山12℃、潮岬13℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【和歌山県】12/20の天気予報",
         "url": "https://www.fnn.jp/articles/-/1175024",
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-20 05:10"
+      },
+      {
+        "title": "【和歌山県】12/21の天気予報",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Tb012Sm93ZHo2MDhMT250VDRiWjlnRFZGSGs2QkpLUzNjUV9mM013Vll3Q2F6bWxDVzNEdmx4azRscWVndmR2MGpyX0lFZw?oc=5",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-20 19:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-20",
-    "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道 (2026年12月20日掲載)",
-    "url": "https://news.livedoor.com/topics/detail/33108604/",
-    "source": "ライブドアニュース",
-    "published_at": "2026-12-20 18:05",
-    "summary": "・熊野古道を歩く外国人旅行者＝和歌山県田辺市世界文化遺産の熊野古道を歩く外国人旅行者が急増している。\n・誘客の中心的役割を担ってきた地元の観光プロモーション団体「田辺市熊野ツーリズムビューロー」は、外国人旅行者と地域が共生する観光地づくりを目指す。",
+    "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道 (共同通信)",
+    "url": "https://news.yahoo.co.jp/articles/f48c716bd048aac62e4f93cad48c5ec0ea49ee29/images/004",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-20 19:00",
+    "summary": "・和歌山県田辺市、熊野古道「中辺路」「大辺路」（KYODONEWS）。",
     "summary_type": "auto",
     "category": "観光・文化",
     "related_articles": [
+      {
+        "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道 (2026年12月20日掲載)",
+        "url": "https://news.livedoor.com/topics/detail/33108604/",
+        "source": "ライブドアニュース",
+        "published_at": "2026-12-20 18:05"
+      },
       {
         "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道",
         "url": "https://news.jp/i/1507307204333372268",
@@ -89,8 +101,8 @@
         "published_at": "2026-12-20 18:00"
       }
     ],
-    "importance_score": 27,
-    "is_featured": false
+    "importance_score": 39,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-20",
@@ -204,6 +216,19 @@
   },
   {
     "article_date": "2026-12-20",
+    "title": "全国高校駅伝 結果",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89214",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-20 16:49",
+    "summary": "・（１２月２０日）冬の都大路を駆け抜ける全国高校駅伝競走大会の結果です。\n・第105回全国高校サッカー選手権大会和歌山大会。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-20",
     "title": "駒大、目標は３位以内",
     "url": "https://wakayama.keizai.biz/gpnews/1780048/",
     "source": "和歌山経済新聞",
@@ -224,9 +249,9 @@
     "summary": "・台湾南部・台南市山上区にある道教の廟（びょう）「広済宮」で２０日、故安倍晋三元首相の銅像の除幕式が行われた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -237,22 +262,42 @@
     "summary": "・※ 本映像はMyライブカメラ企画によるものです。\n・いわき市内郷高野町のライブカメラ 10分間  24時間 12月21日(月) 00:11※ 本映像はMyライブカメラ企画によるものです天気雪体感寒い気温-0.1℃湿度92%降水量0.1ミリ/時風向北西風速2.5m/s気圧998hPa福島県いわき市周辺の天気予報いわき市内郷高野町周辺のライブカメラ 常磐12/21 00:04福島県いわき市内郷御台境町12/20 23:59いわき市内郷御厩町12/20 23:59閲覧履歴 周辺スポットの天気予報 ヨークいわきスタジアム（いわきグリーンスタジアム）いわき平競輪場環境水族館アクアマリンふくしま小玉ダムハッシュ村高柴ダム道の駅よつくら港四時ダム天気に関する情報 雨雲レーダー台風情報アメダス（実況）雷レーダーお天気ニュース もっと読む各エリアの天気予報 北海道道央道南道北道東東北青森岩手秋田宮城山形福島関東東京神奈川埼玉千葉茨城栃木群馬中部静岡愛知岐阜山梨長野新潟富山石川福井近畿大阪兵庫京都滋賀奈良和歌山三重中国広島岡山山口島根鳥取四国香川徳島愛媛高知九州福岡佐賀長崎大分熊本宮崎鹿児島沖縄。\n・過去10分間・24時間のライブカメラを確認できます。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-20",
+    "title": "年賀状の受け付け始まる",
+    "url": "https://wakayama.keizai.biz/gpnews/1780045/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-20 13:00",
+    "summary": "・２０２７年用年賀状の受け付けが２０日、全国の郵便局で一斉に始まった。\n・日本郵便は年賀状の作成・投函（とうかん）が遅くなる近年の傾向を踏まえ、受付開始日を例年より５日繰り下げた。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {
     "article_date": "2026-12-20",
     "title": "ロケット「カイロス4号機」来年1月22日に打ち上げへ…機運を高める応援イベント「空まで届け」 和歌山・那智勝浦町",
-    "url": "https://news.yahoo.co.jp/articles/d5aac52771e456a2d987928926aad6fb73a9089c",
-    "source": "Yahoo!ニュース",
-    "published_at": "2026-12-20 10:34",
-    "summary": "・2027年1月に民間ロケット「カイロス」4号機が打ち上げられるのを前に、和歌山県那智勝浦町で応援イベントが開かれました。\n・1月、和歌山県串本町で打ち上げが行われるのを前に、隣町の那智勝浦町でもロケット発射への機運を高めようと行われ、幼児から小学生を中心に80人以上が参加しました。\n・「カイロス」4号機は来年1月22日に打ち上げが行われる予定です。",
+    "url": "https://newsdig.tbs.co.jp/articles/mbs/3169992",
+    "source": "TBS NEWS DIG",
+    "published_at": "2026-12-20 10:35",
+    "summary": "・2027年1月に民間ロケット「カイロス」4号機が打ち上げられるのを前に、和歌山県那智勝浦町で応援イベントが開かれました。\n・12月19日に開かれた「カイロスロケット応援まつり」。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 15,
-    "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "ロケット「カイロス4号機」来年1月22日に打ち上げへ…機運を高める応援イベント「空まで届け」 和歌山・那智勝浦町",
+        "url": "https://news.yahoo.co.jp/articles/d5aac52771e456a2d987928926aad6fb73a9089c",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-20 10:34"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-20",
@@ -290,7 +335,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 39,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "JR紀勢線活性化へ「紀南エリア特別観光冊子」配布/和歌山県（WBS和歌山放送ニュース）",
@@ -364,5 +409,18 @@
     "importance_score": 14,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-20",
+    "title": "写真に納まる小林ら Ｊリーグ",
+    "url": "https://wakayama.keizai.biz/gpnews/1780034/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-20 03:21",
+    "summary": "・引退セレモニーで記念写真に納まる川崎の小林（中央右）。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   }
 ]

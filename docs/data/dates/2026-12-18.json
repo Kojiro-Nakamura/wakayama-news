@@ -764,9 +764,16 @@
     "summary": "・年末年始のフェリーの運航を無事故で乗り切ろうと、和歌山市で安全点検が実施されました。\n・午前１０時、和歌山と徳島を結ぶ南海フェリーに、近畿運輸局和歌山運輸支局と和歌山海上保安部の職員が乗船しました。\n・安全点検は海上輸送の安全性向上などのために、毎年年末年始の帰省客や観光客が増える前に実施されています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "年末年始も“安全運航”で 海保などフェリーの安全を総点検 和歌山市",
+        "url": "https://news.yahoo.co.jp/articles/29c5d5a8661f1f56ad6a6954465786a1271cee11",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-18 12:32"
+      }
+    ]
   },
   {
     "article_date": "2026-12-18",
@@ -869,9 +876,9 @@
     "summary": "・2026年12月18日付　読売新聞大阪朝刊・和歌山　和歌山県警田辺署は16日、和歌山県田辺市の60歳代女性が計1100万円をだまし取られる特殊詐欺の被害に遭ったと発表した。\n・発表では、女性宅に6日、警察官をかたる人物から電話があり、「捕まえた犯人があなた名義の通帳を持っている」「犯人から金を受け取っていないか調べる」などと言われた。\n・女性は相手の指示に従い、14～16日に3回に分けて金を振り込んだ。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-18",

@@ -73,8 +73,8 @@
     "summary": "・審査の結果、「第6回全国みかん選手権」の最高金賞には和歌山県有田郡有田川町の大ちゃんの畑農園が出品した『夕焼け田口みかん』が輝きました。\n・入賞：奇跡のみかん／Nファーム／和歌山県有田郡有田川町。\n・≪最高金賞≫　夕焼け田口みかん／大ちゃんの畑農園（和歌山県有田郡有田川町）。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 54,
-    "is_featured": false,
+    "importance_score": 69,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
@@ -92,6 +92,12 @@
         "title": "「第6回全国みかん選手権」最高金賞は和歌山県有田川町「夕焼け田口みかん」日本野菜ソムリエ協会",
         "url": "https://www.jacom.or.jp/articles/G4PuwdBAAVx-WLN131t2F",
         "source": "JAcom 農業協同組合新聞",
+        "published_at": "2026-12-03 17:00"
+      },
+      {
+        "title": "「第6回 全国みかん選手権」和歌山県有田郡有田川町「夕焼け田口みかん／大ちゃんの畑農園」が最高金賞を獲得！",
+        "url": "https://prtimes.com/main/html/rd/p/000000191.000110263.html",
+        "source": "PR TIMES",
         "published_at": "2026-12-03 17:00"
       }
     ]
@@ -420,7 +426,7 @@
     "summary_type": "auto",
     "category": "政治・行政",
     "importance_score": 57,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "キッズファイターズ優勝　近畿大会へ、和歌山県小学生バレー男子",
