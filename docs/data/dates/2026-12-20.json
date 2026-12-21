@@ -8,14 +8,20 @@
     "summary": "・ラケット競技パデルのスペイン人女子プロ選手が、歴史ある日本の寺院で伝統的な仏教の料理を嘲笑した動画を巡り、インターネット上で広範な批判を引き起こしたことを受けて謝罪した。\n・スペイン・セビリア出身のルシア・ペレス・パラ選手（25）は、日本の高野山を訪れた際、伝統的な菜食料理に対して嫌悪感を示す自身の姿を捉えた動画を共有したことで強い反発を受けることになった。\n・12月に入ってから投稿された動画には、パラ選手（世界ランキング85位）が、伝統的に仏教の僧侶が調理し食べてきた菜食料理の一種である「精進料理」を口にする様子が映っている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 24,
-    "is_featured": false,
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "高野山の精進料理を嘲笑したスペインの女子選手が謝罪　批判殺到で",
         "url": "https://news.infoseek.co.jp/article/independent_1506254620595060748/",
         "source": "Infoseek",
         "published_at": "2026-12-20 21:37"
+      },
+      {
+        "title": "高野山の精進料理を嘲笑したスペインの女子選手が謝罪 批判殺到で | スマートニュース",
+        "url": "https://www.smartnews.com/news/article/5025423708819302344",
+        "source": "SmartNews",
+        "published_at": "2026-12-20 21:39"
       }
     ]
   },
@@ -28,9 +34,16 @@
     "summary": "・南紀白浜には、思わず声を上げたくなるようなダイナミックな景色が広がっています。\n・温泉やグルメを楽しむ旅に、ちょっぴり冒険気分を味わえる体験を取り入れてみるのも楽しいものです。\n・海辺は風が強いこともあるので、さっと羽織れる上着が1枚あると便利です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【和歌山・南紀白浜で冒険気分の女子旅へ】ダイナミックな絶景と海辺のピッツェリアのご褒美ランチ",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15ZmE1Rmp1XzdPbS1tOTBaT25ybEthYWZVSzA5dUdTOVV5S1FQZXVCaGZ0c3VCZVJYYWRZcWo4b2hGT0xZYmI1YkRmSS16MkhRbFJMZTln?oc=5",
+        "source": "リンネル.jp",
+        "published_at": "2026-12-20 00:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-20",
@@ -87,6 +100,8 @@
     "summary": "・和歌山県田辺市、熊野古道「中辺路」「大辺路」（KYODONEWS）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "旅行者と地域の共生目指す 外国人にぎわう熊野古道 (2026年12月20日掲載)",
@@ -100,9 +115,7 @@
         "source": "NEWSjp",
         "published_at": "2026-12-20 18:00"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-20",
@@ -223,9 +236,9 @@
     "summary": "・（１２月２０日）冬の都大路を駆け抜ける全国高校駅伝競走大会の結果です。\n・第105回全国高校サッカー選手権大会和歌山大会。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -275,9 +288,9 @@
     "summary": "・２０２７年用年賀状の受け付けが２０日、全国の郵便局で一斉に始まった。\n・日本郵便は年賀状の作成・投函（とうかん）が遅くなる近年の傾向を踏まえ、受付開始日を例年より５日繰り下げた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-20",
@@ -288,6 +301,8 @@
     "summary": "・2027年1月に民間ロケット「カイロス」4号機が打ち上げられるのを前に、和歌山県那智勝浦町で応援イベントが開かれました。\n・12月19日に開かれた「カイロスロケット応援まつり」。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ロケット「カイロス4号機」来年1月22日に打ち上げへ…機運を高める応援イベント「空まで届け」 和歌山・那智勝浦町",
@@ -295,9 +310,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-20 10:34"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-20",
@@ -419,8 +432,8 @@
     "summary": "・引退セレモニーで記念写真に納まる川崎の小林（中央右）。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

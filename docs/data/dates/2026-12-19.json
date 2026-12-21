@@ -576,6 +576,8 @@
     "summary": "・和歌山県の外国語口コミは20.0%・英語8.6%｜高野町66.7%・田辺市39.0%、白浜は9.8%と冬ADR。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の外国語口コミは20.0%・英語8.6%｜高野町66.7%・田辺市39.0%、白浜は9.8%と冬ADR",
@@ -583,9 +585,7 @@
         "source": "HotelBank",
         "published_at": "2026-12-19 15:12"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-19",
@@ -887,8 +887,8 @@
     "summary": "・目次・大会組合せ・結果・大会概要・過去の結果。\n・▽和歌山北高校西校舎G16:00　TRIGGER　-　アズール。\n・昨年度の出場チームおよび判明分の出場チームを元に暫定リーグ表を作成しました。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
