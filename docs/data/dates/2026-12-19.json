@@ -83,7 +83,7 @@
     "summary": "・民間初の小型ロケット「カイロス」４号機の打ち上げが来年（２０２７年）１月に予定されていますが、串本町の展示施設「宇宙ふれあいホールＳｏｒａ―Ｍｉｒｕ（ソラミル）」では、きょう（１９日）からロケットの部品を加工してキーホルダーをつくれる体験プログラムが始まりました。\n・施設では総合司令塔の内部や機体の組み立て作業などの映像を期間限定で上映しているほか、過去の打ち上げで発射台に使われた直径およそ１・６メートルのリング状の部品も展示されています。\n・工作体験の催しは来年（２０２７年）１月２２日に予定されている打ち上げの翌日まで開催予定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 338,
+    "importance_score": 353,
     "is_featured": true,
     "related_articles": [
       {
@@ -211,6 +211,12 @@
         "url": "https://www.fukuishimbun.co.jp/articles/-/2776551",
         "source": "福井新聞社",
         "published_at": "2026-12-19 13:17"
+      },
+      {
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pSG1JcGdVWExTQkFuazU4Z29YVnUzWi1pMjUtNDhrZGhTekhKYklsVHk0aHBqNXdBenZid1UzRE1rTXYyeEVWZ3NtSDJZSEo1ejlTZXhYZFRtdw?oc=5",
+        "source": "北海道新聞デジタル",
+        "published_at": "2026-12-19 13:25"
       }
     ]
   },
@@ -571,6 +577,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-19",
+    "title": "「鯨とともに生きる」日本遺産ウォーク in太地町・ナイトミュージアム｜レッツエンジョイ東京",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vS1htTFcwdlBvVzBrOG5NVTlnV1BiNE5yNW1jNlZmWTdTYVFfRkplbnFRVnJHT0lUel9OVGZNV0ZLNlVkS0twb0FmYnR0Z082dWc?oc=5",
+    "source": "レッツエンジョイ東京",
+    "published_at": "2026-12-19 17:00",
+    "summary": "・「鯨とともに生きる」日本遺産ウォーク in太地町・ナイトミュージアム｜レッツエンジョイ東京。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-19",

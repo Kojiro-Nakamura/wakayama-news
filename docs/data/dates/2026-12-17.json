@@ -8,7 +8,7 @@
     "summary": "・表彰状を手にする「一般社団法人しろにし」代表理事の楠部睦美さん（左）と国土交通省近畿地方整備局の建政部長の山川修さん（和歌山経済新聞）。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 75,
+    "importance_score": 105,
     "is_featured": true,
     "related_articles": [
       {
@@ -38,6 +38,18 @@
       {
         "title": "有田川町の「しろにし」が国交省「地域づくり表彰」に 地域課題をレスキュー（みんなの経済新聞ネットワーク）",
         "url": "https://news.yahoo.co.jp/articles/d426a208a2b2cbaec9aa71194451b35e73a434f3",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-17 22:00"
+      },
+      {
+        "title": "有田川町の「しろにし」が国交省「地域づくり表彰」に 地域課題をレスキュー (みんなの経済新聞ネットワーク)",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelRTRVF2SDRqbWpfc2E2VEpzMEhIY1pNQUtNYWxzNHFyMTlmQU9LSG1ERGFSakdOWmhpVFJvSW1nM1hDand1Yk9Jbk90T29veTdIZEpBZDhBWkV2a0tLeU9FNWwxTUFNMTRyNHpySGRPalRxOUhhSkhoREZ0OUJpVWx3SUVJczVOVEQ0VWdn?oc=5",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-17 22:20"
+      },
+      {
+        "title": "有田川町の「しろにし」が国交省「地域づくり表彰」に 地域課題をレスキュー（みんなの経済新聞ネットワーク）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZEozQ1hnSmtQZUFYQTBxNE9mQzlmZEE1dmRJOGw4RVRTUlVLVEJEMHR1emRCZzlTeHRwVXdlRXdWZUpxRHphYnRfY3R3c0Q0dFQ3a25iMVJJWjYyQ3RJLXhnZzlwRHlET2Z1SGxKZGxTQXBBUzRycngzU1Y4b0k?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-17 22:00"
       }
@@ -469,9 +481,16 @@
     "summary": "・狭い道を走る自動運転カート＝４月、和歌山県太地町。\n・江戸時代から古式捕鯨で栄えた和歌山県太地町。\n・捕鯨が衰退して高齢化が進む中、町は住民の生活の質向上につなげようと、移動に便利な自動運転カートを導入するなど外出支援に取り組んでいる。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "クジラから高齢者の町へ 町中にベンチ、自動運転も 和歌山・太地町",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85X3ByNTBpUWRPRWtvazF0VzhNY0R2NmJ5SFY0cXhDYnBEYWo1WnhCenRjUUhVWlR2QWZJT29YR3lBTElMYzJsT2RUbE1GbkwyMGc?oc=5",
+        "source": "山陽新聞",
+        "published_at": "2026-12-17 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-17",
@@ -482,9 +501,9 @@
     "summary": "・和歌山市の給付金【2026年12月最新】就業者負担軽減支援金はいつ・いくら｜計算シミュレーション。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-17",

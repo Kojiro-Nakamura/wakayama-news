@@ -120,9 +120,16 @@
     "summary": "・梅産地の課題解決 和歌山 みなべ町の企業が農林水産大臣賞受賞。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 5,
+    "importance_score": 20,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "梅産地の課題解決 和歌山 みなべ町の企業が農林水産大臣賞受賞",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yTEhmOVgzUUdpRXZlNW9HZVhXRFo3M3VqbUZsbHU3VjhpNExOTWpNd1RlRHl5bFIzQnp2MjdIc1VmNXNwUjhFM1N6TE9TYW81cXZvcVphcklKM3RYdUpz?oc=5",
+        "source": "NHKニュース",
+        "published_at": "2026-12-16 18:33"
+      }
+    ]
   },
   {
     "article_date": "2026-12-16",

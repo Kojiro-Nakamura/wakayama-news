@@ -210,9 +210,16 @@
     "summary": "・昨年度の出場チームおよび判明分の出場チームを元に暫定リーグ表を作成しました。\n・今年度のリーグ編成情報の提供お待ちしています。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "第10回 和歌山県 WFA U-13サッカーリーグ2026（11人制/8人制）12/12結果更新！次戦12/19.20 未判明分の情報募集",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JRmFFWHlCVl9ibUdIRjRnbEUtM3dDUjVhOVpXdTlvaE9GMWk0OUw3RW1xWG1fcHV6MG52Q0ZCTVl6Slcza2dfTFhpZEVCRE5DaXJ4RGhyN2dGa1IxWTJyZVJB?oc=5",
+        "source": "Green Card ニュース",
+        "published_at": "2026-12-14 18:59"
+      }
+    ]
   },
   {
     "article_date": "2026-12-14",
@@ -734,13 +741,19 @@
     "summary": "・新聞社自然を生かし地域活性化へ　奈良県上北山村がモンベルと包括協定　環境保全意識の醸成など7項目2026年12月14日 06時00分奈良新聞新アウトドアプログラムの開発など検討。\n・奈良県上北山村は11月25日、アウトド ... この記事をさらに読む奈良県上北山村大阪市西区奈良新聞のニュース・速報一覧。\n・仕様書やテスト項目を確認します。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
         "title": "自然を生かし地域活性化へ 奈良県上北山村がモンベルと包括協定 環境保全意識の醸成など7項目",
         "url": "https://www.nara-np.co.jp/news/20261214212737.html",
         "source": "奈良新聞デジタル",
+        "published_at": "2026-12-14 06:00"
+      },
+      {
+        "title": "自然を生かし地域活性化へ 奈良県上北山村がモンベルと包括協定 環境保全意識の醸成など7項目",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zUXVLX3FJYmdrSVlJWFZybjR6VXpIR25SVXF6dWZQNTl0NEZSX29RcUlEbS1DUTJkcmNaMV94Q2k2UnByMndzcTZ3X1NoaW4wMEpzMUdsUzdIa0lJUEFV?oc=5",
+        "source": "奈良新聞",
         "published_at": "2026-12-14 06:00"
       }
     ]
