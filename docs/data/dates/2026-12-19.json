@@ -587,9 +587,16 @@
     "summary": "・「鯨とともに生きる」日本遺産ウォーク in太地町・ナイトミュージアム｜レッツエンジョイ東京。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 0,
+    "importance_score": 15,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「鯨とともに生きる」日本遺産ウォーク in太地町・ナイトミュージアム｜レッツエンジョイ東京",
+        "url": "https://www.enjoytokyo.jp/event/2093838/",
+        "source": "レッツエンジョイ東京",
+        "published_at": "2026-12-19 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-19",

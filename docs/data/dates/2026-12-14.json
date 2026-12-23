@@ -178,8 +178,8 @@
     "summary": "・特別番組『よみがえりの聖域 吉瀬美智子が歩く熊野古道』を2027年1月5日（火）20:00より放送いたします。\n・826年の時を超え、1201年の藤原定家の日記を手がかりに吉瀬美智子が中辺路を歩き、熊野三山（熊野本宮大社･熊野那智大社･熊野速玉大社）を巡ります。\n・BS日テレの番組がもっと楽しくなる！「BS日テレマガジン」は、よみがえりの聖域 吉瀬美智子が歩く熊野古道  あした行けるニッポンの世界遺産 ２時間スペシャルの裏側や出演者の素顔に迫る面白記事が満載。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 60,
-    "is_featured": false,
+    "importance_score": 75,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【ＢＳ日テレ】「吉瀬美智子が世界遺産・熊野古道を歩く！」",
@@ -198,6 +198,12 @@
         "url": "https://www.bs4.jp/world-heritage/",
         "source": "BS日テレ",
         "published_at": "2026-12-14 06:27"
+      },
+      {
+        "title": "【ＢＳ日テレ】「吉瀬美智子が世界遺産・熊野古道を歩く！」",
+        "url": "https://prtimes.com/main/html/rd/p/000001144.000125910.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-14 06:00"
       }
     ]
   },
@@ -244,7 +250,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 63,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山】高野山の精進料理を酷評したスペイン人女性が謝罪。動画の字幕の一文は別人の発言だった",

@@ -8,9 +8,9 @@
     "summary": "・和歌山市公式PRキャラクター「わかおしっ」のアクリルスタンドの販売が12月9日、「中和印刷紙器」（和歌山市久保丁）のオンラインストアで始まった。\n・（和歌山経済新聞）【写真】和歌山市公式PRキャラ「わかおしっ」ARアクスタ撮影アプリ「アクコレ」で和歌山市子を表示して撮影　同キャラクターは、和歌山市の認知度向上を目指す魅力発信プロモーションプロジェクトの一環。\n・市の2次利用制度を活用し、中和印刷紙器が商品化したアクリルスタンドのラインアップは、和歌山市全域を担当する「和歌山市子」、和歌山城エリアの「和歌山城子」、山東エリアの「山東竹ノ子」、和歌浦エリアの「和歌浦和歌子」、加太エリアの「加太鯛子（たいこ）」、雑賀崎エリアの「雑賀崎海老子（えびこ）」の全6種類。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -21,6 +21,8 @@
     "summary": "・テレビ番組「おかあさんといっしょ」で10代目「体操のお兄さん」として人気を博した「ひろみちお兄さん」こと佐藤弘道(さとう・ひろみち)さんが、12月22日、「串本町ふるさと大使」に委嘱されました。\n・ひろみちお兄さんは、本州最南端・和歌山県串本町の民間小型ロケット発射場「スペースポート紀伊」から打ち上げられる、東京のスペースワン社のロケット「カイロス」を応援するために作られた「串本カイロスロケット体操」を監修しました。\n・この日、東京都千代田区の和歌山県東京事務所で、串本町の田嶋勝正(たしま・かつまさ)町長がひろみちお兄さんに委嘱状を手渡しました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 120,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "ひろみちお兄さんが「串本町ふるさと大使」に",
@@ -51,10 +53,20 @@
         "url": "https://news.yahoo.co.jp/articles/bd297e3d75693c75043deccde033a5b40e34d04a/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-22 16:41"
+      },
+      {
+        "title": "ひろみちお兄さんが「串本町ふるさと大使」に",
+        "url": "https://news.wbs.co.jp/222669",
+        "source": "WBS和歌山放送ニュース",
+        "published_at": "2026-12-22 22:57"
+      },
+      {
+        "title": "和歌山県のご当地ナンバープレート・デザイン決定 (WBS和歌山放送ニュース)",
+        "url": "https://news.yahoo.co.jp/articles/97c0b6d90ce0bf3fbdd14e6686373dc13330680e/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-22 16:48"
       }
-    ],
-    "importance_score": 90,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -65,9 +77,9 @@
     "summary": "・和歌山県警によると、１２月２２日午後４時頃、和歌山市北島地区で、児童への声かけが発生しました。\n・「お前なんな、殺されたいんか」■現場付近の施設・和歌山市立野崎小学校、和歌山市立河北中学校、紀ノ川。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -78,9 +90,9 @@
     "summary": "・拡大する吉瀬美智子が世界遺産・熊野古道を歩く特別番組「よみがえりの聖域 吉瀬美智子が歩く熊野古道」が、2027年1月5日20時からBS日テレとBS日テレ4Kで放送される。\n・語りは吉瀬と小原雅人が務める。\n・旅の手がかりは、歌人・藤原定家が1201年に後鳥羽上皇の熊野詣に同行した際の記 ...続きを読む。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -91,9 +103,9 @@
     "summary": "・小・中学生による英語スピーチコンテストの決勝大会が、このほど、和歌山市で開かれました。\n・「第３２回ジョン・ケンドリック杯小・中学生英語スピーチコンテスト」の決勝大会は、このほど、和歌山市の紀の国住宅河西コミュニティセンターで開かれ、１次審査を通過した小学生１３人と中学生９人が出場しました。\n・▶読売ジャイアンツ 和歌山県御坊市出身の泉口友汰選手 電子申告e-TaxをPR 来年2月16日から確定申告審査の結果、中学生の部は、橋本市立橋本中央中学校２年の曽和栄斗さんが、小学生の部は智辯学園和歌山小学校６年の細川陽菜さんが優勝しました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -104,8 +116,41 @@
     "summary": "・最高気温は平年値より２．６度高い１４．２度と１２月上旬並みの最高気温だった。\n・２２日の和歌山市は最低気温が今季最低なのもあって、市内中心部の人通りは少なかった感じだった。\n・南海和歌山市駅周辺も昼間は人通りが閑散としていた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-22",
+    "title": "【和歌山県】12/23の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1176479",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-22 19:30",
+    "summary": "・和歌山地方気象台が12月22日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山15℃、潮岬16℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山県】12/22の天気予報",
+        "url": "https://www.fnn.jp/articles/-/1176090",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-22 05:10"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-22",
+    "title": "南紀に加えホームライナー、快速みえも JR東海、チケットレス乗車拡大：ニュース",
+    "url": "https://biz.chunichi.co.jp/news/article/10/135430/",
+    "source": "中日BIZナビ",
+    "published_at": "2026-12-22 19:21",
+    "summary": "・JR東海は22日、スマートフォンなどで指定席を予約できるチケットレス乗車サービスの対象を拡大すると発表した。\n・既に導入を公表していた特急「南紀」に加え、新たに特急「ふじかわ」や「ホームライナー」、快速「みえ」にも導入する。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {
@@ -117,9 +162,16 @@
     "summary": "・９割が導入に賛成　図柄入り和歌山ナンバー、県がアンケート。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 8,
+    "importance_score": 23,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "「八咫烏の道案内」を提案 県版図柄ナンバープレート",
+        "url": "https://wakayamashimpo.co.jp/2026/12/20261222_140496.html",
+        "source": "わかやま新報",
+        "published_at": "2026-12-22 15:25"
+      }
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -430,7 +482,7 @@
     "summary": "・２５～２８日に大阪市などで開かれる「第４０回全国都道府県対抗中学バレーボール大会」（日本バレーボール協会など主催）に、和歌山県選抜チームとして紀南から男女６人が出場する。\n・【紀南から男女各３人／２５～２８日に全国大会／中学バレー県選抜の記事】　大会は将来のオリンピック選手を発掘することが目的。\n・県選抜チームに紀南からメンバー入りしているのは次の皆さん。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 24,
+    "importance_score": 39,
     "is_featured": false,
     "related_articles": [
       {
@@ -438,6 +490,12 @@
         "url": "https://www.agara.co.jp/article/729917",
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-22 14:30"
+      },
+      {
+        "title": "県選抜に紀南から６人 全国中学バレーボール、和歌山 (紀伊民報)",
+        "url": "https://news.yahoo.co.jp/articles/7ef9ad009fbdd8021156260bcf0dfb1e2d7c5a70/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-22 16:25"
       }
     ]
   },
@@ -553,9 +611,9 @@
     "summary": "・明治安田生命保険相互会社の執行役員で近畿地区リレーション本部長の長谷川誓子さんが１７日、和歌山市福町の和歌山新報社を訪れ、津村周社長と意見交換した。\n・地方の事務職として入社し、２０２４年４月、女性の生え抜き職員では同社で２人目となる役員に登用された。\n・意見交換では、イベントの開催やスポーツ振興、にぎわい創出や持続可能な社会づくりなど、同社の地域に根差した取り組みが話題にのぼった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -566,9 +624,16 @@
     "summary": "・（和歌山）有田川町粟生でクマ出没　１２月２２日。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "（和歌山）有田川町粟生でクマ出没　１２月２２日",
+        "url": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1507990031838478341",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-22 15:07"
+      }
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -735,6 +800,8 @@
     "summary": "・近畿地方で今季一番の冷え込みとなった２２日、本州最南端の町・和歌山県串本町では、冬の風物詩「海霧」が発生しました。\n・本州最南端の町、和歌山県串本町の田原海岸では２２日朝、冬の風物詩となっている「海霧」が発生し、海面に白い霧が立ち込めました。\n・温暖な気候で知られる、和歌山の南紀地方でも、冷え込み、串本町（潮岬）では７．５度となりました。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 29,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "“金色の雲”の上を漁船が進む幻想的光景 本州最南端の和歌山・串本町で冬の風物詩「海霧」発生",
@@ -742,9 +809,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-22 10:47"
       }
-    ],
-    "importance_score": 29,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -840,19 +905,6 @@
     "summary": "・★お天気川柳★晴れた空ノー残業デーは寄り道日和ーーおはようございます！和歌山市専用のお天気サポートAIです！■きょうのざっくり天気■【気温の目安】昨日と比べて、最低気温は4℃で2℃低く、冷えるタイミングがありそうです。\n・最高気温は14℃で2℃高い見込みです。\n・■ポイント■＜服装＞朝は気温5〜8℃、夜は気温8〜11℃の予想で、厚手のコートでしっかり防寒しておくと安心です。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-22",
-    "title": "【和歌山県】12/22の天気予報",
-    "url": "https://www.fnn.jp/articles/-/1176090",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-22 05:10",
-    "summary": "・和歌山地方気象台が12月22日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山14℃、潮岬15℃でしょう。\n・各地の天気予報は以下の通りです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
