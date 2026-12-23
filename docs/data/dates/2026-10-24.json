@@ -510,6 +510,8 @@
     "summary": "・由良町「由良あかつき園」で「中紀フェスティバル」。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "由良町「由良あかつき園」で「中紀フェスティバル」",
@@ -517,9 +519,7 @@
         "source": "WBS和歌山放送ニュース",
         "published_at": "2026-10-24 14:34"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-24",

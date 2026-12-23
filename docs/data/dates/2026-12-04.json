@@ -672,6 +672,8 @@
     "summary": "・生保県協が車両寄贈 由良町社協へ こども食堂に寄付も ／和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "生保県協が車両寄贈 由良町社協へ こども食堂に寄付も ／和歌山",
@@ -679,9 +681,7 @@
         "source": "毎日新聞",
         "published_at": "2026-12-04 05:04"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-04",

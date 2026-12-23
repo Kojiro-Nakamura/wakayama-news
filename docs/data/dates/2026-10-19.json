@@ -541,6 +541,8 @@
     "summary": "・ネイチャーポジティブ 農水省コーディネーターらみなべ町視察。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ネイチャーポジティブ 農水省コーディネーターらみなべ町視察",
@@ -548,9 +550,7 @@
         "source": "日高新報",
         "published_at": "2026-10-19 14:46"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-19",

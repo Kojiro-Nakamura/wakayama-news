@@ -67,6 +67,8 @@
     "summary": "・和歌山地方気象台が12月21日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山14℃、潮岬15℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/21の天気予報",
@@ -74,9 +76,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-21 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-21",
@@ -387,9 +387,16 @@
     "summary": "・花山温泉が「湯シュラン」三つ星に認定 市長に報告 和歌山。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 5,
+    "importance_score": 20,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "花山温泉が「湯シュラン」三つ星に認定 市長に報告 和歌山",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RUi1oZXJWczUzNk5xRXREc3Z2TFNxX2lLUkNOTnFPSXc4eWpSNURyV1BSd09QQWVmNEcybFc4Qy1TSWdtUjJfTm1md0M3WUJzXzhXZlYzQ1lHUHQ1S0sw?oc=5",
+        "source": "NHKニュース",
+        "published_at": "2026-12-21 18:45"
+      }
+    ]
   },
   {
     "article_date": "2026-12-21",
@@ -439,9 +446,16 @@
     "summary": "・そんな癒やしの音を奏でる楽器を次々と世に出しているのが、本州最南端の和歌山県串本町にある「さざなみ楽器工房」。\n・代表の長谷川敬祐さんは、波の音が聞こえる工房で理想の音を追求している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 6,
+    "importance_score": 21,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "海のそばから、長く響く癒やしの音 さざなみドラム、和歌山・串本の楽器工房",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xT3VWcjl1cHlFZ3NUN1lHM3QtZkM3ZFMzckw1NENIZWdGaUNwYjNiYWxna2F2RDdtcGUwaGFaREYtbklHT2lfRy1sRS1xejNGeVcxT2pIWU1HNGd5Z2c?oc=5",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-21 17:40"
+      }
+    ]
   },
   {
     "article_date": "2026-12-21",
@@ -565,6 +579,19 @@
     "importance_score": 15,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-21",
+    "title": "第10回 和歌山県 WFA U-13サッカーリーグ2026（11人制/8人制）12/12結果更新！次戦12/19.20 未判明分の情報募集",
+    "url": "https://www.juniorsoccer-news.com/posts/post-1927976",
+    "source": "Green Card ニュース",
+    "published_at": "2026-12-21 15:13",
+    "summary": "・目次・大会組合せ・結果・大会概要・過去の結果。\n・リーグ戦表より情報ありがとうございます！ほか参照：アズール 、ノガーナ。\n・▽和歌山北高校西校舎G16:00　TRIGGER　4-1　アズール。",
+    "summary_type": "auto",
+    "category": "スポーツ",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-21",
