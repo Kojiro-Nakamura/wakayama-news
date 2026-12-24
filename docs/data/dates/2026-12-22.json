@@ -96,9 +96,9 @@
     "summary": "・政府は２２日、経協インフラ戦略会議を開き、現行のインフラシステム海外展開戦略の改定版を示した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -573,7 +573,7 @@
     "summary": "・和歌山県は、県内の観光情報を広く発信するため、北山村がベスト・ツーリズム・ビレッジに認定されたことをお知らせします。\n・2026年12月10日（現地時間）に、UN Tourism（国連世界観光機関）がアルゼンチン・ブエノスアイレスで開催したベスト・ツーリズム・ビレッジ by UN Tourism 2026セレモニーにおいて、和歌山県東牟婁郡北山村（村長：泉 清久）を「ベスト・ツーリズム・ビレッジ」に認定しました。\n・北山村は、和歌山県内では昨年の高野山に続く2地域目の認定です。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 84,
+    "importance_score": 99,
     "is_featured": true,
     "related_articles": [
       {
@@ -604,6 +604,12 @@
         "title": "和歌山県北山村、ベスト・ツーリズム・ビレッジに認定",
         "url": "https://news.dellows.jp/1788272/",
         "source": "Dellows News",
+        "published_at": "2026-12-22 11:00"
+      },
+      {
+        "title": "和歌山県の北山村がUN Tourism「ベスト・ツーリズム・ビレッジ」に認定",
+        "url": "https://www.shinmai.co.jp/news/article/PRPTc182609_r137",
+        "source": "信濃毎日新聞デジタル",
         "published_at": "2026-12-22 11:00"
       }
     ]

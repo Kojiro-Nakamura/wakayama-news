@@ -530,6 +530,8 @@
     "summary": "・和歌山県有田地域 観光経済新聞社関西支局を訪問 スタンプラリーなどPR。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県有田地域 観光経済新聞社関西支局を訪問 スタンプラリーなどPR",
@@ -537,9 +539,7 @@
         "source": "観光経済新聞",
         "published_at": "2026-10-24 14:05"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-10-24",

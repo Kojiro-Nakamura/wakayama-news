@@ -205,9 +205,9 @@
     "summary": "・コーヒーの実を摘むミドファームの道仙信也さん＝和歌山県日高川町。\n・海のそばから、長く響く癒やしの音　さざなみドラム、和歌山・串本の楽器工房。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-15",
@@ -218,6 +218,8 @@
     "summary": "・デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練",
@@ -225,9 +227,7 @@
         "source": "ソフトバンク",
         "published_at": "2026-12-15 14:45"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -238,6 +238,8 @@
     "summary": "・スペイン出身の女子プロパデル選手で世界ランク85位のルシア・ペレス・パラ選手が2026年12月14日、高野山の精進料理を「吐きそう」などと酷評したSNS上の動画が批判されたことを受け、Xで改めて謝罪した。\n・高野山の宿坊を訪れたパラ選手は、精進料理を前にお椀を手に取って匂いを嗅ぐと、「オエッ」と声を上げ、えずくようなそぶりを見せ「吐きそうな匂い」とひと言。\n・誠に申し訳ございませんでした」と謝罪し、「精進料理に関する私の言動は、神聖な場所である高野山、何世紀にもわたって受け継がれてきた仏教の伝統、そして日本文化に対する、著しく敬意を欠くものでした」とコメント。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 69,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "高野山の精進料理吐き出し動画で炎上…パデル競技スペイン人選手が謝罪「著しく敬意を欠くもの」",
@@ -263,9 +265,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-15 12:40"
       }
-    ],
-    "importance_score": 69,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-15",
@@ -348,6 +348,8 @@
     "summary": "・すさみ町でいちご園オープン。",
     "summary_type": "auto",
     "category": "経済・産業",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "すさみ町でいちご園オープン",
@@ -355,9 +357,7 @@
         "source": "テレビ和歌山",
         "published_at": "2026-12-15 13:35"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-15",
