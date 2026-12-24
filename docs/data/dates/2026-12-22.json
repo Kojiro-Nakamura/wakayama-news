@@ -21,7 +21,7 @@
     "summary": "・テレビ番組「おかあさんといっしょ」で10代目「体操のお兄さん」として人気を博した「ひろみちお兄さん」こと佐藤弘道(さとう・ひろみち)さんが、12月22日、「串本町ふるさと大使」に委嘱されました。\n・ひろみちお兄さんは、本州最南端・和歌山県串本町の民間小型ロケット発射場「スペースポート紀伊」から打ち上げられる、東京のスペースワン社のロケット「カイロス」を応援するために作られた「串本カイロスロケット体操」を監修しました。\n・この日、東京都千代田区の和歌山県東京事務所で、串本町の田嶋勝正(たしま・かつまさ)町長がひろみちお兄さんに委嘱状を手渡しました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 120,
+    "importance_score": 135,
     "is_featured": true,
     "related_articles": [
       {
@@ -65,6 +65,12 @@
         "url": "https://news.yahoo.co.jp/articles/97c0b6d90ce0bf3fbdd14e6686373dc13330680e/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-22 16:48"
+      },
+      {
+        "title": "和歌山県のご当地ナンバープレート・デザイン決定 (WBS和歌山放送ニュース)",
+        "url": "https://news.yahoo.co.jp/articles/97c0b6d90ce0bf3fbdd14e6686373dc13330680e/images/001",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-22 16:48"
       }
     ]
   },
@@ -80,6 +86,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-22",
+    "title": "インフラ輸出、３０年に５０兆円",
+    "url": "https://wakayama.keizai.biz/gpnews/1780124/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-22 21:07",
+    "summary": "・政府は２２日、経協インフラ戦略会議を開き、現行のインフラシステム海外展開戦略の改定版を示した。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-22",
@@ -129,6 +148,8 @@
     "summary": "・和歌山地方気象台が12月22日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山15℃、潮岬16℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/22の天気予報",
@@ -136,9 +157,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-22 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-22",
@@ -149,9 +168,9 @@
     "summary": "・JR東海は22日、スマートフォンなどで指定席を予約できるチケットレス乗車サービスの対象を拡大すると発表した。\n・既に導入を公表していた特急「南紀」に加え、新たに特急「ふじかわ」や「ホームライナー」、快速「みえ」にも導入する。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-22",
@@ -748,7 +767,7 @@
     "summary": "・和歌山県では「温泉」と「食」などの地域資源を組み合わせ、冬季の誘客を図っています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 30,
+    "importance_score": 45,
     "is_featured": false,
     "related_articles": [
       {
@@ -762,6 +781,12 @@
         "url": "https://love-spo.com/article/%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E9%82%A3%E6%99%BA%E5%8B%9D%E6%B5%A6%E7%94%BA%E3%81%A7%E7%94%9F%E3%81%BE%E3%81%90%E3%82%8D%E3%82%92%E5%91%B3%E3%82%8F%E3%81%86%E3%80%8C%E3%82%84%E3%82%8A%E3%81%99/",
         "source": "ラブすぽ",
         "published_at": "2026-12-22 12:01"
+      },
+      {
+        "title": "和歌山県那智勝浦町で生まぐろを味わう「やりすぎまぐろフェス2027」を2027年1月23日（土）～1月30日（土）開催",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wdVFMUm9vR3dwYTlnbDhxcTA1X0QwbUVyc2J5U040RUM3Z0hGenZySmJrYTYtc3BiN1FHYWRENGlrdFN2XzZVejRQMHhQdHhHOGUxQnlfWVUya0lkVjZmRFlQbEdELUZhZjJ2RUJ3?oc=5",
+        "source": "au Webポータル",
+        "published_at": "2026-12-22 12:04"
       }
     ]
   },

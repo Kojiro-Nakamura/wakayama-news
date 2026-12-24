@@ -47,8 +47,15 @@
     "summary": "・本イベントは、有田みかんの認知向上と、有田地域への誘客・周遊促進、消費拡大を目的に実施するものです。\n・対象店舗での商品購入や観光地への訪問をスタンプ取得の機会とし、参加者が有田地域を巡りながら、地域の食や観光の魅力に触れられる仕組みとしています。\n・開催期間中に対象スポットを訪れ、スタンプを集めます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 6,
-    "is_featured": false
+    "importance_score": 21,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "ありだ広域交流協議会、「めぐっておいしい！有田みかんスタンプラリー」を2026年9月1日（火）～2027年1月31日（日）に開催",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cEtTanlvTURFTXJZWHJyRmhfLVVJeXFfQ3lleS0tNkdjN2VUT0pqM2ZwaDZuUnc3Q2NSdy1rV0VDOFN4YXpqZWlLNGwxb2VmVGFJQzZGQjJxemlZU0NLM3I4dXh4QUFScUhMU1ZB?oc=5",
+        "source": "PR TIMES",
+        "published_at": "2026-08-24 16:00"
+      }
+    ]
   }
 ]

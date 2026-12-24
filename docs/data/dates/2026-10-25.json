@@ -919,7 +919,7 @@
     "summary": "・和歌山 由良町全域と広川町の一部に避難指示。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 50,
+    "importance_score": 65,
     "is_featured": false,
     "related_articles": [
       {
@@ -939,6 +939,12 @@
         "url": "https://news.web.nhk/newsweb/na/nd-20261025de65144",
         "source": "NHKニュース",
         "published_at": "2026-10-25 14:06"
+      },
+      {
+        "title": "和歌山 由良町全域と広川町の一部に避難指示",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96MGd4eVdrdHptRFB1ams0dF9rVTBUUUl3QWNCVzVhR0FkYllfbVZEd011VkVxMXVCMFhMem1wblNWZldZQXBEZTRSSzVNQmlWYTE0ZDhPTFRWM1htbFRN?oc=5",
+        "source": "NHKニュース",
+        "published_at": "2026-10-25 16:00"
       }
     ]
   },
