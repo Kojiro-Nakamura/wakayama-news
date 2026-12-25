@@ -8,6 +8,8 @@
     "summary": "・地図で位置や経路確認　住民と防災学習、和歌山県白浜町富田中。\n・和歌山の上富田ＦＣ全国へ 小学生サッカー。\n・上富田ＦＣが優勝　12歳以下の和歌山県大会、サッカー。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 35,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "全国大会へＧＯ！ 町長へ意気込み、上富田ＦＣ、和歌山（紀伊民報）",
@@ -15,9 +17,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-24 16:25"
       }
-    ],
-    "importance_score": 35,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -28,8 +28,28 @@
     "summary": "・和歌山市で創業した印刷会社の中和印刷紙器は、自社運営のオンラインショップ「中和印刷ネットショップ」で、和歌山市公式PRキャラクター「わかおしっ」のグッズ販売を12月9日(水)から開始した。\n・「わかおしっ」は、「キャラクターを通して和歌山市を「推して」もらいたい」という願いを込めて誕生した、和歌山市魅力発信プロモーションプロジェクトの公式PRキャラクターだ。\n・和歌山市全域と、市内の和歌山城、加太、雑賀崎、和歌浦、山東という5つの魅力あるエリアを担当する6人のキャラクターが、それぞれの地域の歴史や文化、グルメなどの魅力を発信している。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-24",
+    "title": "ふるさと納税の返礼品に花王和歌山工場で製造された日用品4品が新登場！",
+    "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-24-115515-128/",
+    "source": "Excite エキサイト",
+    "published_at": "2026-12-24 21:40",
+    "summary": "・和歌山県和歌山市では、ふるさと納税の返礼品として、花王株式会社により和歌山工場で製造されている、「ニュービーズ　大　800g」、「除菌洗浄トイレハイター　500ml」、「強力カビハイター　ハンディスプレー 400ml」、「強力カビハイター　つけかえ用　400ml」の4品を新たに追加しました。\n・毎日の洗濯や住まいのお手入れに欠かせない日用品を、和歌山市のふるさと納税からお選びいただけます。\n・今回返礼品として採用された製品はいずれも同工場で製造されており、ふるさと納税を通じて地域で生み出される製品の魅力を全国へ発信するとともに、和歌山市への応援の輪を広げてまいります。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "ふるさと納税の返礼品に花王和歌山工場で製造された日用品4品が新登場！",
+        "url": "https://news.nicovideo.jp/watch/nw20170665?news_ref=watch_20_nw20136879",
+        "source": "ニコニコニュース",
+        "published_at": "2026-12-24 11:01"
+      }
+    ],
+    "importance_score": 27,
     "is_featured": false
   },
   {
@@ -41,6 +61,8 @@
     "summary": "・シュートを放つ高野山の林田（16）=2026年12月24日、東京体育館（朝日新聞）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "1、2年生だけの高野山が初勝利「前任校の卒業生が」と指揮官が感謝 [和歌山県]",
@@ -48,9 +70,7 @@
         "source": "朝日新聞",
         "published_at": "2026-12-24 21:38"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -61,9 +81,9 @@
     "summary": "・和歌山県警和歌山西署は24日、和歌山市内の60代の女性が計約1億3000万円の特殊詐欺被害に遭ったと発表した。\n・【図解】詐欺事件の容疑者　年齢別で最も多いのは…　同署によると、女性は7月初旬ごろ、北海道警を名乗る男から電話で「詐欺グループの一員として疑いがかけられている。\n・【関西の雪 どうなる?】大阪・京都・兵庫・滋賀・奈良・和歌山　近畿地方30日（水）にかけて3時間ごとの雪と雨のシミュレーション。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 15,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -74,9 +94,9 @@
     "summary": "・和歌山弁護士会は24日、業務上横領罪などで公判中の矢田裕己弁護士（42）について、弁護士としての品位を失う非行があったとして22日付で除名処分にしたと発表した。\n・弁護士会の吉沢尚美会長は「会員の行った重大な犯罪行為により、被害に遭った方や関係者におわび申し上げる」と謝罪した。\n・起訴状によると、矢田被告は、弁護士業務で依頼者のために預かり保管していた示談金や解決金などの現金を自己の用途に充てるために横領したとして同罪などで8回起訴されている。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -87,6 +107,8 @@
     "summary": "・和歌山市の60代女性が約1億4000万円だまし取られる被害。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 23,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「詐欺グループの一員と疑い」警察官名乗る電話で1億円超詐取　和歌山の60代女性が被害",
@@ -94,9 +116,7 @@
         "source": "イザ！",
         "published_at": "2026-12-24 13:04"
       }
-    ],
-    "importance_score": 23,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -107,9 +127,9 @@
     "summary": "・物価高の影響はクリスマスケーキにも 和歌山。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -120,16 +140,22 @@
     "summary": "・開催4年目を迎える今回は、全長約3.5kmにわたる約500本の街路樹を160万9,700球ものLEDライトが彩り、2026年11月21日（土）には「街路イルミネーションで使用されたLEDライト球の最多数」としてギネス世界記録™に認定されました。\n・そんな世界一のイルミネーションストリートを舞台に開催されるのが、妖怪をテーマにした謎解きイベント「妖怪ナゾトキラリー」です。\n・参加無料！スマートフォンを片手に和歌山の街を散策。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 36,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山のギネスに認定されたイルミネーションストリートで体験型謎解きイベント「妖怪ナゾトキラリー」開催",
         "url": "https://news.mynavi.jp/article/20261224-5592337/",
         "source": "マイナビニュース",
         "published_at": "2026-12-24 10:20"
+      },
+      {
+        "title": "【参加無料】ギネス世界記録(TM)認定のイルミネーションを巡る「妖怪ナゾトキラリー」開催！｜和歌山",
+        "url": "https://topics.smt.docomo.ne.jp/article/tabizine/region/tabizine-702959",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-24 21:00"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -140,9 +166,9 @@
     "summary": "・民主改革の会の小川淳也代表は２４日、国会内で記者団に「本年をもって事実上、解党する」と表明した。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -153,9 +179,9 @@
     "summary": "・ラグビーのリーグワンは２４日、東京都内で開いた社員総会と理事会で新役員を選出し、リーグ発足の２０２１年から専務理事を務めてきた東海林一氏（右）が、新理事長に決まった。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -166,6 +192,8 @@
     "summary": "・柳ヶ浦が高知中央に快勝し初戦突破…古閑蓮が24得点、2回戦でシード校の開志国際と対戦。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 81,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "初出場の高野山が尽誠学園との接戦を制し大会初勝利…5人が2ケタ得点の活躍で2回戦へ",
@@ -184,10 +212,20 @@
         "url": "https://basketballking.jp/news/japan/20261224/649761.html",
         "source": "バスケットボールキング",
         "published_at": "2026-12-24 18:57"
+      },
+      {
+        "title": "女子の桜花学園など3回戦へ 男子は高野山が尽誠学園に競り勝つ 全国高校バスケ第2日",
+        "url": "https://www.sankei.com/article/20261224-C4WV6OINQZMERIC2L4J5FTGQGY/",
+        "source": "産経ニュース",
+        "published_at": "2026-12-24 20:01"
+      },
+      {
+        "title": "初出場の高野山が尽誠学園との接戦を制し大会初勝利…5人が2ケタ得点の活躍で2回戦へ（バスケットボールキング）",
+        "url": "https://news.yahoo.co.jp/articles/f7c0f2febf87287fac518a4238ae1569f894a89c",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-24 18:57"
       }
-    ],
-    "importance_score": 51,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -198,9 +236,9 @@
     "summary": "・（１２月２４日）全国高校バスケットボール選手権大会の結果です。\n・今日は男子の県代表・高野山が香川代表の尽誠学園と対戦し、７９対７６、接戦をものにしました。\n・高野山、明日は２回戦福井代表の北陸と対戦します。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -211,9 +249,9 @@
     "summary": "・バスケットボールの全国高校選手権第2日は24日、東京体育館で女子2回戦が行われ、創部2年で初出場の高野山（和歌山）が準優勝2度の強豪、尽誠学園（香川）との熱戦を制した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -224,9 +262,9 @@
     "summary": "・（１２月２４日）湯浅町の町営野球場の整備・管理にかかる指名競争入札で、参加業者に最低制限価格を漏らしたなどとして、県警に書類送検されていた上山章善前町長が、今日、官製談合防止法違反などの罪で和歌山地方検察庁に在宅起訴されました。\n・起訴状によりますと、湯浅町の前町長・上山章善被告（８７）は、在任中の一昨年１０月に行われた「なぎの里野球場内野整備工事」の指名競争入札に際し、町内の建設業・株式会社中井組の関係者に事前に最低制限価格を教えて落札させたとされています。\n・また、建設業の中井照人被告（７７）と会社員の中井賢次被告（７５）も公契約関係競売入札妨害の罪で在宅起訴されていて、中井照人被告は当時、湯浅建設業協会の副会長で経理を兼務、町が発注する公共工事の指名競争入札で協会会員が受注できるようにするための連絡調整等の業務を担当していました。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -237,9 +275,9 @@
     "summary": "・和歌山 湯浅町前町長を官製談合などの罪で在宅起訴 本人は否認。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -726,9 +764,9 @@
     "summary": "・和歌山県は、県庁各分野の業務で特に優れた貢献をした職員２３人を２０２６年度の特別優良表彰に選んだ。\n・功績は、全国育樹祭の円滑な運営、熊本地震の広域応援の調整、クビアカツヤカミキリの防除技術の開発など多岐にわたり、２３日に県庁正庁で表彰式が行われた。\n・宮﨑泉知事は受賞者一人ひとりに表彰状を手渡し、「それぞれの部署で素晴らしい仕事をされた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 23,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -915,19 +953,6 @@
   },
   {
     "article_date": "2026-12-24",
-    "title": "ふるさと納税の返礼品に花王和歌山工場で製造された日用品4品が新登場！",
-    "url": "https://news.nicovideo.jp/watch/nw20170665?news_ref=watch_20_nw20136879",
-    "source": "ニコニコニュース",
-    "published_at": "2026-12-24 11:01",
-    "summary": "・ふるさと納税の返礼品に花王和歌山工場で製造された日用品4品が新登場！",
-    "summary_type": "auto",
-    "category": "地域・一般",
-    "importance_score": 0,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-24",
     "title": "和歌山駅に「にゃんダーランド」玄関口が完成　和歌山電鉄",
     "url": "https://topics.smt.docomo.ne.jp/article/asahi_region/nation/asahi_region-ASVDR3QTKVDRPXLB00HM",
     "source": "ｄメニューニュース",
@@ -935,7 +960,7 @@
     "summary": "・「よんたま」（左）と「ごたま」も出席した和歌山駅での式典=2026年12月17日、和歌山市美園町5丁目、松永和彦撮影。\n・和歌山電鉄貴志川線の和歌山駅のホームなどが改装され、17日にお披露目された。\n・その一環で、王国の玄関口（ゲートウェー）となる和歌山駅をリニューアルした。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": false,
     "related_articles": [
       {
@@ -948,6 +973,12 @@
         "title": "和歌山駅に「にゃんダーランド」玄関口が完成 和歌山電鉄",
         "url": "https://www.asahi.com/articles/ASVDR3QTKVDRPXLB00HM.html",
         "source": "朝日新聞",
+        "published_at": "2026-12-24 10:45"
+      },
+      {
+        "title": "和歌山駅に「にゃんダーランド」玄関口が完成 和歌山電鉄（朝日新聞）",
+        "url": "https://news.yahoo.co.jp/articles/9e0669c2e8dc83ad8cf55286005ba9d0c4a07afa",
+        "source": "Yahoo!ニュース",
         "published_at": "2026-12-24 10:45"
       }
     ]
@@ -1026,9 +1057,9 @@
     "summary": "・開所された現地警戒所から巡回に出発する和歌山県警のパトカー＝１８日午後、和歌山県太地町。\n・和歌山県警は１８日、イルカなど小型鯨類の追い込み漁が同県太地町で９月１日に始まるのを前に、反捕鯨団体などの違法な活動を監視する現地警戒所の開所式を開いた。\n・現地警戒所は漁が行われる町の畠尻湾近くの高台に２０２０年に建設された。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -1039,9 +1070,9 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月23日)2026年12月23日。\n・高野山(和歌山県)のアメダスによる2026年12月23日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -1052,9 +1083,9 @@
     "summary": "・小印南町（こいなみちょう）７ハロンＣ１二４歳以上予想印｜2026年3月26日 園田5R。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",

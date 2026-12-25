@@ -178,7 +178,7 @@
     "summary": "・2027年の旅行はコレ！「南紀熊野でやってみたいこと選手権」結果発表！1位は那智勝浦町「生まぐろを食べる」。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 69,
+    "importance_score": 84,
     "is_featured": true,
     "related_articles": [
       {
@@ -203,6 +203,12 @@
         "title": "2027年の旅行はコレ！「南紀熊野でやってみたいこと選手権」結果発表！1位は那智勝浦町「生まぐろを食べる」",
         "url": "https://www.agara.co.jp/article/730604",
         "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-23 11:00"
+      },
+      {
+        "title": "2027年の旅行はコレ！「南紀熊野でやってみたいこと選手権」結果発表！1位は那智勝浦町「生まぐろを食べる」",
+        "url": "https://prtimes.com/main/html/rd/p/000000140.000182609.html",
+        "source": "PR TIMES",
         "published_at": "2026-12-23 11:00"
       }
     ]
@@ -822,6 +828,19 @@
   },
   {
     "article_date": "2026-12-23",
+    "title": "西村さん（印南小）最優秀／南部ライオンズクラブ 平和ポスター",
+    "url": "https://www.agara.co.jp/article/730469",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-23 14:30",
+    "summary": "・西村さん（印南小）最優秀／南部ライオンズクラブ 平和ポスター。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-23",
     "title": "導きの神・八咫烏にPRキャラクター「きいちゃん」 和歌山のナンバープレート図柄決まる（産経新聞）",
     "url": "https://news.yahoo.co.jp/articles/5a93aea6c7ef6cdacc6203243770b5e0fd8c8a20",
     "source": "Yahoo!ニュース",
@@ -976,6 +995,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-23",
+    "title": "「故郷が一つ増える感覚」。和歌山県田辺市の関係人口プログラムTANABEES参加者が語る、移住だけじゃない地域との新しいつながり方",
+    "url": "https://drivemedia.etic.or.jp/75751/",
+    "source": "DRIVEメディア",
+    "published_at": "2026-12-23 09:23",
+    "summary": "・地域プレイヤーと現地コーディネーター、関係人口が一緒になって、地域の課題や可能性に向き合ってみる──。\n・そんな新しい取り組みが、和歌山県田辺市主催の関係人口創出プログラム「TANABEES」で始まっています。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-23",
