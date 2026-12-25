@@ -74,7 +74,7 @@
     "summary": "・ネコの駅長で知られる和歌山県の和歌山電鉄貴志川線の「上下分離方式」での運行に向け、県と和歌山、紀の川両市は23日、和歌山市内で「貴志川線管理機構」の設立総会を開いた。\n・令和10年4月からの上下分離での運行を目指している。\n・上下分離方式は7年11月に自治体3者と和歌山電鉄が合意。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": false,
     "related_articles": [
       {
@@ -86,6 +86,12 @@
       {
         "title": "和歌山電鉄貴志川線「上下分離」へ 管理機構が設立総会 10年4月からの運行目指す",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUTZFUnVXNWZhaEYxLW1ySUxvR3BpQWZqNGZ2dnpKTkxIN3RGWmszLURZaWpLU1UzNHQ3aDFRYlVncEhkeFJ1cVZQVVI2dHR0QkpMc2dBcnFJSUl5WFJ5TjJ4LXNrRkJ6dWtlRnBCQTlIR1hmb0J4MS1PcU53aEhSdHNLdlJ5MllJQTAwcA?oc=5",
+        "source": "産経ニュース",
+        "published_at": "2026-12-23 21:00"
+      },
+      {
+        "title": "和歌山電鉄貴志川線「上下分離」へ 管理機構が設立総会 10年4月からの運行目指す",
+        "url": "https://www.sankei.com/article/20261223-WUOFBV2PVFLSTPH32RLV3HUE4M/?outputType=asynd",
         "source": "産経ニュース",
         "published_at": "2026-12-23 21:00"
       }
@@ -210,6 +216,8 @@
     "summary": "・和歌山県橋本市で日本遺産「葛城修験」の魅力を学ぶ講演会を2027年1月30日（土）開催！",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 45,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県橋本市で日本遺産「葛城修験」の魅力を学ぶ講演会を2027年1月30日（土）開催！",
@@ -222,10 +230,14 @@
         "url": "https://news.infoseek.co.jp/article/prtimes_000000139_000182609/",
         "source": "Infoseek",
         "published_at": "2026-12-23 13:45"
+      },
+      {
+        "title": "和歌山県橋本市で日本遺産「葛城修験」の魅力を学ぶ講演会を2027年1月30日（土）開催！",
+        "url": "https://prtimes.com/main/html/rd/p/000000139.000182609.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-23 11:00"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -630,7 +642,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 51,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "竹灯籠を贈る　福祉事業所が和歌山県田辺市へ",
@@ -687,9 +699,9 @@
     "summary": "・廃校舎の物語（９９）／川添中学校（白浜町市鹿野）／開校当時は寄宿舎併設。\n・廃校舎の物語（９８）／龍神中学校大熊分校 （田辺市龍神村）／小中一貫のような９年間。\n・廃校舎の物語（９７）／旧本宮小学校（田辺市本宮町本宮）／敷地は県文化財の屋敷跡。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -804,9 +816,9 @@
     "summary": "・振り返る ２０２６年紙面から（５）／教育・スポーツ／西野選手 広島２位指名。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -817,8 +829,8 @@
     "summary": "・地域の風景や観光資源などのイラストを取り入れた地方版自動車用図柄入りナンバープレートについて、和歌山県は22日、3つの候補を対象にした県民投票の結果、熊野地方に伝わる導きの神「八咫烏（やたがらす）」と県のPRキャラクター「きいちゃん」などを組み合わせたデザインに決定したと発表した。\n・決定したデザインの名称は「八咫烏の道案内」。\n・県は図柄入りナンバープレートの導入について令和7年12月～今年1月に県民アンケートを実施し、回答者約4180人の9割以上の賛同を得た。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 48,
-    "is_featured": false,
+    "importance_score": 63,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "導きの神・八咫烏にPRキャラクター「きいちゃん」 和歌山のナンバープレート図柄決まる (産経新聞)",
@@ -831,6 +843,12 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUtxQXd3TXp3LWVVU25FVmJpZEZabUtCT0d1TzdqLVc3M3lWWkdldzJfX09vaUNGbkZxRl9rY3ZuektlaGRxZWJMUENESXNhczhMY2dmSDIyQ3g0NUtIdERsRi1YSWFsN3NmLTFyLXVXUUhrbXRYTk5NcU5wNDRjOUhrSEN6am9IdjFCOVZ3?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-23 14:07"
+      },
+      {
+        "title": "導きの神・八咫烏にPRキャラクター「きいちゃん」 和歌山のナンバープレート図柄決まる",
+        "url": "https://www.sankei.com/article/20261223-GXW7BXUOVRPUBLIJLHLUA72NDQ/?outputType=asynd",
+        "source": "産経ニュース",
+        "published_at": "2026-12-23 14:00"
       }
     ]
   },
