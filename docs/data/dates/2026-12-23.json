@@ -158,7 +158,7 @@
     "summary": "・クリスマスケーキを彩るイチゴの収穫が最盛期を迎えています。\n・和歌山県那智勝浦町で収穫されているのは、黒潮がもたらす温暖な気候で育った「くろしお苺」です。\n・今シーズンは９月に雨の日が多く、生育不良がありましたが、徹底した栽培管理と１０月以降の気温低下で、例年通りの高品質なイチゴに仕上がりました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
@@ -166,6 +166,12 @@
         "url": "https://news.ntv.co.jp/n/ytv/category/society/yt0b66450678e5484b8e87deae8059ebdd",
         "source": "日テレNEWS NNN",
         "published_at": "2026-12-23 11:56"
+      },
+      {
+        "title": "クリスマスケーキを彩るイチゴ 収穫最盛期 和歌山・那智勝浦町",
+        "url": "https://www.asahi.co.jp/webnews/pages/abc_64321.html",
+        "source": "ABCテレビ",
+        "published_at": "2026-12-23 19:27"
       }
     ]
   },
@@ -254,6 +260,8 @@
     "summary": "・２０歳を迎える方々の輝かしい将来を祝福し、社会人としての決意も新たに希望にみちた第一歩を踏み出す機会として、平成１８年４月２日～平成１９年４月１日生まれの方を対象に、粉河ふるさとセンターにて「紀の川市はたちのつどい」を開催いたします。\n・「きのくにロボットフェスティバル2026」が12月20日、御坊市立体育館（御坊市薗）で開催された。\n・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "プレスリリース：令和9年紀の川市はたちのつどい 開催（PR TIMES）",
@@ -261,9 +269,7 @@
         "source": "毎日新聞",
         "published_at": "2026-12-23 15:53"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -770,6 +776,19 @@
   },
   {
     "article_date": "2026-12-23",
+    "title": "和歌山市中心部 ★満室想定表面利回12.02％★",
+    "url": "https://www.kenbiya.com/pp3/k/wakayama/wakayama-shi/re_4921634stt/",
+    "source": "健美家",
+    "published_at": "2026-12-23 14:45",
+    "summary": "・和歌山市中心部 ★満室想定表面利回12.02％★。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-23",
     "title": "本州最南端で冬支度／串本／海水浴場に防砂ネット",
     "url": "https://www.agara.co.jp/article/730441?rct=economy",
     "source": "AGARA 紀伊民報",
@@ -910,6 +929,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-23",
+    "title": "和歌山県和歌山市一棟アパート",
+    "url": "https://www.rakumachi.jp/syuuekibukken/kansai/wakayama/dim1002/3839792/show.html",
+    "source": "www.rakumachi.jp",
+    "published_at": "2026-12-23 11:06",
+    "summary": "・和歌山県和歌山市一棟アパート。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-23",
@@ -1077,8 +1109,15 @@
     "summary": "・和歌山市公式PRキャラクター「わかおしっ」のアクリルスタンドの販売が12月9日、「中和印刷紙器」（和歌山市久保丁）のオンラインストアで始まった。\n・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。\n・一般社団法人「しろにし」（有田川町二川）が12月8日、和歌山県庁で令和8年度「地域づくり表彰」を受けた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "和歌山市公式PRキャラ「わかおしっ」ARアクスタ撮影アプリ「アクコレ」で和歌山市子を表示して撮影",
+        "url": "https://wakayama.keizai.biz/photoflash/8151/",
+        "source": "和歌山経済新聞",
+        "published_at": "2026-12-23 04:57"
+      }
+    ]
   }
 ]
