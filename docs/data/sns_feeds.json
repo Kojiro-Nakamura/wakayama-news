@@ -1,9 +1,25 @@
 {
-  "updated_at": "2026-12-25T18:55:10.579382+09:00",
+  "updated_at": "2026-12-26T09:55:41.645273+09:00",
   "total_accounts": 79,
   "total_feeds": 47,
   "total_posts": 200,
   "posts": [
+    {
+      "account_id": "mayor-30201",
+      "account_name": "尾崎 太郎（和歌山市市長）",
+      "account_role": "和歌山市市長・和歌山市公式",
+      "category": "mayor",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "platform": "web",
+      "feed_label": "和歌山市公式新着情報",
+      "title": "出生記念樹",
+      "url": "https://www.city.wakayama.wakayama.jp/kurashi/douro_kouen_machi/1008322/1009985.html",
+      "summary": "出生記念樹を贈呈します",
+      "thumbnail": "",
+      "published_at": "2026-12-26 00:35",
+      "post_date": "2026-12-26"
+    },
     {
       "account_id": "mayor-30204",
       "account_name": "玉木 久登（有田市市長）",
@@ -34,6 +50,22 @@
       "summary": "移住交流拠点施設「くらしちゃる矢櫃」の予約カレンダーを更新しました",
       "thumbnail": "",
       "published_at": "2026-12-25 18:00",
+      "post_date": "2026-12-25"
+    },
+    {
+      "account_id": "mayor-30201",
+      "account_name": "尾崎 太郎（和歌山市市長）",
+      "account_role": "和歌山市市長・和歌山市公式",
+      "category": "mayor",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "platform": "web",
+      "feed_label": "和歌山市公式新着情報",
+      "title": "【和歌浦地区】濁り水の解消について",
+      "url": "https://www.city.wakayama.wakayama.jp/suido/1032420/1068633.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2026-12-25 17:48",
       "post_date": "2026-12-25"
     },
     {
@@ -306,22 +338,6 @@
       "summary": "",
       "thumbnail": "",
       "published_at": "2026-12-25 09:40",
-      "post_date": "2026-12-25"
-    },
-    {
-      "account_id": "mayor-30201",
-      "account_name": "尾崎 太郎（和歌山市市長）",
-      "account_role": "和歌山市市長・和歌山市公式",
-      "category": "mayor",
-      "area": "和歌山市",
-      "region_group": "紀北",
-      "platform": "web",
-      "feed_label": "和歌山市公式新着情報",
-      "title": "【和歌浦地区】濁り水の発生について",
-      "url": "https://www.city.wakayama.wakayama.jp/suido/1032420/1068633.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-25 09:34",
       "post_date": "2026-12-25"
     },
     {
@@ -3186,22 +3202,6 @@
       "summary": "",
       "thumbnail": "",
       "published_at": "2026-12-16 10:00",
-      "post_date": "2026-12-16"
-    },
-    {
-      "account_id": "mayor-30401",
-      "account_name": "大江 康弘（白浜町町長）",
-      "account_role": "白浜町町長・白浜町公式",
-      "category": "mayor",
-      "area": "白浜町",
-      "region_group": "紀南",
-      "platform": "web",
-      "feed_label": "白浜町公式新着情報",
-      "title": "令和8年度 甲種防火管理 新規講習（オンライン型講習・集合型講習）のご案内",
-      "url": "https://www.town.shirahama.wakayama.jp/soshiki/shobo/boshu/4047.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-16 08:30",
       "post_date": "2026-12-16"
     }
   ]

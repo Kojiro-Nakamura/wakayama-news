@@ -505,7 +505,7 @@
     "summary": "・和歌山県那智勝浦町で生まぐろを味わう「やりすぎまぐろフェス2027」を2027年1月23日（土）～1月30日（土）開催。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 75,
+    "importance_score": 90,
     "is_featured": true,
     "related_articles": [
       {
@@ -537,6 +537,12 @@
         "url": "https://www.jiji.com/jc/article?k=000000135.000182609&g=prt",
         "source": "時事ドットコム",
         "published_at": "2026-12-21 13:16"
+      },
+      {
+        "title": "和歌山県那智勝浦町で生まぐろを味わう「やりすぎまぐろフェス2027」を2027年1月23日（土）～1月30日（土）開催",
+        "url": "https://prtimes.com/main/html/rd/p/000000135.000182609.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-21 11:00"
       }
     ]
   },
