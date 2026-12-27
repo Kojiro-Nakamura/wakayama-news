@@ -8,6 +8,8 @@
     "summary": "・和歌山市で創業した印刷会社の中和印刷紙器は、自社運営のオンラインショップ「中和印刷ネットショップ」で、和歌山市公式PRキャラクター「わかおしっ」のグッズ販売を12月9日(水)から開始した。\n・「わかおしっ」は、「キャラクターを通して和歌山市を「推して」もらいたい」という願いを込めて誕生した、和歌山市魅力発信プロモーションプロジェクトの公式PRキャラクターだ。\n・和歌山市全域と、市内の和歌山城、加太、雑賀崎、和歌浦、山東という5つの魅力あるエリアを担当する6人のキャラクターが、それぞれの地域の歴史や文化、グルメなどの魅力を発信している。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山市公式PRキャラクター「わかおしっ」のアクスタ発売！創業90年の地元印刷会社が全6種を展開",
@@ -15,9 +17,7 @@
         "source": "ガジェット通信",
         "published_at": "2026-12-24 22:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -205,6 +205,8 @@
     "summary": "・和歌山 湯浅町前町長を官製談合などの罪で在宅起訴。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 35,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "湯浅町 上山章善前町長 在宅起訴",
@@ -218,9 +220,7 @@
         "source": "NHKニュース",
         "published_at": "2026-12-24 19:17"
       }
-    ],
-    "importance_score": 35,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-24",
@@ -275,9 +275,9 @@
     "summary": "・和歌山市の給付金【2026年12月最新】就業者負担軽減支援金はいつ・いくら｜計算シミュレーション。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -757,6 +757,19 @@
   },
   {
     "article_date": "2026-12-24",
+    "title": "土砂崩れの死者６１人に ペルー",
+    "url": "https://wakayama.keizai.biz/gpnews/1780175/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-24 17:01",
+    "summary": "・南米ペルー南東部サンガバンで２１日夜に発生した土砂崩れで、地元救急当局は２３日、死者が６１人に増えたと明らかにした。\n・写真は土砂崩れに巻き込まれた車＝２３日　【AFP時事】。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-24",
     "title": "ミット打ちをする吉良",
     "url": "https://wakayama.keizai.biz/gpnews/1780172/",
     "source": "和歌山経済新聞",
@@ -777,9 +790,9 @@
     "summary": "・私たちは和歌山県日高川町の日高川ブランド育成プロジェクトです。\n・このオランジェットを通じて、一人でも多くの和歌山の方が「地元にこんな良いお土産ができた」と誇りを持ってくれること、そして、県外の方に日高川に興味を持って頂き、中から外から日高川が盛り上がることが目標です。\n・私たちの住む日高川町は和歌山県中部を流れる日本一長い二級河川「日高川」に沿った東西約35kmの町で、総面積の9割が森林の自然豊かな場所であり、下流地域では柑橘栽培をはじめとする農業が盛んで、流域全体での紀州備長炭の生産などが行われています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -868,9 +881,9 @@
     "summary": "・《利回り10％》和歌山駅徒歩圏×修繕履歴有×RC造8階建。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",
@@ -1005,7 +1018,7 @@
     "summary": "・街から森へ！和歌山県田辺市で森林保全活動を開始。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
     "related_articles": [
       {
@@ -1013,6 +1026,12 @@
         "url": "http://www.excite.co.jp/news/article/Prtimes_2026-12-24-16946-120/",
         "source": "Excite エキサイト",
         "published_at": "2026-12-24 13:15"
+      },
+      {
+        "title": "街から森へ！和歌山県田辺市で森林保全活動を開始",
+        "url": "https://prtimes.com/main/html/rd/p/000000120.000016946.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-24 10:00"
       }
     ]
   },
@@ -1187,8 +1206,8 @@
     "summary": "・WTV NEWS6｜WAKAYAMA SDGs。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]

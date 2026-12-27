@@ -34,6 +34,8 @@
     "summary": "・私たちが目にするいつもの風景。\n・風景に残された足跡を辿ります。\n・今回の物語は和歌山県　和歌山市にある「葵庭園」。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【ハイライト】【WC2026】男子2回戦 高野山(和歌山) vs 北陸(福井1)（2026.12.25）",
@@ -47,9 +49,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-25 05:10"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -60,6 +60,8 @@
     "summary": "・【画像を見る=26、27日の雪のシミュレーション　近畿は広い範囲で積雪か】26日から27日にかけて、日本付近は強い冬型の気圧配置となり、近畿地方の上空約5500メートルに、平年より10度程度低い氷点下36度以下の強い寒気が流れ込むでしょう。\n・[雪の予想]25日午後6時から26日午後6時までに予想される24時間降雪量は多い所で、　　近畿北部山地　70センチ　　近畿北部平地　20センチ　　近畿中部山地　70センチ　　近畿中部平地　10センチ　　近畿南部山地　15センチその後、26日午後6時から27日午後6時までに予想される24時間降雪量は多い所で、　　近畿北部山地　50センチ　　近畿北部平地　20センチ　　近畿中部山地　50センチ　　近畿中部平地　10センチ　　近畿南部山地　20センチ近畿地方では、26日明け方から27日午前中にかけて大雪となる見込みです。\n・また、26日から27日にかけては、近畿地方の広い範囲で降雪となり、普段雪の少ない近畿中部や南部でも積雪となるおそれがあります。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 21,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "12月26日・27日開催分！奈良・和歌山のイオンモールで開催されるおすすめ冬休みイベント7選（ウォーカープラス）",
@@ -67,9 +69,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-25 12:05"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -93,9 +93,9 @@
     "summary": "・古着に特化したフリーマーケット「出張版どんぶらこin和歌山」が12月26日・27日、和歌山城公園砂の丸広場（和歌山市一番丁）で開催される。\n・（和歌山経済新聞）【写真】和歌山城「出張版どんぶらこ」　2025年12月にJR兵庫駅前で開催した様子　岡山市を拠点に古着の出張販売を手がける「小栗洋品店」の小栗謙一さんが企画・運営する同イベント。\n・2024年に岡山市で初開催し、これまで高松市や兵庫駅前など中四国、関西などで15回以上開催してきた。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -269,6 +269,19 @@
   },
   {
     "article_date": "2026-12-25",
+    "title": "高校生の大石夢陽ら本戦へ",
+    "url": "https://wakayama.keizai.biz/gpnews/1780204/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-25 19:00",
+    "summary": "・バドミントンの全日本総合選手権は２５日、京王アリーナ東京で各種目の予選が行われ、女子シングルスは大石夢陽（福島・ふたば未来学園高）らが２６日から始まる本戦に進んだ。\n・写真は予選２回戦でプレーする大石。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "【空気が乾く冬に気になる目薬の値段ランキング】一番高い街は和歌山市で「516円」、一番安い街はどこ？（LIMO）",
     "url": "https://news.yahoo.co.jp/articles/be9c6c78283bc5adcb9b95024ba9a0d4ac657b62",
     "source": "Yahoo!ニュース",
@@ -309,12 +322,18 @@
     "summary": "・年末年始の食卓に　和歌山県田辺の海産物製造販売「増富商店」。\n・日本酒でクリスマス　和歌山県田辺の居酒屋「酒菜処ｓｕｓｈｉｈｉｄｅ（すしひで）」。\n・和歌山県田辺市南新町、銀座通りに店を構える茶葉とコーヒー豆の専門店「もりかわ」（松岡紗弥店長）は、正月向けの商品を販売している。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 29,
+    "importance_score": 44,
     "is_featured": false,
     "related_articles": [
       {
         "title": "元日の朝は大福茶で 和歌山県田辺の茶葉とコーヒー専門店「もりかわ」（紀伊民報）",
         "url": "https://news.yahoo.co.jp/articles/cedf17ba08a3f30325308ecd9fa36ac6be5cf9d3",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-25 16:25"
+      },
+      {
+        "title": "元日の朝は大福茶で 和歌山県田辺の茶葉とコーヒー専門店「もりかわ」 (紀伊民報)",
+        "url": "https://news.yahoo.co.jp/articles/cedf17ba08a3f30325308ecd9fa36ac6be5cf9d3/images/000",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-25 16:25"
       }
@@ -342,8 +361,8 @@
     "summary": "・早くも梅の花　暖冬の影響で、和歌山・田辺。\n・振り返る　２０２６年紙面から（４）／気象・防災／田辺で４０度超える。\n・和歌山県田辺市芳養町の櫻井康弘さん（７３）宅で、露地栽培しているキュウリが１２月に入っても実をつけている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 44,
-    "is_featured": false,
+    "importance_score": 59,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "キュウリに実も 暖冬で和歌山県田辺",
@@ -356,6 +375,12 @@
         "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow731193?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2",
         "source": "ｄメニューニュース",
         "published_at": "2026-12-25 14:30"
+      },
+      {
+        "title": "キュウリに実も 暖冬で和歌山県田辺（紀伊民報）",
+        "url": "https://news.yahoo.co.jp/articles/9dd93fbe088beb7d9f9890dea0297c98b2f8f0e6",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-25 16:25"
       }
     ]
   },
@@ -669,7 +694,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 54,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "対策本部の運営訓練 南海トラフ地震を想定、和歌山県田辺市",
@@ -693,6 +718,19 @@
   },
   {
     "article_date": "2026-12-25",
+    "title": "３０万人分の情報流出か",
+    "url": "https://wakayama.keizai.biz/gpnews/1780199/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-25 16:16",
+    "summary": "・デジタル庁は２５日、マイナンバーカードの個人向けサイト「マイナポータル」への不正アクセスで、個人情報３０万人分が流出した可能性があると発表した。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "和歌山県の雨雲レーダー(実況) / リアルタイムの雨雲",
     "url": "https://tenki.jp/radar/6/33/",
     "source": "tenki.jp",
@@ -700,6 +738,8 @@
     "summary": "・和歌山県の雨雲レーダー(実況)26日18:20発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の過去の雨雲レーダー(2026年12月24日)",
@@ -707,9 +747,7 @@
         "source": "tenki.jp",
         "published_at": "2026-12-25 00:22"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -986,7 +1024,7 @@
     "published_at": "2026-12-25 10:36",
     "importance_score": 3,
     "is_featured": false,
-    "summary": "・【男子 ハイライト】尽誠学園高等学校 vs. 高野山高等学校｜ウインターカップ2026 1回戦 Dコート（12月24日）#basketball",
+    "summary": "・【男子 ハイライト】尽誠学園高等学校 vs. 高野山高等学校｜ウインターカップ2026 1回戦 Dコート（12月24日）#basketball。",
     "related_articles": []
   },
   {
@@ -1024,7 +1062,7 @@
     "summary": "・和歌山港（和歌山市）と徳島港（徳島市）を結ぶ南海フェリーの事業撤退を巡り、和歌山、徳島の両県、両市の首長が24日午前、国土交通省で井林辰憲国交相らに要望書を提出した。\n・要望書を手渡したのは、和歌山の宮崎泉知事、尾崎太郎市長、徳島の後藤田正純知事、遠藤彰良市長。\n・そのうえで現在、国には離島航路以外のフェリーへの支援制度がないことを踏まえ、内航フェリー事業者への運航費支援制度の設立▽船舶の更新・取得に対する支援措置の充実▽航路存続で事業継承が行われる際の譲渡益への法人税免除など税制優遇措置－の3点を求めた。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 42,
+    "importance_score": 57,
     "is_featured": false,
     "related_articles": [
       {
@@ -1038,6 +1076,12 @@
         "url": "https://news.web.nhk/newsweb/na/nd-20261224de97217",
         "source": "NHKニュース",
         "published_at": "2026-12-25 06:33"
+      },
+      {
+        "title": "南海フェリー航路存続に支援を 和歌山、徳島の両知事らが国へ要望",
+        "url": "https://www.sankei.com/article/20261225-Q334A7RJ7FKP7AV4ZEJNRXRBNA/?outputType=asynd",
+        "source": "産経ニュース",
+        "published_at": "2026-12-25 08:10"
       }
     ]
   },

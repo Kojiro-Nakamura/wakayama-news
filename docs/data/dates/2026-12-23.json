@@ -575,9 +575,16 @@
     "summary": "・和歌山県白浜町で、2027年3月13日（土）〜3月28日（日）まで、屋根のない2階建てバス「泉都めぐりスカイバス白浜」が運行されます。\n・楽しめるのは、「アドベンチャーワールド」のサファリワールドにバスで乗り入れる便をはじめ、南紀白浜の景色をめぐる全4コースです！\n・12:30発の第2便「王道絶景コース」は、白良浜、千畳敷、円月島といった南紀白浜の主な観光スポットをめぐる定番ルートです。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "屋根のない２階建てバスでサファリワールドを巡る！「泉都めぐりスカイバス白浜」アドベンチャーワールド乗り入れ便が期間限定運行～２０２７年３月１３日（土）より１６日間運行！春の南紀白浜を五感で味わう全４コースを展開～｜トピックス",
+        "url": "https://www.aws-s.com/topics/detail?id=top4837",
+        "source": "アドベンチャーワールド",
+        "published_at": "2026-12-23 15:06"
+      }
+    ]
   },
   {
     "article_date": "2026-12-23",
@@ -624,6 +631,26 @@
     "importance_score": 0,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-23",
+    "title": "E42阪和自動車道及びE42湯浅御坊道路（有田IC～南紀田辺IC）で夜間通行止めを実施いたします",
+    "url": "https://corp.w-nexco.co.jp/newly/release/2018/05/corporate-release-kansai-h30-0525.html",
+    "source": "NEXCO 西日本 企業情報",
+    "published_at": "2026-12-23 17:00",
+    "summary": "・NEXCO西日本 関西支社（大阪府茨木市、支社長：村尾 光弘）では、お客さまが高速道路を安全で快適にご利用いただけるよう、E42阪和自動車道及びE42湯浅御坊道路 有田インターチェンジ（IC）～南紀田辺IC（上下線）の夜間通行止めにより、トンネル非常用設備等の点検・清掃、舗装補修工事、道路保全工事及び四車線化事業に伴う橋梁架設や跨道橋撤去等を実施させていただきます。\n・本区間は、対面2車線区間であるため、お客さまへの影響を極力少なくする方法として、交通量が少なくなる夜間に通行止めを実施して、工事を集中かつ安全・効率的に実施いたします。\n・E42阪和自動車道及びE42湯浅御坊道路（有田IC～南紀田辺IC）の夜間通行止め時には、下記のとおり国道42号へのう回にご協力くださいますようお願いいたします。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "E42 阪和自動車道（印南IC～南紀田辺IC）で夜間通行止めを実施いたします",
+        "url": "https://corp.w-nexco.co.jp/newly/release/2022/04/corporate-release-kansai-r4-0415.html",
+        "source": "NEXCO 西日本 企業情報",
+        "published_at": "2026-12-23 17:00"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-23",
@@ -783,9 +810,9 @@
     "summary": "・和歌山市中心部 ★満室想定表面利回12.02％★。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
@@ -939,9 +966,9 @@
     "summary": "・和歌山県和歌山市一棟アパート。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-23",
