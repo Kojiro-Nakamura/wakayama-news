@@ -661,7 +661,7 @@
     "summary": "・和歌山・湯浅町の前町長が入札情報を漏らしたとして在宅起訴 町営野球場の整備工事めぐり町内の建設会社に落札させる。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 60,
+    "importance_score": 75,
     "is_featured": true,
     "related_articles": [
       {
@@ -685,6 +685,12 @@
       {
         "title": "和歌山県湯浅町の上山章善・前町長を在宅起訴…町発注工事の入札情報を建設会社に漏らした官製談合防止法違反など",
         "url": "https://www.yomiuri.co.jp/local/kansai/incident/20261224-GYO1T00128/",
+        "source": "読売新聞",
+        "published_at": "2026-12-24 18:04"
+      },
+      {
+        "title": "和歌山県湯浅町の上山章善・前町長を在宅起訴…町発注工事の入札情報を建設会社に漏らした官製談合防止法違反など",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aQmlxLWdHd3JrSHlqdVJLeDRTUWxKaDYxNl85TmZhZ216UUVDMThMNkNVNVVJQkUyTXNQTVpDWFh4TTU0MllzUUpFV1o3VWo3WEQxNW1mRmNWM3hzZ1NTSnJ2RTA5LW5WNU9oYWZBSHNMdXdZWXBN?oc=5",
         "source": "読売新聞",
         "published_at": "2026-12-24 18:04"
       }
@@ -764,9 +770,9 @@
     "summary": "・南米ペルー南東部サンガバンで２１日夜に発生した土砂崩れで、地元救急当局は２３日、死者が６１人に増えたと明らかにした。\n・写真は土砂崩れに巻き込まれた車＝２３日　【AFP時事】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-24",

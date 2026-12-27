@@ -511,6 +511,8 @@
     "summary": "・ユタカ交通株式会社と同じユタカグループに属する高野山タクシー株式会社（本社：和歌山県伊都郡高野町高野山17-48、代表取締役社長：豊田 英三）は、橋本市域初（※）となる軽自動車タクシーの導入に伴い、2026年12月9日（水）、九度山町役場駐車場にてお披露目式を開催しました。\n・※橋本市域において、軽自動車を使用した一般乗用タクシーの導入は初となります。\n・今回、九度山営業所に導入した軽タクシーは、スズキ「スペーシア」を使用した一般乗用タクシーです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 27,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "狭い生活道路にも対応！橋本市域初の軽タクシーお披露目式を九度山町で開催",
@@ -518,8 +520,26 @@
         "source": "Excite エキサイト",
         "published_at": "2026-12-16 11:45"
       }
+    ]
+  },
+  {
+    "article_date": "2026-12-16",
+    "title": "パッチワーク作品展／２０日まで みなべ町図書館",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJcF8wWE1mNHZPLS0tN1NndGc5LXRwV1FUT21SVEFMbGlFWEgyRDNycTZqd3hva05NT2lhVHNWc2s5VnU5REpoUjNncG0zaHM?oc=5",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2026-12-16 17:00",
+    "summary": "・パッチワーク作品展／２０日まで みなべ町図書館。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "パッチワーク作品展／２０日まで みなべ町図書館",
+        "url": "https://www.agara.co.jp/article/727209",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-16 14:30"
+      }
     ],
-    "importance_score": 27,
+    "importance_score": 20,
     "is_featured": false
   },
   {
@@ -740,19 +760,6 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 8,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-16",
-    "title": "パッチワーク作品展／２０日まで みなべ町図書館",
-    "url": "https://www.agara.co.jp/article/727209",
-    "source": "AGARA 紀伊民報",
-    "published_at": "2026-12-16 14:30",
-    "summary": "・みなべ町芝の町立図書館「ゆめよみ館」で、南部公民館パッチワーク教室（矢倉依子代表）の作品展が開かれている。",
-    "summary_type": "auto",
-    "category": "地域・一般",
-    "importance_score": 5,
     "is_featured": false,
     "related_articles": []
   },

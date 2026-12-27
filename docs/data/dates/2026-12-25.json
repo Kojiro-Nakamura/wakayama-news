@@ -276,9 +276,9 @@
     "summary": "・バドミントンの全日本総合選手権は２５日、京王アリーナ東京で各種目の予選が行われ、女子シングルスは大石夢陽（福島・ふたば未来学園高）らが２６日から始まる本戦に進んだ。\n・写真は予選２回戦でプレーする大石。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -725,8 +725,21 @@
     "summary": "・デジタル庁は２５日、マイナンバーカードの個人向けサイト「マイナポータル」への不正アクセスで、個人情報３０万人分が流出した可能性があると発表した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "鯛モニュメント鮮やか 加太で愛されるシンボルに",
+    "url": "https://wakayamashimpo.co.jp/2026/12/20261225_140545.html",
+    "source": "わかやま新報",
+    "published_at": "2026-12-25 15:30",
+    "summary": "・和歌山城南ロータリークラブ（武野英紀会長）は２４日、和歌山市加太の北の浜公園で、新しくなった鯛のモニュメントをお披露目した。\n・除幕式には会員をはじめ、加太中学校（鳥居純子校長）の生徒約５０人、加太観光協会、加太漁業協同組合、加太地区連合自治会など地域住民が集まり完成を祝った。\n・新しいモニュメントには全生徒から集まったアイデアを随所に取り入れ、レインボーカラーの背びれや、上質な加太の鯛の証しといわれる目の周りの青い模様が目を引く。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 14,
     "is_featured": false
   },
   {
@@ -1022,10 +1035,17 @@
     "url": "https://sports.yahoo.co.jp/video/player/29306106",
     "source": "スポーツナビ",
     "published_at": "2026-12-25 10:36",
-    "importance_score": 3,
+    "importance_score": 18,
     "is_featured": false,
     "summary": "・【男子 ハイライト】尽誠学園高等学校 vs. 高野山高等学校｜ウインターカップ2026 1回戦 Dコート（12月24日）#basketball。",
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "高野山(和歌山県)の過去のアメダス(2026年12月24日)",
+        "url": "https://tenki.jp/past/2026/12/24/amedas/6/33/65061.html",
+        "source": "tenki.jp",
+        "published_at": "2026-12-25 01:33"
+      }
+    ]
   },
   {
     "article_date": "2026-12-25",

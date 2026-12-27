@@ -8,9 +8,9 @@
     "summary": "・和歌山県北山村で始まった特産の「ジャバラ」の収穫＝１０日午前。\n・全国で唯一の飛び地の村、和歌山県北山村で１０日、特産の「ジャバラ」の収穫が始まった。\n・収穫した実は、村が全額出資して設立した会社「じゃばらいず北山」の工場でジュースやジャムなどに加工される。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -21,9 +21,9 @@
     "summary": "・北海道と東北、北陸のほか、西日本の日本海側は２６日、強い冬型の気圧配置の影響で雪が降り、大雪になる所もあった。\n・気象庁は交通障害に警戒し、雪崩や着雪に注意するよう呼び掛けた＝同日午後、札幌市中央区　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -256,9 +256,9 @@
     "summary": "・日本中央競馬会の第４３回ホープフルステークスは２６日、中山競馬場の芝２０００メートルコースに２歳馬１７頭が出走して行われ、クリストフ・ルメールが騎乗した単勝５番人気のスタースポットが優勝した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -275,6 +275,19 @@
   },
   {
     "article_date": "2026-12-26",
+    "title": "貴志駅 たま神社 迎春準備",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89248",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-26 18:03",
+    "summary": "・（１２月２６日）今年も残すところあとわずか、和歌山市と紀の川市を結ぶ和歌山電鐵貴志川線の貴志駅で、今日、新年を迎える準備が行われました。\n・紀の川市貴志川町の貴志駅のホームにあるたま神社では、今日、和歌山電鐵の職員が、しめ縄の張替えや幟の取り替えなどを行ったあと、貴志駅の猫駅長でたま神社の宮司でもある「よんたま」が一年の厄や汚れを払うとされるすす払いを行いました。\n・たま神社のしめ縄は、熊本県八代市にある会社が毎年、制作していて、今年７月の熊本地震で被害を受けたものの、今年も届けられたということです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-26",
     "title": "聖夜にスーパームーン 灯台と光の共演、和歌山県串本（紀伊民報）",
     "url": "https://news.yahoo.co.jp/articles/631cc5af9a0aa91257fe3347dd8a7f416756228d",
     "source": "Yahoo!ニュース",
@@ -282,6 +295,8 @@
     "summary": "・和歌山県串本町樫野の樫野埼灯台付近でも、普段より少し大きな月が輝いた。\n・【闇に浮かぶ名瀑と塔／那智勝浦・那智山の記事・動画はこちら】　地球と月との距離は月の公転軌道が楕円（だえん）形であることなどから変化し、一年で最も地球と近い満月は近年「スーパームーン」とも呼ばれる。\n・レース参加中に事故か　トンネル内で車とロードバイク衝突し男性死亡　和歌山・田辺市。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 57,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "聖夜にスーパームーン　灯台と光の共演、和歌山県串本",
@@ -294,10 +309,14 @@
         "url": "https://www.agara.co.jp/article/731822",
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-26 14:30"
+      },
+      {
+        "title": "聖夜にスーパームーン 灯台と光の共演、和歌山県串本",
+        "url": "https://www.47news.jp/15438658.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-26 14:30"
       }
-    ],
-    "importance_score": 42,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-26",
@@ -321,6 +340,8 @@
     "summary": "・和歌山県のＰＲキャラクター「きいちゃん」が２０１１年に誕生してから、今年で１５年を迎えた。\n・当時、国体準備課広報県民運動班の班長だった県地域振興部の赤坂武彦部長（６２）は「スポーツの大会なので、和歌山を象徴する元気な生き物ということで紀州犬をモチーフにした案が選ばれた」と振り返る。\n・１２月２２日の定例記者会見で宮崎知事は「きいちゃんの人気は、爆発的ではないが、根強いと思っている」と評した。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "＜紀州犬＞がモチーフの県ＰＲキャラ、今やナンバープレートの図案に…誕生１５年「爆発的ではないが根強い人気」",
@@ -328,9 +349,7 @@
         "source": "読売新聞",
         "published_at": "2026-12-26 05:00"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-26",
@@ -341,9 +360,9 @@
     "summary": "・マイカー点検、年末年始のお出かけ前に JAFが呼びかけ [和歌山県]。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -405,9 +424,9 @@
     "summary": "・ジャパネット杯「春の高校バレー」として来年1月4日に東京体育館（東京都渋谷区）で開幕する「JVA第79回全日本バレーボール高等学校選手権大会」（産経新聞社など主催）に、和歌山県代表として3年連続で男女ともに開智が出場する。\n・32年連続32回目の出場となる男子は4日の1回戦で愛工大名電（愛知）と対戦。\n・◇男子・開智チーム内で競い成長1年時から春高バレーの舞台に立った経験のある3年生が中心のチーム。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-26",
@@ -418,6 +437,8 @@
     "summary": "・和歌山県の雨雲レーダー(実況)27日09:15発表。\n・2026年12月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の過去の雨雲レーダー(2026年12月25日)",
@@ -425,9 +446,7 @@
         "source": "tenki.jp",
         "published_at": "2026-12-26 00:22"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-26",
