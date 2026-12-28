@@ -327,7 +327,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 56,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "田中（明洋）、山口（白浜）選手全国へ 和歌山県中学空手大会で上位入賞",
@@ -700,8 +700,8 @@
     "summary": "・真砂充敏田辺市長（前列中央）に竹あかりを手渡した「キミト☆ミライ白浜」のメンバー＝和歌山県田辺市役所で（紀伊民報）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 51,
-    "is_featured": false,
+    "importance_score": 66,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "竹灯籠を贈る　福祉事業所が和歌山県田辺市へ",
@@ -720,6 +720,12 @@
         "url": "https://www.agara.co.jp/article/729920",
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-23 14:30"
+      },
+      {
+        "title": "竹灯籠を贈る 福祉事業所が和歌山県田辺市へ（紀伊民報）",
+        "url": "https://news.yahoo.co.jp/articles/79d8e1edf39137ccf0bfe9af7832893e9939ca14",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-23 16:25"
       }
     ]
   },

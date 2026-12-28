@@ -738,9 +738,9 @@
     "summary": "・和歌山城南ロータリークラブ（武野英紀会長）は２４日、和歌山市加太の北の浜公園で、新しくなった鯛のモニュメントをお披露目した。\n・除幕式には会員をはじめ、加太中学校（鳥居純子校長）の生徒約５０人、加太観光協会、加太漁業協同組合、加太地区連合自治会など地域住民が集まり完成を祝った。\n・新しいモニュメントには全生徒から集まったアイデアを随所に取り入れ、レインボーカラーの背びれや、上質な加太の鯛の証しといわれる目の周りの青い模様が目を引く。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -947,9 +947,16 @@
     "summary": "・「きのくにロボットフェスティバル2026」が12月20日、御坊市立体育館（御坊市薗）で開催された。\n・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。\n・首長・企業経営者のトークセッションと、21団体の共創ピッチを企画。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "開催後、10件以上の共創案件へ。白浜町「南紀未来共創フォーラム2026」、地域と企業の出会いが事業連携・実証実験の協議に発展",
+        "url": "https://prtimes.com/main/html/rd/p/000000155.000162422.html",
+        "source": "PR TIMES",
+        "published_at": "2026-12-25 10:30"
+      }
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -999,6 +1006,19 @@
   },
   {
     "article_date": "2026-12-25",
+    "title": "和歌山市打越町 一棟マンション",
+    "url": "https://www.rakumachi.jp/syuuekibukken/kansai/wakayama/dim1002/3841521/show.html",
+    "source": "www.rakumachi.jp",
+    "published_at": "2026-12-25 11:29",
+    "summary": "・和歌山市打越町 一棟マンション。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "内閣広報費、８．７倍に",
     "url": "https://wakayama.keizai.biz/gpnews/1780190/",
     "source": "和歌山経済新聞",
@@ -1035,7 +1055,7 @@
     "url": "https://sports.yahoo.co.jp/video/player/29306106",
     "source": "スポーツナビ",
     "published_at": "2026-12-25 10:36",
-    "importance_score": 18,
+    "importance_score": 33,
     "is_featured": false,
     "summary": "・【男子 ハイライト】尽誠学園高等学校 vs. 高野山高等学校｜ウインターカップ2026 1回戦 Dコート（12月24日）#basketball。",
     "related_articles": [
@@ -1044,6 +1064,12 @@
         "url": "https://tenki.jp/past/2026/12/24/amedas/6/33/65061.html",
         "source": "tenki.jp",
         "published_at": "2026-12-25 01:33"
+      },
+      {
+        "title": "南紀白浜(和歌山県)の過去のアメダス(2026年12月24日)",
+        "url": "https://tenki.jp/past/2026/12/24/amedas/6/33/65288.html",
+        "source": "tenki.jp",
+        "published_at": "2026-12-25 01:41"
       }
     ]
   },

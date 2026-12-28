@@ -1,38 +1,38 @@
 [
   {
     "article_date": "2026-12-27",
-    "title": "今季最も寒い一日、高野山では真冬日に／和歌山",
-    "url": "https://news.wbs.co.jp/222801",
-    "source": "WBS和歌山放送ニュース",
-    "published_at": "2026-12-27 18:49",
-    "summary": "・和歌山県では、きょう（２７日）日中は、日差しが戻ったところが多くなりましたが、この冬一番の寒気が流れ込んでいる影響で、気温が上がらず、寒い一日となりました。\n・アメダスの観測で、日中の最高気温は、新宮で６・０度、串本町潮岬で５・８度、和歌山市で５・７度、白浜町で４・６度など、各地で平年を６度から９度ほど下回り、すべての観測地点で、今シーズン最も低い最高気温となりました。\n・また、この冬はじめて、観測点すべてで１０度を下回り、標高８００メートルの高野山では、最高気温が氷点下２・０度で、今シーズンはじめての真冬日となりました。",
+    "title": "２７日日曜日の和歌山市は昨日（２６日）の夕方から夜にかけて降った雪が残っているところもあり寒い日であった",
+    "url": "http://news.wa-net.net/?p=41349",
+    "source": "和ネットニュース",
+    "published_at": "2026-12-27 20:39",
+    "summary": "・和歌山城一の橋では、凍結している箇所もあって日中も気温が上がらなかったのがよくわかるようであった。\n・和歌山城内も日曜日にしては、人が少なかった。\n・しかし、和歌山城普通車駐車場は利用車３５台（県外ナンバー２７台）とこの寒さでも割と入っていた。",
     "summary_type": "auto",
     "category": "観光・文化",
     "related_articles": [],
-    "importance_score": 26,
-    "is_featured": true
+    "importance_score": 9,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-27",
-    "title": "「那智の滝」で迎春準備、しめ縄張り替え／和歌山",
-    "url": "https://news.wbs.co.jp/222778",
-    "source": "WBS和歌山放送ニュース",
-    "published_at": "2026-12-27 18:49",
-    "summary": "・那智勝浦町にある世界遺産・熊野那智大社のご神体「那智の滝」できょう（２７日）、滝の上に架かる大しめ縄が張り替えられ、新たな年を迎える準備が整いました。",
+    "title": "新年を前に「那智の滝」でしめ縄張り替え 和歌山 那智勝浦町",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261227de98640",
+    "source": "NHKニュース",
+    "published_at": "2026-12-27 20:32",
+    "summary": "・新年を前に「那智の滝」でしめ縄張り替え 和歌山 那智勝浦町。",
     "summary_type": "auto",
     "category": "観光・文化",
     "related_articles": [
+      {
+        "title": "「那智の滝」で迎春準備、しめ縄張り替え／和歌山",
+        "url": "https://news.wbs.co.jp/222778",
+        "source": "WBS和歌山放送ニュース",
+        "published_at": "2026-12-27 18:49"
+      },
       {
         "title": "新年を前に「那智の滝」でしめ縄張り替え 和歌山 那智勝浦町",
         "url": "https://news.web.nhk/newsweb/na/nd-20261227de98535",
         "source": "NHKニュース",
         "published_at": "2026-12-27 18:15"
-      },
-      {
-        "title": "「那智の滝」で迎春準備",
-        "url": "https://www.minpo.jp/articles/-/309342",
-        "source": "福島民報デジタル",
-        "published_at": "2026-12-27 14:26"
       },
       {
         "title": "「那智の滝」で迎春準備 しめ縄張り替え、和歌山",
@@ -41,14 +41,115 @@
         "published_at": "2026-12-27 14:26"
       },
       {
+        "title": "「那智の滝」で迎春準備 しめ縄張り替え、和歌山",
+        "url": "https://www.shinmai.co.jp/news/article/gfkn2026122701000281",
+        "source": "信濃毎日新聞デジタル",
+        "published_at": "2026-12-27 14:26"
+      }
+    ],
+    "importance_score": 65,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "数字で見る和歌山県 みかん、うめ、かきの収穫量が全国1位",
+    "url": "https://www.projectdesign.jp/articles/1c660761-f061-4a70-800d-f0e9f61e23fa",
+    "source": "月刊「事業構想」オンライン",
+    "published_at": "2026-12-27 20:08",
+    "summary": "・紀伊半島の南西部に位置し、人口約85万人を抱える和歌山県。\n・農業産出額の約7割を果実が占め、みかん、うめ、かきなどの収穫量が全国1位の「果樹王国」として知られている。\n・製造業では臨海部の鉄鋼業や化学工業が出荷額の上位を占め、全国一の丸編みニットなど地場産業も根付いている。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "WALL 2028年度にメイドイン和歌山の人工衛星打ち上げを目指す",
+    "url": "https://www.projectdesign.jp/articles/8e94f271-8366-48c9-b3cd-317ae1a8ffa9",
+    "source": "月刊「事業構想」オンライン",
+    "published_at": "2026-12-27 20:07",
+    "summary": "・宇宙技術の社会実装を目指すスタートアップ「WALL」は、地域企業や大学が連携し、2028年度の「メイドイン和歌山の人工衛星」打ち上げを計画中だ。\n・衛星IoTを手段として一次産業の現場などで防災の課題を解決し、宇宙×地域課題解決の集積で世界から人を集める地域共創モデルの構想を掲げる。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "和歌山県・宮﨑泉知事 世界遺産の地から宇宙へ、伝統と挑戦で進む和歌山",
+    "url": "https://www.projectdesign.jp/articles/b39ef7c6-8ea4-4e4b-9ee9-cae240e50a40",
+    "source": "月刊「事業構想」オンライン",
+    "published_at": "2026-12-27 20:06",
+    "summary": "・豊かな自然や伝統文化を守りながら変化に挑む県政を掲げる宮﨑泉知事。\n・農林水産業のスマート化や世界遺産の熊野古道と多彩な温泉を生かした長期滞在型観光、宇宙産業や洋上風力発電の誘致などに力を注ぐ。\n・現場で対話を重ねながら、子どもたちが将来に希望を持てる和歌山の実現を目指している。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 18,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "【和歌山県】12/28の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1179759",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-27 19:30",
+    "summary": "・和歌山地方気象台が12月27日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山10℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山県】12/27の天気予報",
+        "url": "https://www.fnn.jp/articles/-/1179585",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-27 05:10"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
+    "url": "https://www.sanyonews.jp/article/2044312?kw=4025",
+    "source": "山陽新聞",
+    "published_at": "2026-12-27 19:30",
+    "summary": "・和歌山県太地町の町立くじらの博物館で行われた年末の大掃除で、職員に清掃されるセミクジラの実物大模型＝２５日午前。\n・約１５メートルのセミクジラの実物大模型に命綱を着けた職員が乗って１年間のほこりを落とし、イルカの水槽にはダイバーが潜り、アクリルガラスをピカピカにした。\n・プラモファン増やせるか、静岡市　「模型の首都」条例１日施行。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "今季最も寒い一日、高野山では真冬日に／和歌山",
+    "url": "https://news.wbs.co.jp/222801",
+    "source": "WBS和歌山放送ニュース",
+    "published_at": "2026-12-27 18:49",
+    "summary": "・和歌山県では、きょう（２７日）日中は、日差しが戻ったところが多くなりましたが、この冬一番の寒気が流れ込んでいる影響で、気温が上がらず、寒い一日となりました。\n・アメダスの観測で、日中の最高気温は、新宮で６・０度、串本町潮岬で５・８度、和歌山市で５・７度、白浜町で４・６度など、各地で平年を６度から９度ほど下回り、すべての観測地点で、今シーズン最も低い最高気温となりました。\n・また、この冬はじめて、観測点すべてで１０度を下回り、標高８００メートルの高野山では、最高気温が氷点下２・０度で、今シーズンはじめての真冬日となりました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "importance_score": 26,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "title": "「那智の滝」で迎春準備",
+    "url": "https://www.minpo.jp/articles/-/309342",
+    "source": "福島民報デジタル",
+    "published_at": "2026-12-27 14:26",
+    "related_articles": [
+      {
         "title": "「那智の滝」で迎春準備",
         "url": "https://www.fukuishimbun.co.jp/articles/-/2782955",
         "source": "福井新聞社",
         "published_at": "2026-12-27 14:26"
       }
     ],
-    "importance_score": 74,
-    "is_featured": true
+    "importance_score": 15,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-27",
@@ -59,9 +160,9 @@
     "summary": "・文化庁は、このほど、地域の文化財を観光資源として活用する「日本(にほん)遺産」の認定継続に関する再審査結果を発表しました。\n・それによりますと対象６件のうち、和歌山県・大阪府・奈良県にまたがる「女性とともに今に息づく女人高野(にょにんこうや)」など２件を条件付き認定継続とし、今後の審査次第で、認定取り消しの可能性がある「点数評価」プロセスの対象としました。\n・「女性とともに今に息づく女人高野」など６件は、２０２０年度に日本遺産となり、認定継続のための審査を受けていました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -72,9 +173,9 @@
     "summary": "・きょう（２７日）未明、紀の川市で住宅を全焼する火事があり、住人２人が軽いけがをしました。\n・きょう午前２時前、紀の川市打田(うちた)で住宅から火が出て、消防などが消火活動を行い、およそ６時間後の今朝７時半頃に消し止められました。\n・この火事で、木造平屋建ての母屋と離れ、それに、蔵のあわせて３５５平方メートルを全焼し、住人２人が、やけどなどの軽いけがをしました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -85,9 +186,9 @@
     "summary": "・厚生労働省がこのほど発表した近畿２府４県の先月（１１月）の就業地別有効求人倍率は、前の月から０・０１ポイント上昇し、１・０７倍でした。\n・府県別の有効求人倍率は、滋賀１・３６倍、奈良１・２５倍、京都１・２０倍、和歌山１・１０倍、兵庫１・０６倍、大阪０・９７倍でした。\n・また、総務省が発表した近畿の先月の完全失業率は、前の年の同じ月と比べて０・１ポイント下がって２・６％でした。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -98,9 +199,9 @@
     "summary": "・白浜町のアドベンチャーワールドで誕生し、公募していた絶滅危惧種のキタイワトビペンギンの名まえが「ぴょん」に決定しました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -111,9 +212,9 @@
     "summary": "・冬型の気圧配置とこの冬一番の寒気が流れ込んでいる影響で、和歌山県では、きのう（２６日）に続き、きょう（２７日）も、気温が低い状態が続いています。\n・和歌山地方気象台によりますと、今朝までに、県内の大雪の心配はなくなったとしていますが、溶けずに残った積雪や路面の凍結などが継続しているところがあり、交通への影響や農作物の管理に留意するよう呼びかけています。\n・アメダスの観測で、今朝の最低気温は、標高８００メートルの高野山で氷点下６・１度となったのをはじめ、田辺市龍神で氷点下２・８度、有田川町清水で氷点下２・２度など、山間部や内陸部は氷点下となったほか、新宮市は２・０度、和歌山市で２・２度、潮岬で２・８度など沿岸部でも厳しい冷え込みとなりました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 23,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -124,9 +225,9 @@
     "summary": "・那智勝浦町の世界遺産、那智山(なちさん)・青岸渡寺(せいがんとじ)では、このほど、吉野熊野国立公園指定９０周年を記念して、那智山の参道整備などに伐り出された間伐材を活用した天然桧(ひのき)のオリジナル木製御朱印帳を作成しました。\n・世界遺産「那智の滝と三重塔」をモチーフに、天然桧ならではの美しい木目や風合いを生かすため、一つひとつ丁寧に仕上げられていて、一冊ごとに異なる木目や表情を持つ、まさに唯一無二の御朱印帳となっています。\n・６００冊限定の販売で、青岸渡寺と補陀洛山寺(ふだらくさんじ)では６０００円、観光案内所などでは６５００円での販売となっていて、売上の一部は、那智山の環境保全や熊野修験の継承のために活用されます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 20,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -137,9 +238,9 @@
     "summary": "・きのう（２６日）午後、田辺市中辺路町の県道トンネルで、車と自転車が衝突し、自転車の男性が死亡しました。\n・この事故で、自転車を運転していた大阪・枚方市の５０代の男性が、胸などを強く打ち、意識不明の状態で病院に搬送されましたが、まもなく死亡しました。\n・田辺警察署で事故の原因を調べていますが、乗用車が対向車線にはみ出し、前から走ってきた自転車と衝突したとみられています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -150,9 +251,9 @@
     "summary": "・第１０６回全国高校ラグビー大会は、きょう（２７日）、東大阪市の花園のラグビー場で開幕、１回戦の９試合が行われ、このうち、和歌山の近大和歌山は、宮崎の高鍋(たかなべ)に７対２４で敗れました。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -163,9 +264,9 @@
     "summary": "・バドミントンの全日本総合選手権は２７日、京王アリーナ東京で各種目が行われ、シングルスは女子で連覇が懸かる山口茜（写真）が３回戦で松田仁衣菜を２―０で下し、８強入りを決めた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -176,9 +277,9 @@
     "summary": "・12月28日〜31日開催分！奈良・和歌山のイオンモールで開催されるおすすめ冬休みイベント5選（ウォーカープラス）。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -189,9 +290,9 @@
     "summary": "・「乗って残そう」と行動起こせるか 和歌山と徳島を結ぶ航路の未来は [和歌山県]。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -202,9 +303,9 @@
     "summary": "・（１２月２７日）昨日午後、田辺市の県道のトンネル内で、乗用車とロードバイクが衝突し、ロードバイクに乗っていた男性が死亡しました。\n・田辺警察署は、乗用車を運転していた男を過失運転致死の疑いで逮捕しました。\n・事故は、乗用車が前の車を追い抜こうと対向車線に出た際に自転車と衝突したとみられ、警察は、乗用車を運転していた自治体職員の塩地法政容疑者５７歳を過失運転致死の疑いで逮捕しました。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -215,9 +316,9 @@
     "summary": "・猫の駅長で知られる和歌山電鉄貴志川線の貴志駅（和歌山県紀の川市）で２６日、初代猫駅長「たま」をまつる構内の「たま神社」の迎春準備が整えられた。\n・現在の猫駅長「よんたま」もすす払いなどの作業を見守った。\n・その後、たま神社の宮司も兼ねる「よんたま」が職員に抱かれて登場。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -228,9 +329,9 @@
     "summary": "・2026年度の第106回全国高校ラグビー大会（花園）は12月27日開幕予定。\n・組み合わせや全国51代表の決定号外もこちらからご覧ください。\n・Aシード7校中心に大混戦　全国高校ラグビー大会展望。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -241,6 +342,8 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月26日)2026年12月26日。\n・高野山(和歌山県)のアメダスによる2026年12月26日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【高野山】精進料理を酷評して再炎上！謝罪に「でも」が禁物な理由と3つの順番 (2026年12月27日掲載)",
@@ -254,9 +357,7 @@
         "source": "ライブドアニュース",
         "published_at": "2026-12-27 08:00"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-27",
@@ -267,8 +368,41 @@
     "summary": "・暴力問題で広島・広陵高校野球部を去った中井哲之元監督　東京・多摩市で中学生チームを指導へ「誰一人傷つかない指導」を模索。\n・中国地方上空には、26日からこの冬一番の寒気が入り、広島県北部では大雪となっています。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 18,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "雪の日はやはり犬が喜ぶ？ 26、27日はこの冬１番の寒気に 庄原市高野町で60センチ超積雪 広島",
+        "url": "https://newsdig.tbs.co.jp/articles/-/3186935",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-12-27 12:14"
+      }
+    ]
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "ハレの日の食事、高齢者も楽しんで",
+    "url": "https://wakayama.keizai.biz/gpnews/1780230/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-27 11:13",
+    "summary": "・ハレの日の食事を、加齢や病気で飲み込む力やかむ力が弱くなった人にも楽しんでもらおうと、食品メーカーなどが工夫を凝らした商品の開発に取り組んでいる。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [],
-    "importance_score": 3,
+    "importance_score": 0,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "ぷよぷよで飛躍した一年",
+    "url": "https://wakayama.keizai.biz/gpnews/1780231/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-27 11:13",
+    "summary": "・ぷよぷよで飛躍した一年。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
     "is_featured": false
   },
   {
@@ -280,9 +414,9 @@
     "summary": "・ふるさと貴志川への思い、そして将来 若者と中学生が語り合う [和歌山県]。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -306,14 +440,20 @@
     "summary": "・２６日午後、和歌山県田辺市のトンネル内で、乗用車とロードバイクが衝突する事故があり、ロードバイクに乗っていた５０代の男性が死亡しました。\n・２６日午後１時すぎ、和歌山県田辺市中辺路町の水上栃谷トンネル内で「車と自転車の事故。\n・男性は、近くで開催されていた自転車レースに参加中だったとみられています。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 24,
-    "is_featured": false,
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性死亡 和歌山・田辺市",
         "url": "https://www.asahi.co.jp/webnews/pages/abc_64385.html",
         "source": "ABCテレビ",
         "published_at": "2026-12-27 07:23"
+      },
+      {
+        "title": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性死亡 和歌山・田辺市（ABCニュース）",
+        "url": "https://news.yahoo.co.jp/articles/719b4d25d4ee79808af5f587a91007b2a565fd1c",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-27 07:15"
       }
     ]
   },
@@ -326,21 +466,21 @@
     "summary": "・2026年のランキングでは、前年37位から27位にランクアップした和歌山県（14.5％）と、前年45位から32位に浮上した鳥取県（13.3％）の順位上昇が目立った。\n・一方、残念ながらワーストとなった3県もある。\n・では、全国の消費者は、どの都道府県に「食事がおいしい」というイメージを抱いているのだろうか。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
-  },
-  {
-    "article_date": "2026-12-27",
-    "title": "【和歌山県】12/27の天気予報",
-    "url": "https://www.fnn.jp/articles/-/1179585",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-27 05:10",
-    "summary": "・和歌山地方気象台が12月27日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山6℃、潮岬7℃でしょう。\n・各地の天気予報は以下の通りです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "和歌山県の雨雲レーダー(予報)",
+    "url": "https://tenki.jp/radar/6/33/rainmesh.html",
+    "source": "tenki.jp",
+    "published_at": "2026-12-27 03:28",
+    "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2026年12月の和歌山県の雨雲レーダーを見る。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   }
 ]
