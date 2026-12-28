@@ -587,6 +587,8 @@
     "summary": "・串本町、体操のお兄さんを「ふるさと大使」に委嘱 [和歌山県]。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 38,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "串本町、体操のお兄さんを「ふるさと大使」に委嘱（朝日新聞）",
@@ -600,9 +602,7 @@
         "source": "朝日新聞",
         "published_at": "2026-12-18 10:45"
       }
-    ],
-    "importance_score": 38,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-18",

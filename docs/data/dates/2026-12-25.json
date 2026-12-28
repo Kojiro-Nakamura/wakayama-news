@@ -27,6 +27,19 @@
   },
   {
     "article_date": "2026-12-25",
+    "title": "和歌山市西庄 一棟アパート",
+    "url": "https://www.rakumachi.jp/syuuekibukken/kansai/wakayama/dim1002/3842214/show.html",
+    "source": "www.rakumachi.jp",
+    "published_at": "2026-12-25 23:13",
+    "summary": "・和歌山市西庄 一棟アパート。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-25",
     "title": "風景の足跡【和歌山県 和歌山市 葵庭園篇】(テレ東、2026/12/25 22:54 OA)の番組情報ページ",
     "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202612/24526_202612252254.html",
     "source": "テレビ東京",
@@ -184,7 +197,7 @@
     "summary": "・くじらの博物館で年末恒例の大掃除 和歌山 太地町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 200,
+    "importance_score": 215,
     "is_featured": true,
     "related_articles": [
       {
@@ -264,6 +277,12 @@
         "url": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Lifestyle_Human_Interest&no=2026122501000429",
         "source": "山形新聞",
         "published_at": "2026-12-25 10:03"
+      },
+      {
+        "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
+        "url": "https://www.47news.jp/15431346.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-25 10:04"
       }
     ]
   },
@@ -1013,9 +1032,9 @@
     "summary": "・和歌山市打越町 一棟マンション。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
