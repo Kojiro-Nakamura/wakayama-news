@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:53:08.019953+09:00",
+  "updated_at": "2026-12-29T12:30:04.765749+09:00",
   "total_accounts": 79,
   "total_feeds": 47,
   "total_posts": 200,
@@ -17,8 +17,40 @@
       "url": "https://www.town.shirahama.wakayama.jp/soshiki/bosai/gyomu/3122.html",
       "summary": "",
       "thumbnail": "",
-      "published_at": "2026-12-28 19:53",
-      "post_date": "2026-12-28"
+      "published_at": "2026-12-29 12:30",
+      "post_date": "2026-12-29"
+    },
+    {
+      "account_id": "mayor-30201",
+      "account_name": "尾崎 太郎（和歌山市市長）",
+      "account_role": "和歌山市市長・和歌山市公式",
+      "category": "mayor",
+      "area": "和歌山市",
+      "region_group": "紀北",
+      "platform": "web",
+      "feed_label": "和歌山市公式新着情報",
+      "title": "【職員募集】各地域包括支援センター職員募集状況",
+      "url": "https://www.city.wakayama.wakayama.jp/kurashi/kourei_kaigo/1001100/1029800.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2026-12-29 00:35",
+      "post_date": "2026-12-29"
+    },
+    {
+      "account_id": "mayor-30366",
+      "account_name": "坂頭 徳彦（有田川町町長）",
+      "account_role": "有田川町町長・有田川町公式",
+      "category": "mayor",
+      "area": "有田川町",
+      "region_group": "紀中",
+      "platform": "web",
+      "feed_label": "有田川町公式新着情報",
+      "title": "〈有田川ライブラリー〉祝日の開館について（1月11日）",
+      "url": "https://www.town.aridagawa.lg.jp/aridagawalibrary/news_event/2027/2027-1/10277.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2026-12-29 00:00",
+      "post_date": "2026-12-29"
     },
     {
       "account_id": "mayor-30304",
@@ -3170,38 +3202,6 @@
       "summary": "有田中央大橋の年末年始ライトアップについて",
       "thumbnail": "",
       "published_at": "2026-12-18 12:00",
-      "post_date": "2026-12-18"
-    },
-    {
-      "account_id": "mayor-30203",
-      "account_name": "平木 哲朗（橋本市市長）",
-      "account_role": "橋本市市長・橋本市公式",
-      "category": "mayor",
-      "area": "橋本市",
-      "region_group": "紀北",
-      "platform": "web",
-      "feed_label": "橋本市公式新着情報",
-      "title": "市主催のイベント情報（12月～1月）",
-      "url": "https://www.city.hashimoto.lg.jp/guide/sogoseisakubu/hisho_koho/city_event/event.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-18 12:00",
-      "post_date": "2026-12-18"
-    },
-    {
-      "account_id": "mayor-30207",
-      "account_name": "上田 勝之（新宮市市長）",
-      "account_role": "新宮市市長・新宮市公式",
-      "category": "mayor",
-      "area": "新宮市",
-      "region_group": "紀南",
-      "platform": "web",
-      "feed_label": "新宮市公式新着情報",
-      "title": "道路損傷通報システムについて",
-      "url": "http://www.city.shingu.lg.jp/info/3006",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-18 11:21",
       "post_date": "2026-12-18"
     }
   ]

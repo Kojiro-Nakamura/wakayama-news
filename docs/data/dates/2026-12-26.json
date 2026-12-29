@@ -340,6 +340,8 @@
     "summary": "・【ハイライト】【WC2026】男子準決勝 開志国際(新潟1) vs 東山(京都1)（2026.12.28）。\n・【ハイライト】徳島県立城東高等学校(徳島) vs. 三重県立朝明高等学校(三重)｜第106回全国高等学校ラグビーフットボール大会 第3グラウンド 1回戦 2日目（12月28日）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の過去の雨雲レーダー(2026年12月25日)",
@@ -353,9 +355,7 @@
         "source": "tenki.jp",
         "published_at": "2026-12-26 06:13"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-26",
@@ -473,6 +473,19 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-26",
+    "title": "2026 移住体験星空ミニツアー を開催しました！",
+    "url": "https://www.city.hashimoto.lg.jp/hashikkogurashi/live/ibenntonoosirase/syusaiibentokaisainoyousu/24012.html",
+    "source": "橋本市",
+    "published_at": "2026-12-26 07:21",
+    "summary": "・軽食は先輩移住者の営むパン屋さんで購入したサンドイッチを、信太地区にある古民家を再生した施設「つむじ」にていただきました。\n・橋本市では、定期的にミニツアー、秋にはバスツアー、個別案内と、移住される際に必要な情報などをお伝えしながら、市内をぐるっと一周しています。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-26",
