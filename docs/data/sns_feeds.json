@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:30:04.765749+09:00",
+  "updated_at": "2026-12-30T01:58:32.730039+09:00",
   "total_accounts": 79,
   "total_feeds": 47,
   "total_posts": 200,
@@ -17,7 +17,23 @@
       "url": "https://www.town.shirahama.wakayama.jp/soshiki/bosai/gyomu/3122.html",
       "summary": "",
       "thumbnail": "",
-      "published_at": "2026-12-29 12:30",
+      "published_at": "2026-12-30 01:58",
+      "post_date": "2026-12-30"
+    },
+    {
+      "account_id": "mayor-30366",
+      "account_name": "坂頭 徳彦（有田川町町長）",
+      "account_role": "有田川町町長・有田川町公式",
+      "category": "mayor",
+      "area": "有田川町",
+      "region_group": "紀中",
+      "platform": "web",
+      "feed_label": "有田川町公式新着情報",
+      "title": "有田川町文化協会金屋支部文化祭を開催します",
+      "url": "https://www.town.aridagawa.lg.jp/top/kakuka/kanaya/7/1_1/4662.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2026-12-29 23:00",
       "post_date": "2026-12-29"
     },
     {
@@ -3186,22 +3202,6 @@
       "summary": "令和8年9月議会では、コスモパーク加太の土地とメガソーラー、議員報酬の増額改定、和歌山県の活性化について一般質問を行いました。12月議会では、一般質問の配分について取り上げました。和歌山市を政令指定都市にする構想や、生活 […]",
       "thumbnail": "",
       "published_at": "2026-12-18 12:18",
-      "post_date": "2026-12-18"
-    },
-    {
-      "account_id": "mayor-30204",
-      "account_name": "玉木 久登（有田市市長）",
-      "account_role": "有田市市長・有田市公式",
-      "category": "mayor",
-      "area": "有田市",
-      "region_group": "紀中",
-      "platform": "web",
-      "feed_label": "有田市公式新着情報",
-      "title": "有田中央大橋の年末年始ライトアップ",
-      "url": "https://www.city.arida.lg.jp/kurashi/kotsudoro/doro/1001025.html",
-      "summary": "有田中央大橋の年末年始ライトアップについて",
-      "thumbnail": "",
-      "published_at": "2026-12-18 12:00",
       "post_date": "2026-12-18"
     }
   ]

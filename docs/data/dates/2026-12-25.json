@@ -197,7 +197,7 @@
     "summary": "・くじらの博物館で年末恒例の大掃除 和歌山 太地町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 215,
+    "importance_score": 245,
     "is_featured": true,
     "related_articles": [
       {
@@ -283,6 +283,18 @@
         "url": "https://www.47news.jp/15431346.html",
         "source": "47NEWS",
         "published_at": "2026-12-25 10:04"
+      },
+      {
+        "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
+        "url": "https://www.niigata-nippo.co.jp/articles/-/968280",
+        "source": "新潟日報",
+        "published_at": "2026-12-25 10:03"
+      },
+      {
+        "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
+        "url": "https://www.okinawatimes.co.jp/articles/-/1996519",
+        "source": "沖縄タイムス社",
+        "published_at": "2026-12-25 10:03"
       }
     ]
   },
@@ -702,6 +714,19 @@
         "published_at": "2026-12-25 14:30"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "那智勝浦町でロケット応援イベント",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89240",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-25 17:28",
+    "summary": "・（１２／２５）来年１月２２日に予定されているカイロスロケットの打ち上げを前に、発射場がある串本町に隣接する那智勝浦町でこのほど、ロケットを応援しようというイベントが開かれました。\n・那智勝浦町体育文化会館で行われたこのイベントは地元住民に宇宙を身近に感じてもらうとともに、カイロスロケットを地域一体となって応援しようと那智勝浦町が主催したものです。\n・このほか、来場者らが「次こそ宇宙へ」、「ミッション成功」などと書いたカイロスへの応援メッセージをフラッグに貼り付けてスペースワンの担当者に手渡す場面もあり、会場はカイロスロケットの打上げへの期待に包まれていました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 15,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-25",

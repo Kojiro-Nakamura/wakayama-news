@@ -8,9 +8,9 @@
     "summary": "・古民家を活用した一般公衆浴場（銭湯）で、入浴料金は490円、橋本市唯一の銭湯として営業しています。\n・オーナーは約30年前に高野口町で会社を営んでいた経験があり、以前から地域とのつながりがありました。\n・入口から脱水所に至るまでの部分は古民家を改修し、浴場スペースは新築しています。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -21,9 +21,9 @@
     "summary": "・株式会社うめひかりが運営する「梅ボーイズ」は「CQ BANK」（関西電力）と協力し、2026年12月13日（日）、和歌山県みなべ町で「どんぐリーグ」を開催した。\n・拾ったどんぐりはポットに植え、今後、梅ボーイズが苗木に育てて梅の産地を支える森づくりに活用する。\n・開催地は和歌山県日高郡みなべ町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -275,8 +275,21 @@
     "summary": "・日本政府は２８日、米軍によるキューバ攻撃を受け、情報収集・分析を急ぐとともに、在留邦人の安全確保に全力を挙げる方針だ。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-28",
+    "title": "南こうせつ 祈りのうた〜霊場高野山から熊野の聖域へ〜 2027年1月1日(金・祝)ひる1時30分〜3時30分",
+    "url": "https://www.tv-wakayama.co.jp/bangumi/onair/minamikousetsu/2027/01/",
+    "source": "テレビ和歌山",
+    "published_at": "2026-12-28 18:57",
+    "summary": "・2026年10月31日熊野本宮大社旧社地「大斎原」で開催された南こうせつコンサートの模様をたっぷりとご覧ください!\n・また、こうせつさん自身が熊野古道や熊野本宮大社などを巡り熊野を体感したリポートや専門家との対談などを通じて世界遺産熊野の魅力を全国に発信していきます。\n・「南こうせつ　祈りのうた〜霊場高野山から熊野の聖域へ〜」の情報を掲載しています。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 21,
     "is_featured": false
   },
   {
@@ -301,6 +314,8 @@
     "summary": "・年末年始に行きたい！和歌山県内で12月29日～1月3日に開催のおすすめイベント5選。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "年末年始に行きたい！和歌山県内で12月29日～1月3日に開催のおすすめイベント5選（ウォーカープラス）",
@@ -308,9 +323,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-28 18:30"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-28",
@@ -321,7 +334,7 @@
     "summary": "・和歌山市で震度1（17：36）。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 98,
+    "importance_score": 113,
     "is_featured": true,
     "related_articles": [
       {
@@ -359,6 +372,12 @@
         "url": "https://newsdig.tbs.co.jp/list/itv/bousai/earthquake/detail?event=20261228173635",
         "source": "TBS NEWS DIG",
         "published_at": "2026-12-28 17:46"
+      },
+      {
+        "title": "震度1 和歌山県北部 2026年12月28日17:36ごろ 地震詳細 | 福岡のニュース｜RKB NEWS｜RKB毎日放送",
+        "url": "https://newsdig.tbs.co.jp/list/rkb/bousai/earthquake/detail?event=20261228173635",
+        "source": "TBS NEWS DIG",
+        "published_at": "2026-12-28 17:44"
       }
     ]
   },
@@ -371,7 +390,7 @@
     "summary": "・和歌山県で最大震度1の地震 和歌山県・和歌山市。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "importance_score": 153,
+    "importance_score": 168,
     "is_featured": true,
     "related_articles": [
       {
@@ -432,6 +451,12 @@
         "title": "和歌山県で最大震度1の地震 和歌山県・和歌山市",
         "url": "https://news.infoseek.co.jp/article/tbs_3188878/",
         "source": "Infoseek",
+        "published_at": "2026-12-28 17:39"
+      },
+      {
+        "title": "和歌山県で最大震度1の地震 和歌山県・和歌山市",
+        "url": "https://article.auone.jp/566f7687-c299-4669-bbc6-51c79c9937fd",
+        "source": "au Webポータル",
         "published_at": "2026-12-28 17:39"
       }
     ]
@@ -523,9 +548,9 @@
     "summary": "・和歌山県太地町の町立くじらの博物館で行われた年末の大掃除で、職員に清掃されるセミクジラの実物大模型＝２５日午前。\n・約１５メートルのセミクジラの実物大模型に命綱を着けた職員が乗って１年間のほこりを落とし、イルカの水槽にはダイバーが潜り、アクリルガラスをピカピカにした。\n・模型はオホーツク海で捕獲されたセミクジラを型に取ったグラスファイバー製で、天井からつるされている。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -699,9 +724,9 @@
     "summary": "・障害者施設「津久井やまゆり園」で入所者ら４５人が殺傷された事件で、植松聖死刑囚の刑が執行されたことを受け、会見する山下貴司法相＝２８日午前、法務省　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -754,6 +779,26 @@
     "importance_score": 6,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-28",
+    "title": "南紀白浜(和歌山県)の過去のアメダス(2026年12月27日)",
+    "url": "https://tenki.jp/past/2026/12/27/amedas/6/33/65288.html",
+    "source": "tenki.jp",
+    "published_at": "2026-12-28 09:47",
+    "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・南紀白浜(ナンキシラハマ)のアメダス(2026年12月27日)2026年12月27日。\n・南紀白浜(和歌山県)のアメダスによる2026年12月27日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "和歌山県の過去の雨雲レーダー(2026年12月27日)",
+        "url": "https://tenki.jp/past/2026/12/27/radar/6/33/",
+        "source": "tenki.jp",
+        "published_at": "2026-12-28 00:22"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-28",
@@ -868,9 +913,16 @@
     "summary": "・★お天気川柳★冷えた朝駅の階段頬はしゃんとーーおはようございます！和歌山市専用のお天気サポートAIです！■きょうのざっくり天気■【気温の目安】昨日と比べて、最低気温は1℃で1℃低く、冷えるタイミングがありそうです。\n・【空模様】朝は晴れやくもりで、昼間は晴れる時間が多くなりそうです。\n・【降水確率】朝と昼間の降水確率は10%で、夜の降水確率は20〜30%とされています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 9,
+    "importance_score": 24,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【和歌山市】12/28 最低1℃、冷え込み、昼間は晴れる予想【朝版】",
+        "url": "https://news.yahoo.co.jp/articles/6ccc00194df87c0410e42eaa7b10cfb854cfe5a5/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-28 05:10"
+      }
+    ]
   },
   {
     "article_date": "2026-12-28",
@@ -882,19 +934,6 @@
     "summary_type": "auto",
     "category": "地域・一般",
     "importance_score": 3,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-28",
-    "title": "和歌山県の過去の雨雲レーダー(2026年12月27日)",
-    "url": "https://tenki.jp/past/2026/12/27/radar/6/33/",
-    "source": "tenki.jp",
-    "published_at": "2026-12-28 00:22",
-    "summary": "・和歌山県 近隣の雨雲レーダー(実況)。",
-    "summary_type": "auto",
-    "category": "地域・一般",
-    "importance_score": 0,
     "is_featured": false,
     "related_articles": []
   }

@@ -293,6 +293,19 @@
   },
   {
     "article_date": "2026-12-27",
+    "title": "和歌山・広川「稲むらの火祭り」 防災意識、たいまつで継承",
+    "url": "https://www.sanyonews.jp/article/2010127?rct=global_life_content&kw=%E3%83%88",
+    "source": "山陽新聞",
+    "published_at": "2026-12-27 17:00",
+    "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
     "title": "死亡事故 自治体職員を逮捕",
     "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89252",
     "source": "テレビ和歌山",
@@ -318,21 +331,30 @@
     "related_articles": []
   },
   {
-    "title": "「那智の滝」で迎春準備",
-    "url": "https://www.minpo.jp/articles/-/309342",
-    "source": "福島民報デジタル",
-    "published_at": "2026-12-27 14:26",
-    "importance_score": 15,
-    "is_featured": false,
-    "summary": "・「那智の滝」で迎春準備。",
+    "article_date": "2026-12-27",
+    "title": "和歌山「那智の滝」で迎春準備 高さ133mでしめ縄張り替え 「温かく朗らかな年に」",
+    "url": "https://www.sankei.com/article/20261227-JVDMZJM3Z5IL7J4G7HWJJOPZTM/",
+    "source": "産経ニュース",
+    "published_at": "2026-12-27 14:38",
+    "summary": "・和歌山県那智勝浦町の世界遺産・熊野那智大社のご神体「那智の滝」の上に架かるしめ縄が27日、張り替えられた。\n・高さ133メートルの滝の上で神職が長さ約26メートルのしめ縄を取り付け、迎春準備を整えた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [
+      {
+        "title": "「那智の滝」で迎春準備",
+        "url": "https://www.minpo.jp/articles/-/309342",
+        "source": "福島民報デジタル",
+        "published_at": "2026-12-27 14:26"
+      },
       {
         "title": "「那智の滝」で迎春準備",
         "url": "https://www.fukuishimbun.co.jp/articles/-/2782955",
         "source": "福井新聞社",
         "published_at": "2026-12-27 14:26"
       }
-    ]
+    ],
+    "importance_score": 47,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-27",
@@ -428,9 +450,9 @@
     "summary": "・開所された現地警戒所から巡回に出発する和歌山県警のパトカー＝１８日午後、和歌山県太地町。\n・和歌山県警は１８日、イルカなど小型鯨類の追い込み漁が同県太地町で９月１日に始まるのを前に、反捕鯨団体などの違法な活動を監視する現地警戒所の開所式を開いた。\n・現地警戒所は漁が行われる町の畠尻湾近くの高台に２０２０年に建設された。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -468,7 +490,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 39,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性死亡 和歌山・田辺市",

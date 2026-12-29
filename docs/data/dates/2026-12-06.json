@@ -396,7 +396,7 @@
     "summary": "・【速報】湖岸道路で自身のオートバイとともに倒れていた男性が死亡　近くの縁石に接触の跡。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 333,
+    "importance_score": 348,
     "is_featured": true,
     "related_articles": [
       {
@@ -530,6 +530,12 @@
         "url": "https://www.okinawatimes.co.jp/articles/-/1982190",
         "source": "沖縄タイムス社",
         "published_at": "2026-12-06 11:07"
+      },
+      {
+        "title": "和歌山県気象防災速報（竜巻注意） 第１号＝気象庁発表",
+        "url": "https://www.kyoto-np.co.jp/articles/-/1839309",
+        "source": "京都新聞デジタル",
+        "published_at": "2026-12-06 08:33"
       }
     ]
   },

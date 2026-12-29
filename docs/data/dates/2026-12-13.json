@@ -265,6 +265,8 @@
     "summary": "・「特殊詐欺防げ！」アイデア次々 和歌山・御坊市職員、本職は警察官 [和歌山県]。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 35,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "「特殊詐欺防げ！」アイデア次々 和歌山・御坊市職員、本職は警察官（朝日新聞）",
@@ -278,9 +280,7 @@
         "source": "朝日新聞",
         "published_at": "2026-12-13 10:45"
       }
-    ],
-    "importance_score": 35,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-13",
