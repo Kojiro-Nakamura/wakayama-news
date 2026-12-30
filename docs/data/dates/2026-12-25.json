@@ -93,9 +93,16 @@
     "summary": "・新年前に「しめ飾り」づくり教室 和歌山 かつらぎ町。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 5,
+    "importance_score": 20,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "新年前に「しめ飾り」づくり教室 和歌山 かつらぎ町",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVDJFcXFMaFZSOW15MWd5NXdsQW9xbDMxcVphTWVpTEpRaUppemViM2pMbU1Uc1l0SElVNGRsZTZKR3lOOE9sbkp1M0xRS0pnMEZPSmdQcnp0bWhHckpB?oc=5",
+        "source": "NHKニュース",
+        "published_at": "2026-12-25 22:51"
+      }
+    ]
   },
   {
     "article_date": "2026-12-25",
@@ -197,7 +204,7 @@
     "summary": "・くじらの博物館で年末恒例の大掃除 和歌山 太地町。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 245,
+    "importance_score": 260,
     "is_featured": true,
     "related_articles": [
       {
@@ -295,6 +302,12 @@
         "url": "https://www.okinawatimes.co.jp/articles/-/1996519",
         "source": "沖縄タイムス社",
         "published_at": "2026-12-25 10:03"
+      },
+      {
+        "title": "和歌山県太地町の町立くじらの博物館で行われた年末の大掃除で、イルカの水槽を磨くダイバー＝25日午前 - 新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除 - 写真・画像(2/2)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jRy1IeHFCS2hQRlpqMVQ1R1p6R3RHMUNJbFM4Sk93THVPa2tHRkxNajdiYzhvNEJXQW1uRnA2R0tBTXlYS3hmNjhmUnVqU09VWVZ3dy1zSQ?oc=5",
+        "source": "西日本新聞me",
+        "published_at": "2026-12-25 10:23"
       }
     ]
   },
@@ -727,6 +740,19 @@
     "importance_score": 15,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "観光客を魅了する北山村の北山川観光筏下り 2年連続で過去最多更新 [和歌山県]",
+    "url": "https://www.asahi.com/sp/articles/photo/AS20261225001866.html",
+    "source": "朝日新聞",
+    "published_at": "2026-12-25 17:00",
+    "summary": "・観光客を魅了する北山村の北山川観光筏下り 2年連続で過去最多更新 [和歌山県]。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 5,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-25",

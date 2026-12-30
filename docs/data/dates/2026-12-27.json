@@ -313,9 +313,9 @@
     "summary": "・「梅収穫ワーケーション」の休憩中に農家の山本康雄さん（左）と談笑する山本幸司さんと妻の尚子さん＝和歌山県みなべ町。\n・梅の産地として知られる和歌山県みなべ町で２０２２年から始まった「梅収穫ワーケーション」。\n・スリッパ卓球選手権、交流人口増に貢献　北海道「まっかり温泉」で来年２０周年。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-27",
@@ -391,7 +391,7 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月26日)2026年12月26日。\n・高野山(和歌山県)のアメダスによる2026年12月26日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": true,
     "related_articles": [
       {
@@ -405,6 +405,12 @@
         "url": "https://news.livedoor.com/topics/detail/33164372/",
         "source": "ライブドアニュース",
         "published_at": "2026-12-27 08:00"
+      },
+      {
+        "title": "南紀白浜(和歌山県)の過去のアメダス(2026年12月26日)",
+        "url": "https://tenki.jp/past/2026/12/26/amedas/6/33/65288.html",
+        "source": "tenki.jp",
+        "published_at": "2026-12-27 12:30"
       }
     ]
   },

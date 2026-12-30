@@ -8,7 +8,7 @@
     "summary": "・富山第一、初戦突破 全国高校サッカー、初芝橋本（和歌山）に２－０。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
@@ -16,8 +16,27 @@
         "url": "https://news.yahoo.co.jp/articles/be999f1ed0f7afa3a7fc20795303a54e8e1b4311",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-29 05:03"
+      },
+      {
+        "title": "高校サッカー 初芝橋本 初戦敗退",
+        "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89261",
+        "source": "テレビ和歌山",
+        "published_at": "2026-12-29 17:06"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-29",
+    "title": "生まぐろの町が本気！那智勝浦「やりすぎまぐろフェス」日帰り温泉や観光も",
+    "url": "https://www.pretty-online.jp/news/10250/",
+    "source": "PrettyOnline",
+    "published_at": "2026-12-29 22:00",
+    "summary": "・生まぐろの町が本気！那智勝浦「やりすぎまぐろフェス」日帰り温泉や観光も",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-29",
@@ -44,6 +63,52 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-29",
+    "title": "【和歌山県】12/30の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1180640",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-29 19:30",
+    "summary": "・和歌山地方気象台が12月29日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山10℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山県】12/29の天気予報",
+        "url": "https://www.fnn.jp/articles/-/1180427",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-29 05:10"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-29",
+    "title": "【歳末】和歌浦漁港「おっとっと広場」に正月用鮮魚ずらり／和歌山",
+    "url": "https://news.wbs.co.jp/222826",
+    "source": "WBS和歌山放送ニュース",
+    "published_at": "2026-12-29 18:34",
+    "summary": "・和歌山市・和歌浦漁港の鮮魚販売施設「おっとっと広場」には、正月用の鮮魚が勢揃いし、市民が買い物に訪れています。\n・構内の鮮魚店には、ズワイガニやタラバガニ、マグロのブロック、フグ、ホタテ、数の子など正月料理用の魚介類がずらりと並べられ、朝早くから多くの買い物客が訪れて、思い思いの品物を買い求めていました。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [
+      {
+        "title": "【歳末】和歌浦漁港「おっとっと広場」に正月用鮮魚ずらり/和歌山市（WBS和歌山放送ニュース）",
+        "url": "https://news.yahoo.co.jp/articles/89f0bd21c713c091858d8cd7a3d9acc9e040df24",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-29 12:04"
+      },
+      {
+        "title": "【歳末】和歌浦漁港「おっとっと広場」に正月用鮮魚ずらり/和歌山市 (WBS和歌山放送ニュース)",
+        "url": "https://news.yahoo.co.jp/articles/89f0bd21c713c091858d8cd7a3d9acc9e040df24/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-29 12:04"
+      }
+    ],
+    "importance_score": 41,
+    "is_featured": true
   },
   {
     "article_date": "2026-12-29",
@@ -93,6 +158,19 @@
   },
   {
     "article_date": "2026-12-29",
+    "title": "イルカ追い込み漁解禁 和歌山県太地町",
+    "url": "https://www.sanyonews.jp/article/1981662?kw=%E6%95%91%E5%8A%A9",
+    "source": "山陽新聞",
+    "published_at": "2026-12-29 18:12",
+    "summary": "・イルカの群れを入り江に追い込む漁船＝１日午前、和歌山県太地町。\n・和歌山県太地町で１日、イルカやゴンドウクジラなど小型鯨類の追い込み漁が解禁された。\n・太地町漁協によると、この日は沖合約２０キロで午前６時４０分過ぎに約２００頭を発見。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-29",
     "title": "帰省ラッシュがピーク",
     "url": "https://wakayama.keizai.biz/gpnews/1780289/",
     "source": "和歌山経済新聞",
@@ -113,16 +191,9 @@
     "summary": "・和歌山市に本社のある東洋ライス株式会社が、無洗米の製造工程で廃棄される米ぬかを加工した有機肥料が、全国の農業生産現場で活用され、資源の循環と環境保全に貢献しているとして、このほど、一般社団法人・日本有機資源協会から表彰されました。\n・東洋ライス「米の精」これにより、米のとぎ汁が出ない無洗米の普及と、廃棄されるはずだった肌ぬかの再加工で、あらたに有機肥料が生まれる資源リサイクルシステムが確立され、現在では、年間2000トンの米の精が生産されています。\n・日本有機資源協会は、この循環モデルを高く評価し、2026年度の「国内肥料資源利用拡大アワード」の奨励賞を東洋ライスに贈ったものです。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 27,
+    "importance_score": 12,
     "is_featured": false,
-    "related_articles": [
-      {
-        "title": "【歳末】和歌浦漁港「おっとっと広場」に正月用鮮魚ずらり/和歌山市（WBS和歌山放送ニュース）",
-        "url": "https://news.yahoo.co.jp/articles/89f0bd21c713c091858d8cd7a3d9acc9e040df24",
-        "source": "Yahoo!ニュース",
-        "published_at": "2026-12-29 12:04"
-      }
-    ]
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -179,6 +250,8 @@
     "summary": "・和歌山県白浜町にある居酒屋「海ごはん山ごはんマルキヨ」（山内啓史店主）は、予約不要で１人前から注文できる天然クエコースを提供している。\n・【海ごはん山ごはんマルキヨの地図】　脂の乗った２０キロ以上の天然クエを１匹丸ごと仕入れ、山内店主自らがさばく。\n・【お店情報】白浜町１５７２　営業：正午～午後１時入店締め切り、午後５時半～８時入店締め切り　火曜定休（ランチは火・水曜定休）　電話０８０・４３９４・０６４０。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "１人でも天然クエを 和歌山県白浜の居酒屋「海ごはん山ごはん マルキヨ」",
@@ -186,9 +259,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-29 14:30"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-29",
@@ -199,16 +270,22 @@
     "summary": "・和歌山県田辺市の田辺赤十字奉仕団（那須満喜子委員長）は６日、市内のスーパーマーケットなど５カ所で街頭募金活動をした。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "市内５カ所で街頭募金　和歌山県田辺赤十字奉仕団",
         "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow732644?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch1",
         "source": "ｄメニューニュース",
         "published_at": "2026-12-29 14:30"
+      },
+      {
+        "title": "市内５カ所で街頭募金 和歌山県田辺赤十字奉仕団",
+        "url": "https://www.47news.jp/15450186.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-29 14:30"
       }
-    ],
-    "importance_score": 18,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-29",
@@ -219,6 +296,8 @@
     "summary": "・新庄小学校の児童に放射線について説明する柴田歩さん（和歌山県田辺市新庄町で）（紀伊民報）。",
     "summary_type": "auto",
     "category": "スポーツ",
+    "importance_score": 33,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "正しい知識持って 放射線学ぶ出前授業、和歌山県田辺市新庄小",
@@ -232,9 +311,7 @@
         "source": "AGARA 紀伊民報",
         "published_at": "2026-12-29 14:30"
       }
-    ],
-    "importance_score": 33,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-29",
@@ -246,7 +323,7 @@
     "summary_type": "auto",
     "category": "経済・産業",
     "importance_score": 36,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の急斜面で収穫した「有田みかん」はどう運ぶ？ 山を下る“農業用モノレール”からの眺めに注目集まる（LIMO）",
@@ -362,7 +439,7 @@
     "summary": "・擁壁が崩落し、住宅近くまで土砂が迫っている=和歌山市磯の浦、同市提供。\n・28日午前9時半ごろ、和歌山市磯の浦の住宅地で、「裏山の擁壁が崩れている」と消防から市総合防災課に連絡があった。\n・3世帯6人に避難指示を出し、周辺道路の通行止めが続いている。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 39,
+    "importance_score": 54,
     "is_featured": true,
     "related_articles": [
       {
@@ -375,6 +452,12 @@
         "title": "住宅の裏山の擁壁30メートル崩落、3世帯に避難指示 和歌山市 [和歌山県]",
         "url": "https://www.asahi.com/articles/ASVDX3W62VDXPXLB00HM.html",
         "source": "朝日新聞",
+        "published_at": "2026-12-29 10:45"
+      },
+      {
+        "title": "住宅の裏山の擁壁30メートル崩落、3世帯に避難指示 和歌山市 (朝日新聞)",
+        "url": "https://news.yahoo.co.jp/articles/bddbfc791be3c379556d66b42d71a914b8f14c92/images/000",
+        "source": "Yahoo!ニュース",
         "published_at": "2026-12-29 10:45"
       }
     ]
@@ -479,19 +562,6 @@
   },
   {
     "article_date": "2026-12-29",
-    "title": "【和歌山県】12/29の天気予報",
-    "url": "https://www.fnn.jp/articles/-/1180427",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-29 05:10",
-    "summary": "・和歌山地方気象台が12月29日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山11℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
-  },
-  {
-    "article_date": "2026-12-29",
     "title": "被害総額８４２６万円 和歌山県の７０代女性が特殊詐欺の被害に 厚労省職員や検察官を名乗る手口",
     "url": "https://article.auone.jp/68b68916-0ecc-4be3-8ecf-fbe3e6ae0acc",
     "source": "au Webポータル",
@@ -538,8 +608,8 @@
     "summary": "・１２月２８日月曜日の和歌山市は日中はくもりときどき晴れ、一時にわか雨の天気だった。\n・２８日の和歌山市内は寒い日であったが、JR和歌山駅前は、割と人通りが多かった感じだった。\n・けやき大通りからJR和歌山駅に向かう道も人通りは多かった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   }
 ]
