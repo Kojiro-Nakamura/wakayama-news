@@ -288,9 +288,9 @@
     "summary": "・2026年10月31日熊野本宮大社旧社地「大斎原」で開催された南こうせつコンサートの模様をたっぷりとご覧ください!\n・また、こうせつさん自身が熊野古道や熊野本宮大社などを巡り熊野を体感したリポートや専門家との対談などを通じて世界遺産熊野の魅力を全国に発信していきます。\n・「南こうせつ　祈りのうた〜霊場高野山から熊野の聖域へ〜」の情報を掲載しています。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 21,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",
@@ -471,7 +471,7 @@
     "summary_type": "auto",
     "category": "地域・一般",
     "importance_score": 48,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "令和９年紀の川市消防団出初式を開催します",
@@ -541,6 +541,38 @@
   },
   {
     "article_date": "2026-12-28",
+    "title": "新庄が準優勝 学童野球の和歌山県大会（紀伊民報）",
+    "url": "https://news.yahoo.co.jp/articles/6de751c6014d7a1d969a38248062c1d0cbc3486a",
+    "source": "Yahoo!ニュース",
+    "published_at": "2026-12-28 16:25",
+    "summary": "・第２２回ＪＡ共済旗学童軟式野球大会が１１月２１、２２日、和歌山県有田川町などであり、新庄ベースボールクラブ（田辺市）が準優勝した。\n・【松坂大輔さん直球エール　上富田で野球少年に、和歌山の記事】　大会は各支部予選を勝ち上がった１６チームがトーナメントで戦った。\n・新庄ベースボールクラブは１回戦で川辺西ビクトリーズ少年野球クラブ（日高）に６―２、準々決勝は大野内海スポーツ少年団（海草）に６―２、準決勝は紀伊少年野球クラブ（和歌山市）に５―３で勝った。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [
+      {
+        "title": "新庄が準優勝 学童野球の和歌山県大会",
+        "url": "https://www.agara.co.jp/article/732193",
+        "source": "AGARA 紀伊民報",
+        "published_at": "2026-12-28 14:50"
+      },
+      {
+        "title": "新庄が準優勝　学童野球の和歌山県大会",
+        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow732193?fm=latestnews",
+        "source": "ｄメニューニュース",
+        "published_at": "2026-12-28 14:30"
+      },
+      {
+        "title": "新庄が準優勝 学童野球の和歌山県大会",
+        "url": "https://www.47news.jp/15445977.html",
+        "source": "47NEWS",
+        "published_at": "2026-12-28 14:30"
+      }
+    ],
+    "importance_score": 60,
+    "is_featured": true
+  },
+  {
+    "article_date": "2026-12-28",
     "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
     "url": "https://www.sanyonews.jp/article/2044312?kw=%EF%BC%91",
     "source": "山陽新聞",
@@ -564,32 +596,6 @@
     "importance_score": 20,
     "is_featured": false,
     "related_articles": []
-  },
-  {
-    "article_date": "2026-12-28",
-    "title": "新庄が準優勝 学童野球の和歌山県大会",
-    "url": "https://www.agara.co.jp/article/732193",
-    "source": "AGARA 紀伊民報",
-    "published_at": "2026-12-28 14:50",
-    "summary": "・カーブミラーきれいに／田辺・西牟婁　学童野球チーム。\n・新庄ＢＣが優勝　準優勝は上秋津・鮎川龍神、若鷲旗学童野球、和歌山。\n・第２２回ＪＡ共済旗学童軟式野球大会が１１月２１、２２日、和歌山県有田川町などであり、新庄ベースボールクラブ（田辺市）が準優勝した。",
-    "summary_type": "auto",
-    "category": "スポーツ",
-    "importance_score": 47,
-    "is_featured": false,
-    "related_articles": [
-      {
-        "title": "新庄が準優勝　学童野球の和歌山県大会",
-        "url": "https://topics.smt.docomo.ne.jp/article/agara/region/agara-ow732193?fm=latestnews",
-        "source": "ｄメニューニュース",
-        "published_at": "2026-12-28 14:30"
-      },
-      {
-        "title": "新庄が準優勝 学童野球の和歌山県大会",
-        "url": "https://www.47news.jp/15445977.html",
-        "source": "47NEWS",
-        "published_at": "2026-12-28 14:30"
-      }
-    ]
   },
   {
     "article_date": "2026-12-28",
@@ -789,6 +795,8 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・南紀白浜(ナンキシラハマ)のアメダス(2026年12月27日)2026年12月27日。\n・南紀白浜(和歌山県)のアメダスによる2026年12月27日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山県の過去の雨雲レーダー(2026年12月27日)",
@@ -796,9 +804,7 @@
         "source": "tenki.jp",
         "published_at": "2026-12-28 00:22"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-28",

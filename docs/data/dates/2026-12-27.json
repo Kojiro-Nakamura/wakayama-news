@@ -300,6 +300,19 @@
     "summary": "・「稲むらの火祭り」で、たいまつを手に歩く町民ら＝２４日夜、和歌山県広川町。\n・和歌山県広川町で２４日、江戸時代に起きた安政南海地震（１８５４年）の際に闇夜の中で稲わらに火をともして村人を高台に導き、津波から住民を救った実業家浜口梧陵の故事を今に伝える「稲むらの火祭り」が開かれた。\n・防災意識の継承が目的で、町民ら約３７０人が参加。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-27",
+    "title": "梅産地で収穫手助け、和歌山・みなべ町 交流通じて充足感も",
+    "url": "https://www.sanyonews.jp/article/1942327?rct=prime_special",
+    "source": "山陽新聞",
+    "published_at": "2026-12-27 17:00",
+    "summary": "・「梅収穫ワーケーション」の休憩中に農家の山本康雄さん（左）と談笑する山本幸司さんと妻の尚子さん＝和歌山県みなべ町。\n・梅の産地として知られる和歌山県みなべ町で２０２２年から始まった「梅収穫ワーケーション」。\n・スリッパ卓球選手権、交流人口増に貢献　北海道「まっかり温泉」で来年２０周年。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [],
     "importance_score": 6,
     "is_featured": false
@@ -339,6 +352,8 @@
     "summary": "・和歌山県那智勝浦町の世界遺産・熊野那智大社のご神体「那智の滝」の上に架かるしめ縄が27日、張り替えられた。\n・高さ133メートルの滝の上で神職が長さ約26メートルのしめ縄を取り付け、迎春準備を整えた。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 47,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "「那智の滝」で迎春準備",
@@ -352,9 +367,7 @@
         "source": "福井新聞社",
         "published_at": "2026-12-27 14:26"
       }
-    ],
-    "importance_score": 47,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-27",
@@ -476,9 +489,16 @@
     "summary": "・和歌山県白浜町のテーマパーク「アドベンチャーワールド」。\n・■動物たちにもお年玉！三が日限定のフィーディング体験三が日には、動物たちに特別なおやつを贈る「特別お年玉フィーディング」も開催されます。\n・新年は、特命園長クロスケの活躍とともに、動物たちとのふれあいを楽しんでみては？文／華みず希　動物園が好きな関西在住ライター。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 12,
+    "importance_score": 27,
     "is_featured": false,
-    "related_articles": []
+    "related_articles": [
+      {
+        "title": "【和歌山・白浜町】アドベンチャーワールドにムフロンの「クロスケ園長」誕生！ 三が日限定で特命園長に就任、駅長業務も",
+        "url": "https://miyoca.jp/go/5388",
+        "source": "https://miyoca.jp/",
+        "published_at": "2026-12-27 09:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-27",
