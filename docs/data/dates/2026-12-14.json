@@ -185,7 +185,7 @@
     "summary": "・特別番組『よみがえりの聖域 吉瀬美智子が歩く熊野古道』を2027年1月5日（火）20:00より放送いたします。\n・826年の時を超え、1201年の藤原定家の日記を手がかりに吉瀬美智子が中辺路を歩き、熊野三山（熊野本宮大社･熊野那智大社･熊野速玉大社）を巡ります。\n・BS日テレの番組がもっと楽しくなる！「BS日テレマガジン」は、よみがえりの聖域 吉瀬美智子が歩く熊野古道  あした行けるニッポンの世界遺産 ２時間スペシャルの裏側や出演者の素顔に迫る面白記事が満載。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 90,
+    "importance_score": 105,
     "is_featured": true,
     "related_articles": [
       {
@@ -217,6 +217,12 @@
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mU2QxM05CdFZ5c0lnYkJMQU9zd1d4cmtpOVhfRG1Qd0xDc1YwcjJjZlF2YkRSeUVXSTF5RkF0REttMG83d2U3ek1WcHE4dnotVWNhcVFlZDlHVWIzRVdydA?oc=5",
         "source": "BS日テレ",
         "published_at": "2026-12-14 17:00"
+      },
+      {
+        "title": "よみがえりの聖域 吉瀬美智子が歩く熊野古道 あした行けるニッポンの世界遺産 ２時間スペシャル",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ETVpKb2xtc3FCdUtFa3c2aHNIeS0wVVh0eld3U1lYNXBxdnlXSGo0VE9zWFdfMDAxVXk2bWQwbmhSZ1dZZVZIcjR3?oc=5",
+        "source": "BS日テレ",
+        "published_at": "2026-12-14 06:27"
       }
     ]
   },

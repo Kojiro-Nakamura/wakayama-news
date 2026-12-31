@@ -501,6 +501,19 @@
   },
   {
     "article_date": "2026-12-28",
+    "title": "和歌山県の地震情報",
+    "url": "https://newsdig.tbs.co.jp/list/bousai/earthquake/wakayama",
+    "source": "TBS NEWS DIG",
+    "published_at": "2026-12-28 17:00",
+    "summary": "・この地震による津波の心配はありません。\n・和歌山県で観測した地震の最新情報を分かりやすく一覧で確認できます。\n・詳しい震度画像で、過去の地震情報を閲覧することもできます。",
+    "summary_type": "auto",
+    "category": "社会・事件",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-28",
     "title": "山本選手（熊野）全国へ 高校柔道の県新人大会で優勝、和歌山（紀伊民報）",
     "url": "https://news.yahoo.co.jp/articles/a709496b913bbf321906b049358da9fb16036475",
     "source": "Yahoo!ニュース",
@@ -945,9 +958,9 @@
     "summary": "・強い冬型の気圧配置の影響で上空に寒気が流れ込み、県内では27日朝、高野町で氷点下6・1度、かつらぎ町で氷点下1・1度となるなど、7カ所で今季の最低気温を記録した。\n・高野町では雪が降って、雪景色となった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-28",

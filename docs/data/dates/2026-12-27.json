@@ -332,6 +332,26 @@
   },
   {
     "article_date": "2026-12-27",
+    "title": "南紀白浜(和歌山県)の過去のアメダス(2026年12月26日)",
+    "url": "https://tenki.jp/past/2026/12/26/amedas/6/33/65288.html",
+    "source": "tenki.jp",
+    "published_at": "2026-12-27 15:09",
+    "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・南紀白浜(ナンキシラハマ)のアメダス(2026年12月26日)2026年12月26日。\n・南紀白浜(和歌山県)のアメダスによる2026年12月26日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "高野山(和歌山県)の過去のアメダス(2026年12月26日)",
+        "url": "https://tenki.jp/past/2026/12/26/amedas/6/33/65061.html",
+        "source": "tenki.jp",
+        "published_at": "2026-12-27 12:30"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-27",
     "title": "初代猫駅長まつる「たま神社」で迎春準備、宮司も兼ねる「よんたま」もすす払い",
     "url": "https://www.yomiuri.co.jp/national/20261226-GYT1T00314/",
     "source": "読売新聞",
@@ -383,36 +403,20 @@
     "related_articles": []
   },
   {
-    "article_date": "2026-12-27",
-    "title": "高野山(和歌山県)の過去のアメダス(2026年12月26日)",
-    "url": "https://tenki.jp/past/2026/12/26/amedas/6/33/65061.html",
-    "source": "tenki.jp",
-    "published_at": "2026-12-27 12:30",
-    "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・高野山(コウヤサン)のアメダス(2026年12月26日)2026年12月26日。\n・高野山(和歌山県)のアメダスによる2026年12月26日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 54,
-    "is_featured": true,
+    "title": "【高野山】精進料理を酷評して再炎上！謝罪に「でも」が禁物な理由と3つの順番 (2026年12月27日掲載)",
+    "url": "https://news.livedoor.com/topics/detail/33164372/?_clicked=echoes_list",
+    "source": "ライブドアニュース",
+    "published_at": "2026-12-27 08:00",
     "related_articles": [
-      {
-        "title": "【高野山】精進料理を酷評して再炎上！謝罪に「でも」が禁物な理由と3つの順番 (2026年12月27日掲載)",
-        "url": "https://news.livedoor.com/topics/detail/33164372/?_clicked=echoes_list",
-        "source": "ライブドアニュース",
-        "published_at": "2026-12-27 08:00"
-      },
       {
         "title": "高野山の精進料理を酷評 謝罪に「でも」が再炎上招く (2026年12月27日掲載)",
         "url": "https://news.livedoor.com/topics/detail/33164372/",
         "source": "ライブドアニュース",
         "published_at": "2026-12-27 08:00"
-      },
-      {
-        "title": "南紀白浜(和歌山県)の過去のアメダス(2026年12月26日)",
-        "url": "https://tenki.jp/past/2026/12/26/amedas/6/33/65288.html",
-        "source": "tenki.jp",
-        "published_at": "2026-12-27 12:30"
       }
-    ]
+    ],
+    "importance_score": 18,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-27",
@@ -516,7 +520,7 @@
     "summary_type": "auto",
     "category": "社会・事件",
     "importance_score": 39,
-    "is_featured": false,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "レース参加中に事故か トンネル内で車とロードバイク衝突し男性死亡 和歌山・田辺市",

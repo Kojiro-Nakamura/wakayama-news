@@ -8,9 +8,9 @@
     "summary": "・４年連続での大賞受賞で、史上初の快挙＝東京都渋谷区　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -21,9 +21,9 @@
     "summary": "・３０日の和歌山城は天守閣をはじめとして複数の施設が休みであったが、西の丸広場ではイベントがひらかれていた。\n・和歌山城内も天守閣が休みだったが、人はまあまあいた感じであった。\n・和歌山城普通車駐車場は利用車５０台（県外ナンバー３６台）と天守閣が休みの割にはよく入っていた。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -34,6 +34,8 @@
     "summary": "・和歌山地方気象台が12月30日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山12℃、潮岬15℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/30の天気予報",
@@ -41,9 +43,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-30 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-30",
@@ -123,9 +123,9 @@
     "summary": "・２回戦が行われ、４連覇を狙う桐蔭学園が、石見智翠館を４５―７で退け、来年１月１日の３回戦に進んだ。\n・写真は前半、攻める桐蔭学園の堺（中央奥）＝３０日、大阪・花園ラグビー場　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -152,6 +152,19 @@
     "importance_score": 9,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "和歌山県の雨雲レーダー(予報)",
+    "url": "https://tenki.jp/radar/6/33/rainmesh.html",
+    "source": "tenki.jp",
+    "published_at": "2026-12-30 13:51",
+    "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2026年12月の和歌山県の雨雲レーダーを見る。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-30",

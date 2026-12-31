@@ -273,9 +273,16 @@
     "summary": "・まるで「泥んこ遊び」 和歌山県広川町でそば打ちに挑戦。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 5,
-    "is_featured": false
+    "importance_score": 20,
+    "is_featured": false,
+    "related_articles": [
+      {
+        "title": "まるで「泥んこ遊び」 和歌山県広川町でそば打ちに挑戦",
+        "url": "https://www.asahi.com/sp/articles/photo/AS20261220001863.html",
+        "source": "朝日新聞",
+        "published_at": "2026-12-20 17:00"
+      }
+    ]
   },
   {
     "article_date": "2026-12-20",
