@@ -34,9 +34,9 @@
     "summary": "・生まぐろの町が本気！那智勝浦「やりすぎまぐろフェス」日帰り温泉や観光も",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -73,6 +73,8 @@
     "summary": "・和歌山地方気象台が12月29日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山10℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】12/29の天気予報",
@@ -80,9 +82,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2026-12-29 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-29",
@@ -93,6 +93,8 @@
     "summary": "・和歌山市・和歌浦漁港の鮮魚販売施設「おっとっと広場」には、正月用の鮮魚が勢揃いし、市民が買い物に訪れています。\n・構内の鮮魚店には、ズワイガニやタラバガニ、マグロのブロック、フグ、ホタテ、数の子など正月料理用の魚介類がずらりと並べられ、朝早くから多くの買い物客が訪れて、思い思いの品物を買い求めていました。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 41,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【歳末】和歌浦漁港「おっとっと広場」に正月用鮮魚ずらり/和歌山市（WBS和歌山放送ニュース）",
@@ -106,9 +108,7 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-29 12:04"
       }
-    ],
-    "importance_score": 41,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2026-12-29",
@@ -119,12 +119,18 @@
     "summary": "・今年も残すところあと３日、有田市の練り物専門店では、縁起物のかまぼこを求める多くの人たちでにぎわいました。\n・有田市宮崎町にある「天乙商店」は、創業１００年を超える老舗の練り物専門店で、作業場では、今日も朝から職人たちが赤と緑と白の３色の魚のすり身を付け包丁で塗り付けて形を整え、正月用のかまぼこを仕上げていました。\n・▶読売ジャイアンツ 和歌山県御坊市出身の泉口友汰選手 電子申告e-TaxをPR 来年2月16日から確定申告天乙商店の営業は明日までですが、商品がなくなり次第、営業を終了するということです。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "importance_score": 21,
+    "importance_score": 36,
     "is_featured": false,
     "related_articles": [
       {
         "title": "正月の縁起物「かまぼこ」求めて 創業100年を超える練り物専門店 和歌山県有田市（テレビ和歌山）",
         "url": "https://news.yahoo.co.jp/articles/9632d86b11eb16d0e8bbdb2c9a128fea9ed63e5c",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-29 18:32"
+      },
+      {
+        "title": "正月の縁起物「かまぼこ」求めて 創業100年を超える練り物専門店 和歌山県有田市（テレビ和歌山）",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kOG02MjFHQ1RjSFlKSk9QX3VVakZZT0VWS0JLN0xaOXpQSjdOZ3F5WTFJZHdkVE04NlRXQ0ZzSlhlOS1TaTEyWk43eFp6UnUyTkxEU2ZRZ0pXdmJTbVI1RUF3VTlkTDFhR0pldm5RbTF0OHRSZzgxcURTRUlLZ28?oc=5",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-29 18:32"
       }
@@ -165,9 +171,9 @@
     "summary": "・イルカの群れを入り江に追い込む漁船＝１日午前、和歌山県太地町。\n・和歌山県太地町で１日、イルカやゴンドウクジラなど小型鯨類の追い込み漁が解禁された。\n・太地町漁協によると、この日は沖合約２０キロで午前６時４０分過ぎに約２００頭を発見。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-29",
@@ -322,8 +328,8 @@
     "summary": "・みかんが入ったコンテナの列と、斜面の下に見えるトラック1/3写真の続きを見る→この記事のポイント✓山の畑で収穫した有田みかんを運び下ろす動画が、Xで15万5000回表示される反響を呼んだ✓運搬に使うのは農業用モノレール「モノラック」。\n・急斜面ならではの苦労を投稿主さんが語る✓記事後半では、2025年に約2800億円だった和歌山県の旅行消費額と一人当たりの単価を紹介記事を読む→著者LIMOSNS部株式会社モニクルリサーチ監修者小野田 裕太株式会社モニクルリサーチ　メディア編集本部LIMO編集部記者/グルメ・SNS担当。\n・「こうやって山から降ろすのです」と、収穫したみかんが急斜面を下っていく様子を撮影した＠Orangeeeen2さんの投稿が、X上で15万5000回表示されました。",
     "summary_type": "auto",
     "category": "経済・産業",
-    "importance_score": 36,
-    "is_featured": false,
+    "importance_score": 51,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山県の急斜面で収穫した「有田みかん」はどう運ぶ？ 山を下る“農業用モノレール”からの眺めに注目集まる（LIMO）",
@@ -335,6 +341,12 @@
         "title": "和歌山県の急斜面で収穫した「有田みかん」はどう運ぶ？ 山を下る“農業用モノレール”からの眺めに注目集まる（LIMO）",
         "url": "https://news.yahoo.co.jp/articles/b7c0f7c7ce57914e1511482b8c24fb9db1d6c803?page=2",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-29 14:51"
+      },
+      {
+        "title": "和歌山県の急斜面で収穫した「有田みかん」はどう運ぶ？ 山を下る“農業用モノレール”からの眺めに反響",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y25EdDhWNWhpakRibXFRVGlzbGZtU0xNVXhZbUZRRDlhcGd3ZWlOZlVETDd6NWEwR2sxX1QydG9hVU82QThoZG93UkU?oc=5",
+        "source": "LIMO | くらしとお金の経済メディア",
         "published_at": "2026-12-29 14:51"
       }
     ]

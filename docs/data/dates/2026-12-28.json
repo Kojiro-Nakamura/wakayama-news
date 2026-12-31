@@ -314,7 +314,7 @@
     "summary": "・年末年始に行きたい！和歌山県内で12月29日～1月3日に開催のおすすめイベント5選。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "importance_score": 15,
+    "importance_score": 30,
     "is_featured": false,
     "related_articles": [
       {
@@ -322,6 +322,12 @@
         "url": "https://news.yahoo.co.jp/articles/aec2cd79dfa3c801314b5fccf0cfa339ab50ec6d",
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-28 18:30"
+      },
+      {
+        "title": "年末年始に行きたい！和歌山県内で12月29日～1月3日に開催のおすすめイベント5選",
+        "url": "https://news.nicovideo.jp/watch/nw20186231",
+        "source": "ニコニコニュース",
+        "published_at": "2026-12-28 18:45"
       }
     ]
   },
@@ -929,6 +935,19 @@
         "published_at": "2026-12-28 05:10"
       }
     ]
+  },
+  {
+    "article_date": "2026-12-28",
+    "title": "7カ所で最低気温 県内今季 高野山は雪景色に ／和歌山",
+    "url": "https://mainichi.jp/articles/20261228/ddl/k30/040/136000c",
+    "source": "毎日新聞",
+    "published_at": "2026-12-28 05:00",
+    "summary": "・強い冬型の気圧配置の影響で上空に寒気が流れ込み、県内では27日朝、高野町で氷点下6・1度、かつらぎ町で氷点下1・1度となるなど、7カ所で今季の最低気温を記録した。\n・高野町では雪が降って、雪景色となった。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 11,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-28",

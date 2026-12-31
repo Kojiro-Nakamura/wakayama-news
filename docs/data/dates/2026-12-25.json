@@ -750,9 +750,9 @@
     "summary": "・観光客を魅了する北山村の北山川観光筏下り 2年連続で過去最多更新 [和歌山県]。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 5,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-25",
@@ -1155,6 +1155,19 @@
     "importance_score": 17,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-25",
+    "title": "和歌山・湯浅町の前町長が入札情報を漏らしたとして在宅起訴 町営野球場の整備工事めぐり町内の建設会社に落札させる",
+    "url": "https://tver.jp/episodes/ep08v0in2y",
+    "source": "TVer",
+    "published_at": "2026-12-25 09:35",
+    "summary": "・和歌山・湯浅町の前町長が入札情報を漏らしたとして在宅起訴 町営野球場の整備工事めぐり町内の建設会社に落札させる。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 0,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-25",

@@ -587,6 +587,8 @@
     "summary": "・日高川町の新たな土産物「さつき八朔のオランジェット」完成。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "日高川町の新たな土産物「さつき八朔のオランジェット」完成",
@@ -594,9 +596,7 @@
         "source": "日高新報",
         "published_at": "2026-12-01 16:01"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-01",

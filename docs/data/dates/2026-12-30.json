@@ -1,6 +1,52 @@
 [
   {
     "article_date": "2026-12-30",
+    "title": "ミセスが史上初の４連覇",
+    "url": "https://wakayama.keizai.biz/gpnews/1780319/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-30 23:37",
+    "summary": "・４年連続での大賞受賞で、史上初の快挙＝東京都渋谷区　【時事通信社】。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "３０日は正月休みに入ったので和歌山市内では休みの施設もあったがイベントもあった？",
+    "url": "http://news.wa-net.net/?p=41406",
+    "source": "和ネットニュース",
+    "published_at": "2026-12-30 20:33",
+    "summary": "・３０日の和歌山城は天守閣をはじめとして複数の施設が休みであったが、西の丸広場ではイベントがひらかれていた。\n・和歌山城内も天守閣が休みだったが、人はまあまあいた感じであった。\n・和歌山城普通車駐車場は利用車５０台（県外ナンバー３６台）と天守閣が休みの割にはよく入っていた。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 9,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "【和歌山県】12/31の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1180943",
+    "source": "FNNプライムオンライン",
+    "published_at": "2026-12-30 19:30",
+    "summary": "・和歌山地方気象台が12月30日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山12℃、潮岬15℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山県】12/30の天気予報",
+        "url": "https://www.fnn.jp/articles/-/1180803",
+        "source": "FNNプライムオンライン",
+        "published_at": "2026-12-30 05:10"
+      }
+    ],
+    "importance_score": 24,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-30",
     "title": "第１０３回箱根駅伝に県内高校出身者２人がエントリー",
     "url": "https://news.wbs.co.jp/222860",
     "source": "WBS和歌山放送ニュース",
@@ -8,9 +54,9 @@
     "summary": "・第１０３回箱根駅伝・東京箱根間往復大学駅伝競走は、新年２日と３日に開催されますが、県内の高校出身選手２人がエントリーされています。\n・第１０３回箱根駅伝は、２０校にオープン参加の関東学生連合を加えた２１チームが出場して東京・大手町と箱根・芦ノ湖の間を往路５区間、復路５区間のあわせて１０区間２１７・１キロで競う、学生長距離界最長の駅伝競走です。\n・和歌山放送では、第１０３回箱根駅伝の２日に行われる往路と３日に行われる復路の模様を朝９時から実況中継します。",
     "summary_type": "auto",
     "category": "スポーツ",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -21,6 +67,8 @@
     "summary": "・大鳥居ライトアップ／３１日から熊野本宮大社。\n・【動画】歴史に思いはせ、景観満喫　語り部と歩く熊野古道紀伊路① 藤白王子～橘本王子。\n・平穏願い「祈」／本宮大社で大筆書き／迎春支度。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 122,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "大鳥居ライトアップ／３１日から熊野本宮大社 （12/28 14:30）",
@@ -64,9 +112,20 @@
         "source": "紀伊民報",
         "published_at": "2026-12-30 01:57"
       }
-    ],
-    "importance_score": 122,
-    "is_featured": true
+    ]
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "桐蔭学園が３回戦へ",
+    "url": "https://wakayama.keizai.biz/gpnews/1780312/",
+    "source": "和歌山経済新聞",
+    "published_at": "2026-12-30 19:06",
+    "summary": "・２回戦が行われ、４連覇を狙う桐蔭学園が、石見智翠館を４５―７で退け、来年１月１日の３回戦に進んだ。\n・写真は前半、攻める桐蔭学園の堺（中央奥）＝３０日、大阪・花園ラグビー場　【時事通信社】。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-30",
@@ -77,9 +136,9 @@
     "summary": "・世界ボクシング協会（ＷＢＡ）フライ級王座決定戦の前日計量が３０日、都内で行われ、吉良大弥（左）は上限より４００グラム少ない５０．４キロ、対戦相手のジャン・カルロス・バルガスは５０．５キロでクリアした。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -90,9 +149,9 @@
     "summary": "・大相撲の小結藤ノ川が３０日、東京都文京区の伊勢ノ海部屋で四股を踏むなどの基礎運動で汗を流した。\n・「きのくにロボットフェスティバル2026」が12月20日、御坊市立体育館（御坊市薗）で開催された。\n・マーケットイベント「CHRISTMAS NIGHT MARKET（クリスマスナイトマーケット）」が、12月20日、JR和歌山駅ビルの商業施設「WAKAYAMA MIO（和歌山ミオ）」（和歌山市美園町5）の屋上広場で開催される。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 9,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -103,9 +162,9 @@
     "summary": "・冬の寒さの味方である「フェイクファー」。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -116,9 +175,9 @@
     "summary": "・現地で市職員らが山の斜面に設置された擁壁の一部が崩れているのを確認し、市は２８日午後４時に付近の３世帯４人に警戒レベル４の避難指示を発令した。\n・外壁や窓ガラスが損壊した住宅もあったが、住民４人にけがはなかった。\n・外壁が損傷した住宅の女性（６２）は「ガラガラと何かが落ちてきた音が聞こえた」といい、窓から擁壁が崩れてくるのが見えたという。",
     "summary_type": "auto",
     "category": "政治・行政",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -129,9 +188,16 @@
     "summary": "・学校法人うつほの杜（もり）学園（和歌山県田辺市中辺路町川合）は24日、運営する「うつほの杜学園小学校」が、国際的な教育プログラム「国際バカロレア」の初等教育プログラム（PYP）の認定校になったと発表した。\n・国際バカロレアは、1968年に設立された国際バカロレア機構（スイス・ジュネーブ）が提供する教育プログラム。\n・会見した学園の仙石恭子理事長によると、2025年4月の開校当初からPYP認定を目指していたといい「日本の学習指導要領に基づく教育と、世界標準の探究型学習の融合を深めたい」と話した。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
-    "importance_score": 15,
-    "is_featured": false
+    "importance_score": 30,
+    "is_featured": true,
+    "related_articles": [
+      {
+        "title": "田辺市の「うつほの杜学園小学校」、「国際バカロレア」認定校に (朝日新聞)",
+        "url": "https://news.yahoo.co.jp/articles/1366ccd9e2db0aec1f96914d339d5914ba11957c/images/000",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-30 10:45"
+      }
+    ]
   },
   {
     "article_date": "2026-12-30",
@@ -142,16 +208,22 @@
     "summary": "・「午」のミニチュアホースから「未」のムフロンに「特命園長」の旗が渡された=2026年12月28日、和歌山県白浜町、菊地洋行撮影（朝日新聞）。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 36,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "白浜町のアドベンチャーワールドで干支の引き継ぎ式、平和な年願う [和歌山県]",
         "url": "https://www.asahi.com/articles/ASVDY3SM0VDYPXLB00BM.html",
         "source": "朝日新聞",
         "published_at": "2026-12-30 10:45"
+      },
+      {
+        "title": "白浜町のアドベンチャーワールドで干支の引き継ぎ式、平和な年願う（朝日新聞）",
+        "url": "https://news.yahoo.co.jp/articles/edfa797decf73f530ee645e5ba138a2dd3d19c08",
+        "source": "Yahoo!ニュース",
+        "published_at": "2026-12-30 10:45"
       }
-    ],
-    "importance_score": 21,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-30",
@@ -176,7 +248,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 27,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "南紀白浜空港から富士山遊覧飛行 1月10日運航、参加者を募集 チャーター便も続々予定",
@@ -185,19 +257,6 @@
         "published_at": "2026-12-30 08:00"
       }
     ]
-  },
-  {
-    "article_date": "2026-12-30",
-    "title": "【和歌山県】12/30の天気予報",
-    "url": "https://www.fnn.jp/articles/-/1180803",
-    "source": "FNNプライムオンライン",
-    "published_at": "2026-12-30 05:10",
-    "summary": "・和歌山地方気象台が12月30日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山11℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 9,
-    "is_featured": false,
-    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -352,7 +411,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 26,
-    "is_featured": true,
+    "is_featured": false,
     "related_articles": []
   },
   {
