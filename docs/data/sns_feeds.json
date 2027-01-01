@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:48:50.525919+09:00",
+  "updated_at": "2027-01-01T19:43:31.601781+09:00",
   "total_accounts": 79,
   "total_feeds": 47,
   "total_posts": 200,
@@ -17,7 +17,23 @@
       "url": "https://www.town.shirahama.wakayama.jp/soshiki/bosai/gyomu/3122.html",
       "summary": "",
       "thumbnail": "",
-      "published_at": "2027-01-01 10:48",
+      "published_at": "2027-01-01 19:43",
+      "post_date": "2027-01-01"
+    },
+    {
+      "account_id": "mayor-30203",
+      "account_name": "平木 哲朗（橋本市市長）",
+      "account_role": "橋本市市長・橋本市公式",
+      "category": "mayor",
+      "area": "橋本市",
+      "region_group": "紀北",
+      "platform": "web",
+      "feed_label": "橋本市公式新着情報",
+      "title": "令和９年 新年のあいさつ",
+      "url": "https://www.city.hashimoto.lg.jp/guide/shobohonbu/oshirase/oshirase/24007.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2027-01-01 10:00",
       "post_date": "2027-01-01"
     },
     {
@@ -175,6 +191,22 @@
       "feed_label": "上富田町公式新着情報",
       "title": "令和8年度 1月のおたより（上富田町学校給食センター）",
       "url": "http://www.town.kamitonda.lg.jp/soshiki/kyoiku/kurashi/kyoiku_bunka/kyuusyoku/otayori/5495.html",
+      "summary": "",
+      "thumbnail": "",
+      "published_at": "2027-01-01 00:00",
+      "post_date": "2027-01-01"
+    },
+    {
+      "account_id": "mayor-30207",
+      "account_name": "上田 勝之（新宮市市長）",
+      "account_role": "新宮市市長・新宮市公式",
+      "category": "mayor",
+      "area": "新宮市",
+      "region_group": "紀南",
+      "platform": "web",
+      "feed_label": "新宮市公式新着情報",
+      "title": "令和９年市長年始あいさつ",
+      "url": "http://www.city.shingu.lg.jp/info/401",
       "summary": "",
       "thumbnail": "",
       "published_at": "2027-01-01 00:00",
@@ -3171,38 +3203,6 @@
       "thumbnail": "",
       "published_at": "2026-12-21 00:00",
       "post_date": "2026-12-21"
-    },
-    {
-      "account_id": "mayor-30205",
-      "account_name": "三浦 源吾（御坊市市長）",
-      "account_role": "御坊市市長・御坊市公式",
-      "category": "mayor",
-      "area": "御坊市",
-      "region_group": "紀中",
-      "platform": "web",
-      "feed_label": "御坊市公式新着情報",
-      "title": "学校校務員（会計年度任用職員）募集",
-      "url": "https://www.city.gobo.lg.jp/sosiki/kyoikuiin/kyoiku/4853.html",
-      "summary": "",
-      "thumbnail": "",
-      "published_at": "2026-12-21 00:00",
-      "post_date": "2026-12-21"
-    },
-    {
-      "account_id": "assembly-35",
-      "account_name": "藤山 将材",
-      "account_role": "和歌山県議会議員（海南市・海草郡選挙区）",
-      "category": "assembly",
-      "area": "海南市・海草郡",
-      "region_group": "紀北",
-      "platform": "blog",
-      "feed_label": "藤山将材県議 公式アメブロ",
-      "title": "“代表役員会”",
-      "url": "https://ameblo.jp/never-change8585/entry-12988046551.html",
-      "summary": "●自民党和歌山県連の代表役員会に出席。 来春の統一地方選挙をはじめ、年賀会の開催など、今後の県連活動に関する諸事項について協議が行われました。",
-      "thumbnail": "",
-      "published_at": "2026-12-20 20:36",
-      "post_date": "2026-12-20"
     }
   ]
 }
