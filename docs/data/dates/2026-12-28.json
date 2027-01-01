@@ -508,6 +508,19 @@
     "summary": "・この地震による津波の心配はありません。\n・和歌山県で観測した地震の最新情報を分かりやすく一覧で確認できます。\n・詳しい震度画像で、過去の地震情報を閲覧することもできます。",
     "summary_type": "auto",
     "category": "社会・事件",
+    "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2026-12-28",
+    "title": "歩いて、食べて、絶景も。熊野古道大辺路デジタルスタンプラリー",
+    "url": "https://www.nankai.co.jp/community/natts/event/0907stamprally/",
+    "source": "南海電気鉄道株式会社",
+    "published_at": "2026-12-28 17:00",
+    "summary": "・熊野古道大辺路デジタルスタンプラリーが2026年12月28日(月)まで開催中です。",
+    "summary_type": "auto",
+    "category": "観光・文化",
     "related_articles": [],
     "importance_score": 6,
     "is_featured": false

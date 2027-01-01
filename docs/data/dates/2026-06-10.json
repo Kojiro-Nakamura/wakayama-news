@@ -29,7 +29,7 @@
     "summary_type": "auto",
     "category": "観光・文化",
     "importance_score": 24,
-    "is_featured": false,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "いい部屋ネット 街の住みここち＆住みたい街ランキング2026＜和歌山県版＞",
@@ -38,5 +38,18 @@
         "published_at": "2026-06-10 16:00"
       }
     ]
+  },
+  {
+    "article_date": "2026-06-10",
+    "title": "和歌山県紀美野町スポーツ公園リニューアルに膜構造採用 | 太陽工業株式会社のプレスリリース",
+    "url": "https://prtimes.com/main/html/rd/p/000000143.000048808.html",
+    "source": "PR TIMES",
+    "published_at": "2026-06-10 16:00",
+    "summary": "・大型膜面構造物（テント構造物）や土木・物流資材などを手がける太陽工業株式会社（東京本社：東京都世田谷区、大阪本社：大阪市淀川区、代表取締役社長：能村 祐己）は和歌山県紀美野町スポーツ公園（和歌山県海草郡紀美野町）のリニューアルに伴い、「ULTRA SPORTS KIMINO」におけるテント倉庫技術を応用した複合施設を施工しました。\n・紀美野町スポーツ公園のリニューアル及び運営は公募型プロポーザルを通じてDBO方式でのSPC企業であるKIMINO STUDIES(株)（和歌山県海草郡紀美野町動木５１８）が手掛けます。\n・設計：(合)SALT、(合)岸本姫野建築設計事務所、UDS株式会社、太陽工業。",
+    "summary_type": "auto",
+    "category": "経済・産業",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
   }
 ]

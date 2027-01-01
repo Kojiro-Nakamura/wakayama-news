@@ -557,6 +557,8 @@
     "summary": "・パンダをはじめさまざまな動物の赤ちゃんの成長の過程や、飼育スタッフがつづる動物のエピソード、アドベンチャーワールドからの最新情報などをご覧いただけます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 54,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "『令和９年 白浜町２０歳を祝う会』をアドベンチャーワールドで開催いたします 開催日：２０２７年（令和９年）１月４日（月）｜トピックス",
@@ -576,9 +578,7 @@
         "source": "アドベンチャーワールド",
         "published_at": "2026-12-16 10:46"
       }
-    ],
-    "importance_score": 54,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-16",

@@ -534,6 +534,8 @@
     "summary": "・〈関西の名所を訪ねて〉 和歌山・湯浅町（3）「甚風呂」。",
     "summary_type": "auto",
     "category": "地域・一般",
+    "importance_score": 15,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "〈関西の名所を訪ねて〉 和歌山・湯浅町（3）「甚風呂」",
@@ -541,9 +543,7 @@
         "source": "聖教新聞",
         "published_at": "2026-12-17 05:03"
       }
-    ],
-    "importance_score": 15,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-17",

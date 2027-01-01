@@ -162,9 +162,9 @@
     "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2026年12月の和歌山県の雨雲レーダーを見る。",
     "summary_type": "auto",
     "category": "地域・一般",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -221,7 +221,7 @@
     "summary": "・「午」のミニチュアホースから「未」のムフロンに「特命園長」の旗が渡された=2026年12月28日、和歌山県白浜町、菊地洋行撮影（朝日新聞）。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 36,
+    "importance_score": 51,
     "is_featured": true,
     "related_articles": [
       {
@@ -234,6 +234,12 @@
         "title": "白浜町のアドベンチャーワールドで干支の引き継ぎ式、平和な年願う（朝日新聞）",
         "url": "https://news.yahoo.co.jp/articles/edfa797decf73f530ee645e5ba138a2dd3d19c08",
         "source": "Yahoo!ニュース",
+        "published_at": "2026-12-30 10:45"
+      },
+      {
+        "title": "白浜町のアドベンチャーワールドで干支の引き継ぎ式、平和な年願う [和歌山県]",
+        "url": "https://www.asahi.com/sp/articles/photo/AS20261229003359.html",
+        "source": "朝日新聞",
         "published_at": "2026-12-30 10:45"
       }
     ]
