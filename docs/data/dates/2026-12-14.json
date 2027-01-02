@@ -440,6 +440,8 @@
     "summary": "・奈良県上北山村は11月25日、アウトドアメーカー「モンベル」(大阪市西区)と「連携と協力に関する包括協定」を締結した。",
     "summary_type": "auto",
     "category": "経済・産業",
+    "importance_score": 30,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "自然を生かし地域活性化へ 奈良県上北山村がモンベルと包括協定 環境保全意識の醸成など7項目",
@@ -453,9 +455,7 @@
         "source": "奈良新聞",
         "published_at": "2026-12-14 06:00"
       }
-    ],
-    "importance_score": 30,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-14",

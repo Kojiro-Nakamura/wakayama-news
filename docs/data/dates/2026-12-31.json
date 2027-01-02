@@ -254,6 +254,8 @@
     "summary": "・ペンギン駅長生誕祭　オリジナルグッズ販売、道の駅と水族館、和歌山県すさみ。\n・卓上カレンダー贈る　年末年始の来館者に、京大白浜水族館、和歌山。\n・和歌山県すさみ町江住にある町立エビとカニの水族館で、正月の特別展示が登場した。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 29,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "未年で「羊魚」展示 エビとカニの水族館、和歌山県すさみ（紀伊民報）",
@@ -261,8 +263,32 @@
         "source": "Yahoo!ニュース",
         "published_at": "2026-12-31 12:00"
       }
-    ],
-    "importance_score": 29,
+    ]
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "新年へクジラ模型、ほこり落とし 和歌山・太地町の博物館で大掃除",
+    "url": "https://www.sanyonews.jp/photo/detail?article_id=2044312",
+    "source": "山陽新聞",
+    "published_at": "2026-12-31 17:00",
+    "summary": "・和歌山県太地町の町立くじらの博物館で行われた年末の大掃除で、職員に清掃されるセミクジラの実物大模型＝２５日午前。\n・１０１回目の「新春初泳ぎ」　真冬の海へ一斉にダイブ、和歌山。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2026-12-31",
+    "title": "イルカ追い込み漁解禁 和歌山県太地町",
+    "url": "https://www.sanyonews.jp/photo/detail?article_id=1981662",
+    "source": "山陽新聞",
+    "published_at": "2026-12-31 17:00",
+    "summary": "・イルカの群れを入り江に追い込む漁船＝１日午前、和歌山県太地町。\n・１０１回目の「新春初泳ぎ」　真冬の海へ一斉にダイブ、和歌山。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
     "is_featured": false
   },
   {

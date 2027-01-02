@@ -8,9 +8,9 @@
     "summary": "・「新年祝賀の儀」であいさつされる天皇、皇后両陛下＝１日午前、皇居・宮殿「松の間」（代表撮影）　【時事通信社】。\n・新年を迎えるためのしめ縄の飾り付けが12月22日、和歌山城（和歌山市一番丁）天守閣二の門（通称＝楠門）で行われた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -21,9 +21,9 @@
     "summary": "・わたし「ぴょん」です　人工授精のペンギン命名、和歌山県白浜。\n・卓上カレンダー贈る　年末年始の来館者に、京大白浜水族館、和歌山。\n・年末を迎え、和歌山県紀南は、正月休みまで観光地やふるさとで過ごそうという人たちでにぎわい始めた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 14,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -99,6 +99,8 @@
     "summary": "・和歌山地方気象台が1月1日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山8℃、潮岬9℃でしょう。\n・各地の天気予報は以下の通りです。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 24,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【和歌山県】1/1の天気予報",
@@ -106,9 +108,7 @@
         "source": "FNNプライムオンライン",
         "published_at": "2027-01-01 05:10"
       }
-    ],
-    "importance_score": 24,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -151,6 +151,26 @@
   },
   {
     "article_date": "2027-01-01",
+    "title": "和歌山県の雨雲レーダー(予報)",
+    "url": "https://tenki.jp/radar/6/33/rainmesh.html",
+    "source": "tenki.jp",
+    "published_at": "2027-01-01 14:04",
+    "summary": "・正しい知識を持ち大雨に対する備えを「雨雲の動き」を知る。\n・和歌山県の落雷地点・雷予報をチェック！\n・2027年01月の和歌山県の雨雲レーダーを見る。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [
+      {
+        "title": "和歌山県の雨雲レーダー(実況) / リアルタイムの雨雲",
+        "url": "https://tenki.jp/radar/6/33/",
+        "source": "tenki.jp",
+        "published_at": "2027-01-01 10:17"
+      }
+    ],
+    "importance_score": 21,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
     "title": "海南市・杉尾神社 大絵馬お披露目",
     "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89265",
     "source": "テレビ和歌山",
@@ -181,6 +201,19 @@
         "published_at": "2027-01-01 10:00"
       }
     ]
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "気象支援資料 ( 和歌山県 古座川町 )",
+    "url": "https://www.data.jma.go.jp/yoho/data/jishin/met/kishoushien_Wakayama_Kozagawa-cho.html?",
+    "source": "気象庁",
+    "published_at": "2027-01-01 11:56",
+    "summary": "・最新の気象警報・注意報の発表状況もご確認ください。\n・この資料は、１日３回（５時頃、１１時頃、１７時頃）作成しています。\n・災害の被災地に対し、市町村毎の気象予測資料を提供するページです。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 12,
+    "is_featured": false
   },
   {
     "article_date": "2027-01-01",
@@ -224,19 +257,6 @@
   },
   {
     "article_date": "2027-01-01",
-    "title": "和歌山県の雨雲レーダー(実況) / リアルタイムの雨雲",
-    "url": "https://tenki.jp/radar/6/33/",
-    "source": "tenki.jp",
-    "published_at": "2027-01-01 10:17",
-    "summary": "・和歌山県の雨雲レーダー(実況)02日10:45発表。\n・2027年01月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
-    "summary_type": "auto",
-    "category": "地域・一般",
-    "related_articles": [],
-    "importance_score": 9,
-    "is_featured": false
-  },
-  {
-    "article_date": "2027-01-01",
     "title": "高市首相が年頭所感",
     "url": "https://wakayama.keizai.biz/gpnews/1780341/",
     "source": "和歌山経済新聞",
@@ -270,9 +290,9 @@
     "summary": "・（１２月２６日）和歌山市で、今日、初雪が観測されました。\n・午後４時３０分ごろ、テレビ和歌山本社のある和歌山市栄谷でも雪が観測されました。\n・和歌山地方気象台によりますと、和歌山市の初雪の観測は、例年より、８日遅く、昨シーズンより２２日遅くなりました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
