@@ -230,6 +230,8 @@
     "summary": "・ロッテの西川選手 故郷日高川町役場を訪問、来季の飛躍誓う。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 20,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "ロッテの西川選手 故郷日高川町役場を訪問、来季の飛躍誓う",
@@ -237,9 +239,7 @@
         "source": "日高新報",
         "published_at": "2026-12-09 15:47"
       }
-    ],
-    "importance_score": 20,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2026-12-09",

@@ -21,9 +21,9 @@
     "summary": "・男子１０００メートルは、山田和哉が１分９秒２２で勝った＝３０日、青森・ＹＳアリーナ八戸　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -149,9 +149,9 @@
     "summary": "・東証大納会で手締めをする高市早苗首相（壇上右から６人目）ら＝３０日午後、東京都中央区　【時事通信社】。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 0,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2026-12-30",
@@ -165,6 +165,19 @@
     "importance_score": 3,
     "is_featured": false,
     "related_articles": []
+  },
+  {
+    "article_date": "2026-12-30",
+    "title": "NEXCO西日本 関西支社 和歌山工事事務所の移転について | お知らせ・ニュースリリース | NEXCO 西日本 企業情報",
+    "url": "https://corp.w-nexco.co.jp/newly/release/2024/07/newly-r6-0729.html",
+    "source": "NEXCO 西日本 企業情報",
+    "published_at": "2026-12-30 17:00",
+    "summary": "・NEXCO西日本　関西支社　和歌山工事事務所（和歌山県和歌山市、所長：中村誠）は、事業所を現在の和歌山市太田から和歌山市美園町4－1－2へ移転することになりましたので、お知らせいたします。",
+    "summary_type": "auto",
+    "category": "政治・行政",
+    "related_articles": [],
+    "importance_score": 3,
+    "is_featured": false
   },
   {
     "article_date": "2026-12-30",

@@ -1,6 +1,32 @@
 [
   {
     "article_date": "2027-01-01",
+    "title": "皇居で新年祝賀の儀",
+    "url": "https://wakayama.keizai.biz/gpnews/1780354/",
+    "source": "和歌山経済新聞",
+    "published_at": "2027-01-01 22:21",
+    "summary": "・「新年祝賀の儀」であいさつされる天皇、皇后両陛下＝１日午前、皇居・宮殿「松の間」（代表撮影）　【時事通信社】。\n・新年を迎えるためのしめ縄の飾り付けが12月22日、和歌山城（和歌山市一番丁）天守閣二の門（通称＝楠門）で行われた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 6,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "年末年始はふるさとで 帰省や旅行でにぎわう、和歌山県紀南",
+    "url": "https://www.agara.co.jp/article/733027",
+    "source": "AGARA 紀伊民報",
+    "published_at": "2027-01-01 20:40",
+    "summary": "・わたし「ぴょん」です　人工授精のペンギン命名、和歌山県白浜。\n・卓上カレンダー贈る　年末年始の来館者に、京大白浜水族館、和歌山。\n・年末を迎え、和歌山県紀南は、正月休みまで観光地やふるさとで過ごそうという人たちでにぎわい始めた。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 14,
+    "is_featured": false
+  },
+  {
+    "article_date": "2027-01-01",
     "title": "【年始】「はたちのつどい」和歌山では３日から",
     "url": "https://news.wbs.co.jp/222841",
     "source": "WBS和歌山放送ニュース",
@@ -8,9 +34,9 @@
     "summary": "・和歌山県のまとめによりますと、県内の今年（２０２７年）の「はたち」は８１３５人で、去年（２０２６年）まで、９年連続で減少していましたが、今年は１人増えました。\n・最も多いのは、和歌山市の３１１７人で県全体のおよそ４割を占め、前年に比べ１３１人増えました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 11,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -21,9 +47,9 @@
     "summary": "・和歌山県の今年（２０２７年）の選挙は、４月に統一地方選挙があるほか、いずれも任期満了に伴う３町長選挙と、５市９町１村の議会議員選挙が予定されています。\n・統一地方選挙前半は、定数４２の和歌山県議会議員選挙が、４月２日告示・１１投票の日程で行われます。\n・議員の選挙では、和歌山市と橋本市、それに、新宮市が４月１８日告示、紀美野町と九度山町、高野町、湯浅町、それに、すさみ町が４月２０日告示で、投票はともに２５日に行われます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 17,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -34,6 +60,8 @@
     "summary": "・和歌山市の和歌山中央郵便局では、きょう（１月１日）元旦恒例の年賀郵便配達出発式が開かれ、ミニバイクに乗った局員らが、出発の合図で一斉に年賀状の配達に出かけました。\n・出発式は、来賓で和歌山市の尾﨑太郎(おざき・たろう)市長らが出席するなか、午前８時１５分に中央郵便局で開かれました。\n・和歌山中央郵便局では、元日におよそ５６万９千通の年賀郵便を配達する予定です。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 44,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "和歌山市 年賀状の配達出発式",
@@ -47,9 +75,7 @@
         "source": "au Webポータル",
         "published_at": "2027-01-01 11:50"
       }
-    ],
-    "importance_score": 44,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -60,8 +86,28 @@
     "summary": "・消防関係者が一堂に会し、決意を新たにする消防出初式(でぞめしき)が、県内では、３日の湯浅町を皮きりに、市町村や消防組合ごとに、今月（１月）各地で、順次行われます。\n・消防出初式は、消防関係の仕事はじめを兼ねて、職員が一堂に会し、一年の防火や防災に対し、決意を新たにするもので、式典や行進、放水訓練などが行われます。\n・消防出初式は、３日の湯浅町に続き、５日にみなべ町、７日には３町で、１０日には、和歌山市や橋本市など７市１３町１村で行われ、開催のピークとなります。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 17,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "【和歌山県】1/2の天気予報",
+    "url": "https://www.fnn.jp/articles/-/1181620",
+    "source": "FNNプライムオンライン",
+    "published_at": "2027-01-01 19:30",
+    "summary": "・和歌山地方気象台が1月1日午後5時に発表した、和歌山県内の最新のあすの天気予報です。\n・最高気温は、和歌山8℃、潮岬9℃でしょう。\n・各地の天気予報は以下の通りです。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [
+      {
+        "title": "【和歌山県】1/1の天気予報",
+        "url": "https://www.fnn.jp/articles/-/1181430",
+        "source": "FNNプライムオンライン",
+        "published_at": "2027-01-01 05:10"
+      }
+    ],
+    "importance_score": 24,
     "is_featured": false
   },
   {
@@ -73,9 +119,9 @@
     "summary": "・第７５回元旦競歩大会は１日、東京・神宮外苑絵画館周回コース（１周１キロ）で行われ、ハーフマラソン競歩（２１．０９７５キロ）の一般男子は金子陸（写真）が１時間２４分２４秒で優勝した。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 3,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -86,6 +132,8 @@
     "summary": "・※日最高気温・日最低気温・日最大風速は、アメダス10分値です。\n・南紀白浜(ナンキシラハマ)のアメダス(2026年12月31日)2026年12月31日。\n・南紀白浜(和歌山県)のアメダスによる2026年12月31日の気温、降水量、風向・風速、日照時間、積雪深の観測情報を閲覧できます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 39,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【今度こそ、宇宙へ】3度の失敗を乗り越えて挑むカイロス4号機 爆発から始まった挑戦 それでも消えない期待 和歌山・串本町に根付いた「ロケット文化」とは（2026年12月31日掲載）｜YTV NEWS NNN",
@@ -99,9 +147,7 @@
         "source": "tenki.jp",
         "published_at": "2027-01-01 00:22"
       }
-    ],
-    "importance_score": 39,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -112,9 +158,9 @@
     "summary": "・（１２／３０）安産や子授けなどにご利益があるとして親しまれている海南市の「杉尾神社」で今日、来年の干支「未」の大絵馬がお披露目されました。\n・１３００年以上の歴史がある海南市阪井の杉尾神社は安産や子授け、病気平癒のご利益があるとされ、地元の人たちに古くから「おはらさん」として親しまれています。\n・杉尾神社の迎春準備は整い、絵馬は、来年１２月末まで設置されます。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
@@ -125,6 +171,8 @@
     "summary": "・＠Press、Digital PR Platform、共同通信PRワイヤー、PR TIMESが提供するプレスリリースを掲載します。\n・南紀白浜マリオットホテル 総支配人　綿井 暁。\n・平素より南紀白浜マリオットホテルをご愛顧いただき、誠にありがとうございます。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 29,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "【南紀白浜マリオットホテル】新年のご挨拶 (2027年1月1日掲載)",
@@ -132,9 +180,7 @@
         "source": "ライブドアニュース",
         "published_at": "2027-01-01 10:00"
       }
-    ],
-    "importance_score": 29,
-    "is_featured": false
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -145,6 +191,8 @@
     "summary": "・新年（２０２７年）を迎えた元日のきょう（１月１日）和歌山市の和歌山城天守閣では、初日の出を拝む人のために午前６時から９時まで無料で開放されましたが、雨雲に阻まれ、初日の出は見られませんでした。\n・和歌山城を管理する和歌山市では、毎年元日のあさ６時から９時まで、天守閣を無料で開放しています。\n・和歌山市の初日の出の時刻は午前７時０５分でしたが、上空は雨雲に覆われて小雨もぱらついたため、初日の出は姿を見せませんでした。",
     "summary_type": "auto",
     "category": "観光・文化",
+    "importance_score": 32,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "和歌山城天守閣の初日の出・雨で見られず",
@@ -152,9 +200,7 @@
         "source": "au Webポータル",
         "published_at": "2027-01-01 11:52"
       }
-    ],
-    "importance_score": 32,
-    "is_featured": true
+    ]
   },
   {
     "article_date": "2027-01-01",
@@ -165,6 +211,8 @@
     "summary": "・小雨の中「新春つれもて歩こう走ろう会」／和歌山市和歌山放送ニュース01/01 11:521/1(金) 11:52 配信和歌山放送ニュース続きを読む（外部サイト）出典元: 和歌山放送ニュース。",
     "summary_type": "auto",
     "category": "政治・行政",
+    "importance_score": 18,
+    "is_featured": false,
     "related_articles": [
       {
         "title": "小雨の中「新春つれもて歩こう走ろう会」／和歌山市",
@@ -172,8 +220,19 @@
         "source": "WBS和歌山放送ニュース",
         "published_at": "2027-01-01 11:52"
       }
-    ],
-    "importance_score": 18,
+    ]
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "和歌山県の雨雲レーダー(実況) / リアルタイムの雨雲",
+    "url": "https://tenki.jp/radar/6/33/",
+    "source": "tenki.jp",
+    "published_at": "2027-01-01 10:17",
+    "summary": "・和歌山県の雨雲レーダー(実況)02日10:45発表。\n・2027年01月の和歌山県の雨雲レーダーを見る。\n・和歌山県の雨雲レーダー(実況)では、気象レーダーで現在の雨の状況を5分更新でリアルタイムで見ることができます。",
+    "summary_type": "auto",
+    "category": "地域・一般",
+    "related_articles": [],
+    "importance_score": 9,
     "is_featured": false
   },
   {
@@ -198,8 +257,21 @@
     "summary": "・東京都渋谷区の屋上展望台「渋谷スカイ」で１日早朝、２０２７年の初日の出を望む特別営業が行われた。\n・約３００人の来場者は、雲の切れ間から太陽が顔を出すと、赤く照らされる都心の街並みを楽しんでいた。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
+    "is_featured": false,
+    "related_articles": []
+  },
+  {
+    "article_date": "2027-01-01",
+    "title": "和歌山市で初雪観測",
+    "url": "https://www.tv-wakayama.co.jp/news/detail.php?id=89251",
+    "source": "テレビ和歌山",
+    "published_at": "2027-01-01 10:05",
+    "summary": "・（１２月２６日）和歌山市で、今日、初雪が観測されました。\n・午後４時３０分ごろ、テレビ和歌山本社のある和歌山市栄谷でも雪が観測されました。\n・和歌山地方気象台によりますと、和歌山市の初雪の観測は、例年より、８日遅く、昨シーズンより２２日遅くなりました。",
+    "summary_type": "auto",
+    "category": "観光・文化",
+    "related_articles": [],
+    "importance_score": 12,
     "is_featured": false
   },
   {
@@ -244,14 +316,20 @@
     "summary": "・民間ロケット「カイロス」4号機が、今月（1月)22日に打ち上げられることが決まりました。\n・ロケットの発射場がある和歌山県串本町では、3度の失敗を経験しながらもロケットへの期待が消えることはありません。\n・和歌山県串本町から、1機のロケットが打ち上げの時を迎えました。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "importance_score": 30,
-    "is_featured": false,
+    "importance_score": 45,
+    "is_featured": true,
     "related_articles": [
       {
         "title": "【今度こそ、宇宙へ】3度の失敗を乗り越えて挑むカイロス4号機 爆発から始まった挑戦 それでも消えない期待 和歌山・串本町に根付いた「ロケット文化」とは",
         "url": "https://article.auone.jp/f21d43f4-6dcc-4e9a-a999-c3ca24da7eba",
         "source": "au Webポータル",
         "published_at": "2027-01-01 07:01"
+      },
+      {
+        "title": "【今度こそ、宇宙へ】3度の失敗を乗り越えて挑むカイロス4号機 爆発から始まった挑戦 それでも消えない期待 和歌山・串本町に根付いた「ロケット文化」とは（読売テレビ）",
+        "url": "https://news.yahoo.co.jp/articles/c9a7a26e4fd08d86ca107aad78542a83bc96c981?page=4",
+        "source": "Yahoo!ニュース",
+        "published_at": "2027-01-01 07:00"
       }
     ]
   },
@@ -264,20 +342,7 @@
     "summary": "・この特集では「未来予告」と題し、４つの市の新たな取り組みやオープン見込みの施設、催しなどを紹介します。\n・９月、和歌山市梅原にインターナショナルスクール「ゴードンストウン・ジャパン」が開校予定。\n・▪和歌山城公園動物園 　クマ園舎をリニューアル。",
     "summary_type": "auto",
     "category": "社会・事件",
-    "related_articles": [],
     "importance_score": 12,
-    "is_featured": false
-  },
-  {
-    "article_date": "2027-01-01",
-    "title": "【和歌山県】1/1の天気予報",
-    "url": "https://www.fnn.jp/articles/-/1181430",
-    "source": "FNNプライムオンライン",
-    "published_at": "2027-01-01 05:10",
-    "summary": "・和歌山地方気象台が1月1日午前5時に発表した、和歌山県内の最新のきょうの天気予報です。\n・最高気温は和歌山9℃、潮岬12℃でしょう。\n・各地の天気予報は以下の通りです。",
-    "summary_type": "auto",
-    "category": "観光・文化",
-    "importance_score": 9,
     "is_featured": false,
     "related_articles": []
   },
@@ -329,9 +394,9 @@
     "summary": "・津波避難訓練で、緊急停止した列車から高台を目指す小学生ら＝５日午前、和歌山県広川町。\n・「津波防災の日」の５日、マグニチュード（Ｍ）９・１の南海トラフ巨大地震を想定した列車からの津波避難訓練が和歌山県広川町のＪＲ紀勢線で行われた。\n・地元の小学生ら約３５０人が運転士の誘導で列車を降り、消防団員が「逃げろ」と声をかける中、高台の神社に走って向かった。",
     "summary_type": "auto",
     "category": "観光・文化",
-    "related_articles": [],
     "importance_score": 6,
-    "is_featured": false
+    "is_featured": false,
+    "related_articles": []
   },
   {
     "article_date": "2027-01-01",
